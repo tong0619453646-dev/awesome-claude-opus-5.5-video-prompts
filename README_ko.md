@@ -3,7 +3,7 @@
 <a href="https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-claude-opus-5.5-video-prompts"><img src="assets/banner.jpg" alt="Awesome Claude Opus 5.5 영상 프롬프트" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-54_cases-111111)](README_ko.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-122_cases-111111)](README_ko.md#menu)
 [![Try Claude Opus 5.5 on APIKO](https://img.shields.io/badge/Try_Claude_Opus_5.5-on_APIKO-4F46E5)](https://apiko.app/ko/models/claude-opus-5-5?utm_source=github&utm_medium=badge&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=model_try)
 [![Claude Opus 5.5 API docs](https://img.shields.io/badge/Claude_Opus_5.5-API_docs-111111)](https://apiko.app/docs/api-manual/text-series/claude?utm_source=github&utm_medium=badge&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=docs)
 
@@ -11,6 +11,7 @@
 [![🇨🇳 简体中文](https://img.shields.io/badge/%F0%9F%87%A8%F0%9F%87%B3_%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](README_zh-CN.md)
 [![🇹🇼 繁體中文](https://img.shields.io/badge/%F0%9F%87%B9%F0%9F%87%BC_%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](README_zh-TW.md)
 [![🇰🇷 한국어](https://img.shields.io/badge/%F0%9F%87%B0%F0%9F%87%B7_%ED%95%9C%EA%B5%AD%EC%96%B4-Current-111111)](README_ko.md)
+[![🇯🇵 日本語](https://img.shields.io/badge/%F0%9F%87%AF%F0%9F%87%B5_%E6%97%A5%E6%9C%AC%E8%AA%9E-%E8%A6%8B%E3%82%8B-4F46E5)](README_ja.md)
 
 </div>
 
@@ -19,7 +20,7 @@
 <a id="introduction"></a>
 ## 🌟 소개
 
-**Claude Opus 5.5 영상 프롬프트 54개. HTML 한 파일부터 Remotion, Three.js, Blender까지 코드로 영상을 만드는 프롬프트와 제작 방법.**
+**Claude Opus 5.5 영상 프롬프트 122개. HTML 한 파일부터 Remotion, Three.js, Blender까지 코드로 영상을 만드는 프롬프트와 제작 방법.**
 
 Claude Opus 5.5 영상 프롬프트로 모델이 코드를 쓰고, 영상은 그 코드가 내 컴퓨터에서 렌더링합니다. 프롬프트를 복사하거나 제작 과정을 읽어 보세요. 결과 영상은 모두 GitHub에서 바로 재생됩니다.
 
@@ -77,7 +78,7 @@ Claude가 내놓는 것은 영상이 아니라 코드입니다. 코드를 실행
 <a id="menu"></a>
 ## 📑 목차
 
-- [✨ 모션 그래픽](#motion-graphics) (8)
+- [✨ 모션 그래픽](#motion-graphics) (20)
   - [한 줄로 만든 15초 모션 디자이너 쇼릴](#motion-graphics-01)
   - [기법을 하나씩 짚은 쇼릴 브리프](#motion-graphics-02)
   - [도형 하나가 UI 열두 가지로 변하는 영상](#motion-graphics-03)
@@ -86,7 +87,19 @@ Claude가 내놓는 것은 영상이 아니라 코드입니다. 코드를 실행
   - [모바일 게임 보상 연출을 진짜 3D로](#motion-graphics-06)
   - [순수 Canvas로 그린 픽셀 마법사](#motion-graphics-07)
   - [UI 변형 템플릿의 컬러풀 리믹스](#motion-graphics-08)
-- [🚀 제품 런칭](#product-launch) (10)
+  - [로파이 루프용 픽셀 아트 파리 야경 디오라마](#motion-graphics-09)
+  - [방금 한 작업을 마우스 움직임까지 영상으로 재현](#motion-graphics-10)
+  - [빈칸 채우기식 24초 브랜드 쇼릴 템플릿](#motion-graphics-11)
+  - [20초 사이키델릭·최면 콘셉트 쇼릴](#motion-graphics-12)
+  - [에이전시 지원자 콘셉트 15초 쇼릴](#motion-graphics-13)
+  - [피날레 다시 보기가 되는 빛 입자 불꽃놀이 쇼](#motion-graphics-14)
+  - [모서리 프레임·텍스트를 금지한 10초 자기소개 모션](#motion-graphics-15)
+  - [시간 제한을 뺀 '대표작급' 이력서 쇼릴](#motion-graphics-17)
+  - [꿈의 직장을 겨냥한 15초 포트폴리오 하이라이트](#motion-graphics-18)
+  - ['Adobe가 만든 것 같은' 미래지향적 디테일 추가 요청](#motion-graphics-19)
+  - [세로 모드로 바꾼 15초 이력서 쇼릴](#motion-graphics-20)
+  - [추가 제약 없는 기본형 15초 이력서 쇼릴](#motion-graphics-21)
+- [🚀 제품 런칭](#product-launch) (22)
   - [한 줄로 만든 추론 스타트업 런칭 영상](#product-launch-01)
   - [HyperFrames로 만드는 3단계 홍보 영상](#product-launch-02)
   - [재사용하는 30초 비즈니스 설명 템플릿](#product-launch-03)
@@ -97,7 +110,19 @@ Claude가 내놓는 것은 영상이 아니라 코드입니다. 코드를 실행
   - [20분 안에 만든 앱 런칭 영상](#product-launch-08)
   - [프롬프트 두 개로 만든 Cosmos 홍보 영상](#product-launch-09)
   - [UX 설계 결정을 설명하는 애니메이션](#product-launch-10)
-- [🧑‍🏫 설명 영상](#explainer) (10)
+  - [쇼릴 스타일 40초 Distilbook 홍보 영상](#product-launch-11)
+  - [웹 자산을 긁어 만든 SaaS 런칭 영상](#product-launch-12)
+  - [조각이 모여 완성되는 TypingMind 로고 리빌](#product-launch-13)
+  - [코드베이스를 통째로 읽고 만든 Wrapscribe 홍보 영상](#product-launch-14)
+  - [Kody 30초 홍보: 리서치부터 Dropbox 업로드까지](#product-launch-15)
+  - [사운드를 갖춘 세로형 Lightspark 홍보 쇼츠](#product-launch-16)
+  - [웹사이트 링크만 넘겨 만든 Presentify 런칭 영상](#product-launch-17)
+  - [XML 구조화 120 BPM 단일 도형 UI 모핑 템플릿](#product-launch-18)
+  - [Git 브랜치 에셋으로 만든 Lovelee 아기돼지 9:16 티저](#product-launch-19)
+  - [캐릭터에서 지구돋이까지 끊김 없이 변형되는 28초 의식의 흐름](#product-launch-20)
+  - [내 로고와 X 배너로 만든 15초 계정 홍보 영상](#product-launch-21)
+  - [월 방문자 100만 달성 MotionSites AI 런칭 영상](#product-launch-22)
+- [🧑‍🏫 설명 영상](#explainer) (20)
   - [Manim 미분 강의와 edge-tts 내레이션](#explainer-01)
   - [12분짜리 Transformer 해설 영상](#explainer-02)
   - [프레임 렌더링으로 만든 중국 문명사 대서사](#explainer-03)
@@ -108,44 +133,88 @@ Claude가 내놓는 것은 영상이 아니라 코드입니다. 코드를 실행
   - [3Blue1Brown 스타일 오토인코더 해설](#explainer-08)
   - [코드만으로 만든 3분짜리 AI 역사](#explainer-09)
   - [에이전트가 밤새 다듬은 블랙홀 렌즈 실험실](#explainer-10)
+  - [인물 영상을 우하단 PIP + 라인아트 B-roll 세로 쇼츠로](#explainer-13)
+  - [LLM 입력·출력 컨텍스트 창 작동 원리 애니메이션](#explainer-14)
+  - [터미널에서 액션 촬영장으로 이어지는 기능 설명](#explainer-15)
+  - [Magnific + Seedance로 만든 30초 도둑 추격 단편](#explainer-16)
+  - [색상환 중앙을 통과하며 설명하는 8가지 배색 원리](#explainer-17)
+  - [화이트 러시안 칵테일 레시피 30초 모션 그래픽](#explainer-18)
+  - [스페인어 세 마디로 만든 SEO vs GEO 설명 영상](#explainer-19)
+  - [Lemo-Opuscar 영상 스킬을 설명하는 화이트보드 튜토리얼](#explainer-20)
+  - [실제 랜덤 워크를 시뮬레이션한 60초 광자 여행 해설](#explainer-21)
+  - [토크 영상 빈틈을 메우는 HyperFrames 풀스크린 인서트 35~50개](#explainer-22)
 - [🗂️ 스토리보드에서 영상으로](#storyboard-to-video) (4)
   - [빈티지 콜라주 세계를 통과하는 무한 줌](#storyboard-to-video-01)
   - [Krea MCP로 10분 만에 만든 단편](#storyboard-to-video-02)
   - [일본어 세로 리뷰 쇼츠: 도해, 음성, 오프닝](#storyboard-to-video-03)
   - [두 시간 만에 만든 8스테이지 공성 게임과 예고편](#storyboard-to-video-04)
-- [🎵 뮤직비디오](#music-video) (6)
+- [🎵 뮤직비디오](#music-video) (15)
   - ["Claude Pop" 뮤직비디오: 12시간 자율 실행](#music-video-01)
   - [C/C++와 OpenGL로 만든 90년대 데모씬](#music-video-02)
   - [p5.brush와 병렬 에이전트로 그린 뮤직비디오](#music-video-03)
   - [같은 브리프를 Midjourney와 무드보드로 다시](#music-video-04)
   - ["Stroke of a Pen" 에이전트 세로 MV](#music-video-05)
   - [p5.brush로 그린 추석 종이 콜라주 애니메이션](#music-video-06)
-- [🎞️ 단편 영화](#short-film) (6)
+  - [이력서용 쇼릴 한 줄 프롬프트 (결과물 32초)](#music-video-07)
+  - [120 BPM 스트리트 포스터 키네틱 범퍼](#music-video-08)
+  - [15초 일본어 키네틱 타이포그래피 MV](#music-video-09)
+  - [20쪽 3D 스케치북과 코드 합성 펠트 피아노](#music-video-10)
+  - [신스 없이 오리지널 피아노 곡을 얹은 90초 쇼릴](#music-video-12)
+  - [NumPy 비트 분석과 컨택트 시트 검수를 거치는 흑백 UI 모핑](#music-video-15)
+  - ['야상곡': 석조 고가교를 달리는 하이랜드 야간 열차](#music-video-16)
+  - [귀여운 캐릭터로 푸는 40초 Remotion LLM 원리 영상](#music-video-17)
+  - [K-pop 리듬에 AI 밈과 Seedance 2.5를 엮은 20초 스토리 MV](#music-video-18)
+- [🎞️ 단편 영화](#short-film) (17)
   - [미국 250년을 담은 2분짜리 샌드 애니메이션](#short-film-01)
   - [직접 만든 GPU 레이마처의 자전거 타는 펠리컨](#short-film-02)
   - [추석 밤의 등왕각, 셰이더 하나로 그린 영상](#short-film-03)
   - [Three.js로 재현한 붉은 돼지풍 석양 공중전](#short-film-04)
   - [아우스터리츠 1805: 코드로 만든 5분 영화](#short-film-05)
   - [로우폴리 3D로 다시 쓴 "노산도사"](#short-film-06)
-- [🧊 3D와 Blender](#3d-blender) (4)
+  - [순수 Canvas 160x90 픽셀 우주 러너](#short-film-07)
+  - [최대 15개 에이전트로 만든 유성 2D 단편 애니메이션](#short-film-08)
+  - [AI 자신을 주인공으로 한 영화 오프닝 크레딧](#short-film-09)
+  - [저비용 숏드라마 기획부터 컷편집 1:1 코칭까지](#short-film-10)
+  - [그랜드 부다페스트 호텔풍 기차 창밖 사계절](#short-film-11)
+  - [59초 선화 애니메이션으로 훑는 인도네시아 81년사](#short-film-12)
+  - [순수 HTML·CSS·JS만으로 60초짜리 풍경 애니메이션](#short-film-13)
+  - [순수 Canvas로 빚은 28초 파스텔 찢은 종이 콜라주](#short-film-15)
+  - [집이란 무엇인가를 묻는 세로형 종이 그림자극](#short-film-16)
+  - [대사 없는 JS 단편: 소녀만 AI에게 '뭘 좋아해?'라고 묻는다](#short-film-17)
+  - [대사 없이 소리로 절반을 말하는 45초 무성 단편](#short-film-18)
+- [🧊 3D와 Blender](#3d-blender) (11)
   - [1906년 지진 전날의 샌프란시스코 마켓 스트리트](#3d-blender-01)
   - [같은 절차적 Blender 장면 비교 테스트](#3d-blender-02)
   - [GPU 유체 시뮬레이션 모닥불, 40번의 자기 검토](#3d-blender-04)
   - [15분 만에 만든 풍차: 모델링, 리깅, 애니메이션](#3d-blender-06)
-- [✂️ 영상 편집](#video-editing) (6)
+  - ['비 내리는 역': Python + FFmpeg 2.5D 애니메이션](#3d-blender-08)
+  - [쿵푸팬더 수련 몽타주풍 마스코트 성장기](#3d-blender-10)
+  - [수천 개 발광 입자로 그린 산타모니카 해변의 하루](#3d-blender-11)
+  - [Three.js 단일 HTML로 재현한 게임 메인 메뉴 3D 배경](#3d-blender-13)
+  - [Three.js 단일 HTML로 세운 중세 왕국 3D 성채](#3d-blender-14)
+  - [Three.js 단일 HTML 복셀 축구 드리블·골 장면](#3d-blender-15)
+  - [Blender로 만든 힌덴부르크 비행선과 사고 재현 90초](#3d-blender-16)
+- [✂️ 영상 편집](#video-editing) (13)
   - [원본 토킹헤드 영상을 경쾌하게 편집](#video-editing-01)
   - [Opus가 After Effects를 조작한 후반 작업](#video-editing-02)
   - [유튜브 영상 한 편을 통째로 편집](#video-editing-03)
   - [Opus 5.5가 다시 편집한 Grok 댄스 영상](#video-editing-04)
   - [Opus가 직접 게임을 하고 하이라이트를 편집](#video-editing-05)
   - [강체 11만 개 WebGPU 물리 솔버 데모 릴](#video-editing-06)
+  - [구성을 짚어 준 15초 이력서 쇼릴](#video-editing-08)
+  - [Open Edit로 공백과 추임새를 털어낸 숏폼 편집](#video-editing-09)
+  - [코드로 그린 마스코트 콜롬비아 일주 몽타주](#video-editing-10)
+  - [추석 숏폼을 편집하는 마스코트 원테이크 영상](#video-editing-11)
+  - [Playwright + FFmpeg 시간 기반 HTML 렌더링 파이프라인](#video-editing-12)
+  - [코드로 만든 90초 LLM 연구 발전사 몽타주](#video-editing-14)
+  - [느린 페이드를 금지한 Playwright + FFmpeg 직행 쇼릴](#video-editing-15)
 - [❓ 자주 묻는 질문](#faq)
 - [🔗 관련 링크](#related)
 
 <a id="motion-graphics"></a>
 ## ✨ 모션 그래픽
 
-> 쇼릴, UI 변형, 런칭 필름을 HTML, Canvas, 셰이더로 프레임마다 그립니다. · 8개
+> 쇼릴, UI 변형, 런칭 필름을 HTML, Canvas, 셰이더로 프레임마다 그립니다. · 20개
 
 <a id="motion-graphics-01"></a>
 ### 1. 한 줄로 만든 15초 모션 디자이너 쇼릴
@@ -427,13 +496,222 @@ https://github.com/user-attachments/assets/73cf26b5-bb0b-4713-9aee-e90a580a2bc0
 
 작성자는 UI 변형 프롬프트를 그대로 쓰고 더 화려한 색만 요청했습니다. Claude는 코드를 index.html 하나에 담고, seek 함수로 헤드리스 Playwright 창에서 프레임을 하나씩 렌더링한 뒤 FFmpeg으로 MP4를 만들었습니다. 프레임워크를 지정하지 않으면 의존성 없이 처음부터 쓰는 편이었습니다. 바꿔 쓸 시작 문장: "같은 조건에서 색감을 더 풍부하게. HTML 한 파일로 유지하고 프레임 단위로 렌더링해 FFmpeg으로 합쳐 줘."
 
+<a id="motion-graphics-09"></a>
+### 9. 로파이 루프용 픽셀 아트 파리 야경 디오라마
+
+작성자 [@minosdevs](https://x.com/minosdevs) · 6초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=motion-graphics-09#motion-graphics-09)** · [원본 게시물](https://x.com/minosdevs/status/2103112945341251920)
+
+단일 HTML과 순수 Canvas로 480x270 파리 비 오는 밤, 에펠탑, 떨어지는 유로 지폐를 그리고 R 키로 60fps 내보내기까지 처리합니다.
+
+<a href="https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=motion-graphics-09#motion-graphics-09"><img src="https://media.apiko.app/prompts/claude-opus-5-5-video-prompts/motion-graphics-09.webp" width="560" alt="로파이 루프용 픽셀 아트 파리 야경 디오라마 – Claude Opus 5.5"></a>
+
+**프롬프트:**
+
+```text
+Fais-moi un diorama pixel-art animé de Paris la nuit, pour servir de fond en boucle à une vidéo lofi de 10 heures sur YouTube. Tout dans un seul fichier HTML (canvas + JavaScript, sans librairie).
+
+AMBIANCE ET COULEURS
+Joue à fond sur le contraste chaud / froid : une nuit pluvieuse bleu nuit et violette, avec des coins de lumière chaude. La tour Eiffel dorée, les fenêtres éclairées, les réverbères, un café.
+
+LA SCÈNE (de l'arrière vers l'avant)
+- Un ciel en dégradé tramé (dithering façon pixel art), une lune avec un halo, et plusieurs couches de nuages qui défilent lentement, éclairées par la lune au-dessus et par la ville en dessous.
+- La tour Eiffel au centre, dorée, avec sa structure en treillis, ses 3 plateformes et son antenne. Son phare tourne et balaie le ciel. Elle scintille régulièrement (des points blancs qui clignotent partout), et une lumière rouge clignote tout en haut.
+- Au fond, une ligne de toits parisiens avec des fenêtres qui s'allument et s'éteignent, le dôme doré des Invalides et le Sacré-Cœur blanc sur sa colline.
+- Un quai avec des platanes et des réverbères.
+- La Seine, avec les reflets de la tour et des lampadaires qui ondulent, de longues traînées de lumière dorée, des ronds de pluie sur l'eau, et un bateau-mouche éclairé qui traverse de temps en temps.
+- À gauche, au premier plan, un immeuble haussmannien : toit en zinc mouillé, cheminée qui fume et crache des étincelles, un chat dans une lucarne qui bouge la queue, une fenêtre à la bougie qui vacille, une télé qui clignote en bleu, un balcon en fer forgé, un café avec un store rayé rouge et un néon « CAFÉ » qui grésille de temps en temps.
+- À droite, un réverbère parisien avec un halo chaud, qui vacille parfois.
+- Tout en bas, une balustrade en fer forgé avec des jardinières.
+
+EFFETS
+- De la pluie sur 3 profondeurs. Les gouttes deviennent orange quand elles passent dans une lumière, et elles éclaboussent sur les rebords, le store et la balustrade.
+- DES BILLETS QUI TOMBENT DU CIEL : des billets de 100 €, 50 € et 20 €, sur plusieurs profondeurs. Ils virevoltent comme des feuilles (ils se balancent, pivotent, se retournent et brillent quand ils font face).
+- De la fumée qui dérive avec le vent, des étincelles, des lumières qui vacillent, et 2 éclairs discrets dans les nuages par boucle.
+
+TECHNIQUE (important)
+- Le rendu interne est en 480×270, agrandi ×4 sans lissage (plus proche voisin), pour obtenir un 1920×1080 parfaitement net en plein écran.
+- La boucle est PARFAITE et dure 4 minutes : chaque animation est une fonction du temps modulo 240 s (fréquences entières, particules déterministes), donc aucun saut au moment où ça reboucle.
+- Touche R : enregistre exactement une boucle en 1920×1080, 60 fps, et télécharge le fichier vidéo (mp4 si possible, sinon webm).
+- Touche S : capture PNG en 1080p. Touche F ou double-clic : plein écran. Le curseur se cache quand on ne bouge pas la souris.
+- Optimise pour tenir 60 fps : sprites pré-rendus, halos en cache, et un canvas avec l'option willReadFrequently.
+```
+
+<a id="motion-graphics-10"></a>
+### 10. 방금 한 작업을 마우스 움직임까지 영상으로 재현
+
+작성자 [@ehsanik](https://x.com/ehsanik) · 31초 · 2:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=motion-graphics-10#motion-graphics-10)** · [원본 게시물](https://x.com/ehsanik/status/2102885216692162993)
+
+직전에 모델이 수행한 작업과 변경 내역을 마우스 동선까지 담아 영상으로 보여 달라는 후속 프롬프트입니다.
+
+<a href="https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=motion-graphics-10#motion-graphics-10"><img src="https://media.apiko.app/prompts/claude-opus-5-5-video-prompts/motion-graphics-10.webp" width="560" alt="방금 한 작업을 마우스 움직임까지 영상으로 재현 – Claude Opus 5.5"></a>
+
+**프롬프트:**
+
+```text
+Ok now can you make a video of exactly what you just did? Showing every mouse movement and changes?
+```
+
+<a id="motion-graphics-11"></a>
+### 11. 빈칸 채우기식 24초 브랜드 쇼릴 템플릿
+
+작성자 [@Mr_Buzzoni](https://x.com/Mr_Buzzoni) · 24초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=motion-graphics-11#motion-graphics-11)** · [원본 게시물](https://x.com/Mr_Buzzoni/status/2103783134206566862)
+
+쇼릴 프롬프트에 길이·주제·브랜드 컬러 괄호 슬롯과 컷 싱크 사운드 조건을 더했습니다.
+
+<a href="https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=motion-graphics-11#motion-graphics-11"><img src="https://media.apiko.app/prompts/claude-opus-5-5-video-prompts/motion-graphics-11.webp" width="560" alt="빈칸 채우기식 24초 브랜드 쇼릴 템플릿 – Claude Opus 5.5"></a>
+
+**프롬프트:**
+
+```text
+Make a dynamic [24]-second motion graphics video that shows what an incredible motion designer you are, like it's your showreel for a resume. Go all out.
+
+Only about [TOPIC]. Style: [BRAND COLORS], sound synced to the cuts.
+```
+
+<a id="motion-graphics-12"></a>
+### 12. 20초 사이키델릭·최면 콘셉트 쇼릴
+
+작성자 [@monokern](https://x.com/monokern) · 20초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=motion-graphics-12#motion-graphics-12)** · [원본 게시물](https://x.com/monokern/status/2103563538828832979)
+
+기본 쇼릴 프롬프트에 몽환적이고 최면적인 비주얼 방향을 더해 20초 영상으로 뽑아냈습니다.
+
+<a href="https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=motion-graphics-12#motion-graphics-12"><img src="https://media.apiko.app/prompts/claude-opus-5-5-video-prompts/motion-graphics-12.webp" width="560" alt="20초 사이키델릭·최면 콘셉트 쇼릴 – Claude Opus 5.5"></a>
+
+**프롬프트:**
+
+```text
+make a dynamic 20-second motion graphics video that shows what an incredible motion designer you are, psychedelic and hypnotic. make it feel like a showreel piece. go all out.
+```
+
+<a id="motion-graphics-13"></a>
+### 13. 에이전시 지원자 콘셉트 15초 쇼릴
+
+작성자 [@hanifproduktif](https://x.com/hanifproduktif) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=motion-graphics-13#motion-graphics-13)** · [원본 게시물](https://x.com/hanifproduktif/status/2103404901451829311)
+
+일반 포트폴리오 대신 디자인 에이전시 지원이라는 상황극을 깔아 15초 쇼릴을 받아 냈습니다.
+
+<a href="https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=motion-graphics-13#motion-graphics-13"><img src="https://media.apiko.app/prompts/claude-opus-5-5-video-prompts/motion-graphics-13.webp" width="560" alt="에이전시 지원자 콘셉트 15초 쇼릴 – Claude Opus 5.5"></a>
+
+**프롬프트:**
+
+```text
+You are applying as a motion designer in my agency. Make 15s video to showcase your skills and capabilities. Send me a showreel
+```
+
+<a id="motion-graphics-14"></a>
+### 14. 피날레 다시 보기가 되는 빛 입자 불꽃놀이 쇼
+
+작성자 [@FornYapayZeka](https://x.com/FornYapayZeka) · 38초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=motion-graphics-14#motion-graphics-14)** · [원본 게시물](https://x.com/FornYapayZeka/status/2102888241443795431)
+
+단조로운 작은 폭죽 대신 공간 깊이, 주변광 반사, 몰입감 있는 피날레와 재시작 버튼을 요구한 터키어 브리프입니다.
+
+<a href="https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=motion-graphics-14#motion-graphics-14"><img src="https://media.apiko.app/prompts/claude-opus-5-5-video-prompts/motion-graphics-14.webp" width="560" alt="피날레 다시 보기가 되는 빛 입자 불꽃놀이 쇼 – Claude Opus 5.5"></a>
+
+**프롬프트:**
+
+```text
+Yapabileceğin en etkileyici havai fişek veya ışıklı parçacık gösterisini üret. Ortamı ve sanat yönünü sen seç. Tek tip küçük patlamaları çoğaltmak yerine ritmi, derinliği, ışığın çevreye etkisini ve unutulmaz bir final anını tasarla. Gösteri canlı çalışsın; kullanıcı finali tekrar oynatabilsin.
+
+Yaratıcı seçimler senin: sahne, sanat yönü, kamera, mekanik, teknoloji ve etkileşimi önceden belirlenmiş sıradan kalıplara sıkıştırma. İlk akla gelen sıradan web demosuyla yetinme: önce kendi alanında birkaç fikri kısaca tart, videoda en güçlü görünecek özgün olanı seç, sonra onu çalışan bir ürüne dönüştür. Konuyu olduğundan kolay gösteren dekoratif taklit kabul edilmez. Sinematik ve estetik seçimler sonuçta görülsün.
+```
+
+<a id="motion-graphics-15"></a>
+### 15. 모서리 프레임·텍스트를 금지한 10초 자기소개 모션
+
+작성자 [@1littlecoder](https://x.com/1littlecoder) · 10초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=motion-graphics-15#motion-graphics-15)** · [원본 게시물](https://x.com/1littlecoder/status/2103587706999914649)
+
+AI 티가 나는 구석 장식과 텍스트를 빼라고 못 박고 10초짜리 정체성 영상을 자유롭게 만들게 했습니다.
+
+<a href="https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=motion-graphics-15#motion-graphics-15"><img src="https://media.apiko.app/prompts/claude-opus-5-5-video-prompts/motion-graphics-15.webp" width="560" alt="모서리 프레임·텍스트를 금지한 10초 자기소개 모션 – Claude Opus 5.5"></a>
+
+**프롬프트:**
+
+```text
+make a dynamic 10-second motion graphics video that shows who are you as Opus 5.5 - be as creative and dynamic as possible. Avoid the frames and texts on the corners which are typical ai made giveaways!
+```
+
+<a id="motion-graphics-17"></a>
+### 16. 시간 제한을 뺀 '대표작급' 이력서 쇼릴
+
+작성자 [@samuel_spitz](https://x.com/samuel_spitz) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=motion-graphics-17#motion-graphics-17)** · [원본 게시물](https://x.com/samuel_spitz/status/2103544855276503053)
+
+15초 제약을 없애고 세계적 디자이너 포트폴리오의 핵심 작품처럼 역량을 끝까지 끌어올리도록 요청했습니다.
+
+<a href="https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=motion-graphics-17#motion-graphics-17"><img src="https://media.apiko.app/prompts/claude-opus-5-5-video-prompts/motion-graphics-17.webp" width="560" alt="시간 제한을 뺀 '대표작급' 이력서 쇼릴 – Claude Opus 5.5"></a>
+
+**프롬프트:**
+
+```text
+Create a motion graphics video that feels like the centerpiece of a world-class designer’s showreel. Treat it as your résumé: showcase your full range, push the craft as far as possible. Go all out.
+```
+
+<a id="motion-graphics-18"></a>
+### 17. 꿈의 직장을 겨냥한 15초 포트폴리오 하이라이트
+
+작성자 [@AIStockSavvy](https://x.com/AIStockSavvy) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=motion-graphics-18#motion-graphics-18)** · [원본 게시물](https://x.com/AIStockSavvy/status/2103482258774483320)
+
+날카로운 타이밍과 매끄러운 전환, 매초 밀도 있는 화면을 강조한 짧은 쇼릴 프롬프트입니다.
+
+<a href="https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=motion-graphics-18#motion-graphics-18"><img src="https://media.apiko.app/prompts/claude-opus-5-5-video-prompts/motion-graphics-18.webp" width="560" alt="꿈의 직장을 겨냥한 15초 포트폴리오 하이라이트 – Claude Opus 5.5"></a>
+
+**프롬프트:**
+
+```text
+Create a bold, dynamic 15-second motion graphics video that showcases your best motion design skills as if it’s the highlight of your portfolio for a dream job. Bring sharp timing, smooth transitions, and standout visuals. Push your creativity and make every second count.
+```
+
+<a id="motion-graphics-19"></a>
+### 18. 'Adobe가 만든 것 같은' 미래지향적 디테일 추가 요청
+
+작성자 [@kopert0x](https://x.com/kopert0x) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=motion-graphics-19#motion-graphics-19)** · [원본 게시물](https://x.com/kopert0x/status/2103872213812158914)
+
+기존 시안을 두고 초정밀 미래형 디테일을 극한까지 끌어올려 달라고 재촉하는 짧은 후속 프롬프트입니다.
+
+<a href="https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=motion-graphics-19#motion-graphics-19"><img src="https://media.apiko.app/prompts/claude-opus-5-5-video-prompts/motion-graphics-19.webp" width="560" alt="'Adobe가 만든 것 같은' 미래지향적 디테일 추가 요청 – Claude Opus 5.5"></a>
+
+**프롬프트:**
+
+```text
+Make this even more insane and futuristic, with such intricate details that when I watch it, it feels like 'damn, what have they done, it's like we had Adobe do it
+```
+
+<a id="motion-graphics-20"></a>
+### 19. 세로 모드로 바꾼 15초 이력서 쇼릴
+
+작성자 [@ndhabarde11](https://x.com/ndhabarde11) · 15초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=motion-graphics-20#motion-graphics-20)** · [원본 게시물](https://x.com/ndhabarde11/status/2103832593355686104)
+
+기본 한 줄 쇼릴 프롬프트에 '세로 모드' 조건만 더해 1080x1920 쇼츠 규격으로 뽑아냈습니다.
+
+<a href="https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=motion-graphics-20#motion-graphics-20"><img src="https://media.apiko.app/prompts/claude-opus-5-5-video-prompts/motion-graphics-20.webp" width="320" alt="세로 모드로 바꾼 15초 이력서 쇼릴 – Claude Opus 5.5"></a>
+
+**프롬프트:**
+
+```text
+make a dynamic 15-second motion graphics video in portrait mode that shows what an incredible motion designer you are, like it's your showreel for a résumé. go all out.
+```
+
+<a id="motion-graphics-21"></a>
+### 20. 추가 제약 없는 기본형 15초 이력서 쇼릴
+
+작성자 [@rendesr](https://x.com/rendesr) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=motion-graphics-21#motion-graphics-21)** · [원본 게시물](https://x.com/rendesr/status/2103395846578676116)
+
+별도 조건 없이 15초 이력서용 쇼릴을 요청해 1080p 가로 화면 기본 실력을 확인한 기준 프롬프트입니다.
+
+<a href="https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=motion-graphics-21#motion-graphics-21"><img src="https://media.apiko.app/prompts/claude-opus-5-5-video-prompts/motion-graphics-21.webp" width="560" alt="추가 제약 없는 기본형 15초 이력서 쇼릴 – Claude Opus 5.5"></a>
+
+**프롬프트:**
+
+```text
+Make a dynamic 15 second motion graphics video that shows off what an incredible motion designer you are. Imagine it's your showreel for a resume!
+```
+
 <a id="product-launch"></a>
 ## 🚀 제품 런칭
 
-> 앱과 제품의 홍보 영상과 트레일러로, 대부분 Remotion이나 HyperFrames로 만들었습니다. · 10개
+> 앱과 제품의 홍보 영상과 트레일러로, 대부분 Remotion이나 HyperFrames로 만들었습니다. · 22개
 
 <a id="product-launch-01"></a>
-### 9. 한 줄로 만든 추론 스타트업 런칭 영상
+### 21. 한 줄로 만든 추론 스타트업 런칭 영상
 
 작성자 [@deedydas](https://x.com/deedydas) · 26초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=product-launch-01#product-launch-01)** · [원본 게시물](https://x.com/deedydas/status/2102787937482252537)
 
@@ -448,7 +726,7 @@ make a modern slick and punchy video for a modern startup that works on inferenc
 ```
 
 <a id="product-launch-02"></a>
-### 10. HyperFrames로 만드는 3단계 홍보 영상
+### 22. HyperFrames로 만드는 3단계 홍보 영상
 
 작성자 [@thayto_dev](https://x.com/thayto_dev) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=product-launch-02#product-launch-02)** · [원본 게시물](https://x.com/thayto_dev/status/2104200591278739735)
 
@@ -463,7 +741,7 @@ make a dynamic 15-second motion graphics video that shows what an incredible mot
 ```
 
 <a id="product-launch-03"></a>
-### 11. 재사용하는 30초 비즈니스 설명 템플릿
+### 23. 재사용하는 30초 비즈니스 설명 템플릿
 
 작성자 [@alex_prompter](https://x.com/alex_prompter) · 35초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=product-launch-03#product-launch-03)** · [원본 게시물](https://x.com/alex_prompter/status/2103499977632997524)
 
@@ -478,7 +756,7 @@ Adopt the role of an expert motion designer. Build a 30-second animated explaine
 ```
 
 <a id="product-launch-04"></a>
-### 12. 아랍어 세로형 코딩 튜터 앱 홍보 영상
+### 24. 아랍어 세로형 코딩 튜터 앱 홍보 영상
 
 작성자 [@YarHmm](https://x.com/YarHmm) · 56초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=product-launch-04#product-launch-04)** · [원본 게시물](https://x.com/YarHmm/status/2103505435802341449)
 
@@ -491,7 +769,7 @@ https://github.com/user-attachments/assets/ea43a1ca-aa74-4686-b704-5217af2e46fa
 작성자는 Opus 5.5를 중간에서 높은 단계로 설정해 약 한 시간 반 동안 대화했고, 5시간 사용 한도의 약 4분의 1을 썼다고 합니다. 미리보기는 Remotion, 내레이션은 Gemini 음성 합성 모델을 썼고 결과물은 약 56초, 1080x1920 세로 영상입니다. 바꿔 쓸 시작 문장: "Remotion으로 내 앱의 55초 세로 홍보 영상을 만들어 줘. 1080x1920, 내레이션 대본은 교체할 수 있게."
 
 <a id="product-launch-05"></a>
-### 13. 웹사이트만 보고 만든 Kotlin 홍보 영상
+### 25. 웹사이트만 보고 만든 Kotlin 홍보 영상
 
 작성자 [@JetBrains](https://x.com/jetbrains) · 35초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=product-launch-05#product-launch-05)** · [원본 게시물](https://x.com/jetbrains/status/2102459650125754812)
 
@@ -504,7 +782,7 @@ https://github.com/user-attachments/assets/4384deb5-1edc-4ac4-872c-f446cbc2f0b9
 JetBrains 엔지니어가 Claude Opus 5.5에 HyperFrames 스킬을 주고 kotlinlang.org를 가리키자, 모델이 스스로 자료를 가져와 약 35초, 2560x1440 홍보 영상을 만들었습니다. JetBrains 공식 계정의 게시물이므로 벤치마크가 아니라 쇼케이스로 보는 편이 맞습니다. 바꿔 쓸 시작 문장: "HyperFrames 스킬로 이 주소의 제품 홍보 영상을 35초로 만들어 줘. 문구와 화면은 사이트에서 가져와."
 
 <a id="product-launch-06"></a>
-### 14. 직접 설계한 DIN 레일 케이스 홍보 애니메이션
+### 26. 직접 설계한 DIN 레일 케이스 홍보 애니메이션
 
 작성자 [@VectorCrossProd](https://x.com/VectorCrossProd) · 10초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=product-launch-06#product-launch-06)** · [원본 게시물](https://x.com/VectorCrossProd/status/2104093497561436573)
 
@@ -517,7 +795,7 @@ https://github.com/user-attachments/assets/8a7f67f6-f39c-4d14-9868-fc5ac3b860d6
 작성자는 먼저 Claude Code에 기존 PCB용 3D 프린팅 케이스와 STL 파일을 설계시키고, 같은 부품의 홍보 애니메이션을 요청했습니다. 케이스, STL, 10초 1920x1080 영상이 모두 프롬프트에서 나왔습니다. 바꿔 쓸 시작 문장: "이 케이스의 10초 홍보 애니메이션을 만들어 줘. 1920x1080, 기판을 감싸며 조립되는 모습으로."
 
 <a id="product-launch-07"></a>
-### 15. Remotion으로 만든 Notion 기능 트레일러
+### 27. Remotion으로 만든 Notion 기능 트레일러
 
 작성자 [@wustep](https://x.com/wustep) · 32초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=product-launch-07#product-launch-07)** · [원본 게시물](https://x.com/wustep/status/2104610435571884086)
 
@@ -530,7 +808,7 @@ https://github.com/user-attachments/assets/16b5489f-039a-490f-9419-d1fbf53ae8a8
 Notion 직원이 주말 동안 Claude Opus 5.5(xhigh 단계)와 Remotion으로 새 기능 트레일러를 만들었습니다. 작성자는 최종본까지 33개 버전을 거쳤고 API 사용량도 상당했다고 하며, 제작 과정 문서를 공개했습니다. 영상은 약 32초, 1920x1080입니다. 바꿔 쓸 시작 문장: "Remotion으로 이 기능의 30초 트레일러를 만들어 줘. 버전마다 내가 검토할게."
 
 <a id="product-launch-08"></a>
-### 16. 20분 안에 만든 앱 런칭 영상
+### 28. 20분 안에 만든 앱 런칭 영상
 
 작성자 [@Miguel07Code](https://x.com/Miguel07Code) · 58초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=product-launch-08#product-launch-08)** · [원본 게시물](https://x.com/Miguel07Code/status/2102441708395041170)
 
@@ -543,7 +821,7 @@ https://github.com/user-attachments/assets/b7bff036-6b23-4ce6-8f8a-5cb2b04035d7
 작성자는 Claude Opus 5.5가 HyperFrames로 Shotbase 앱의 런칭 영상을 20분 안에 한 번에 만들었다고 합니다. 영상은 약 58초, 1920x1080입니다. 원본 프롬프트는 여기에 싣지 않았습니다. 바꿔 쓸 시작 문장: "HyperFrames로 내 앱의 55초 런칭 영상을 만들어 줘. 기능 목록과 슬로건은 아래와 같아."
 
 <a id="product-launch-09"></a>
-### 17. 프롬프트 두 개로 만든 Cosmos 홍보 영상
+### 29. 프롬프트 두 개로 만든 Cosmos 홍보 영상
 
 작성자 [@kaolti](https://x.com/kaolti) · 40초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=product-launch-09#product-launch-09)** · [원본 게시물](https://x.com/kaolti/status/2103481296018092204)
 
@@ -556,7 +834,7 @@ https://github.com/user-attachments/assets/c70459c7-be6a-44be-86a4-6e2e237eef9b
 작성자는 HyperFrames에서 참고 이미지 없이 프롬프트 두 개만으로 이 홍보 영상을 만들었고, 길이는 약 40초, 1920x1080입니다. 프롬프트는 원 게시물 스레드에 있고 여기에는 옮기지 않았습니다. 바꿔 쓸 시작 문장: "HyperFrames로 무드보드 앱의 40초 홍보 영상을 만들어 줘. 먼저 콘셉트와 대본, 그다음 애니메이션."
 
 <a id="product-launch-10"></a>
-### 18. UX 설계 결정을 설명하는 애니메이션
+### 30. UX 설계 결정을 설명하는 애니메이션
 
 작성자 [@moguzbulbul](https://x.com/moguzbulbul) · 42초 · 4:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=product-launch-10#product-launch-10)** · [원본 게시물](https://x.com/moguzbulbul/status/2104206095313215591)
 
@@ -568,13 +846,573 @@ https://github.com/user-attachments/assets/1a29ce3c-bf9d-4122-8e10-8c1af0d63734
 
 작성자는 면접에서 UX 결정을 설명하기 어려워 Opus 5.5로 애니메이션 사례를 만들었고, 쓴 스킬을 공유할지 물었습니다. 영상은 약 42초, 1600x1200입니다. 바꿔 쓸 시작 문장: "이 UX 사례를 4:3 애니메이션으로 만들어 줘. 문제, 설계 결정 세 가지의 전후 비교, 결과 순서로."
 
+<a id="product-launch-11"></a>
+### 31. 쇼릴 스타일 40초 Distilbook 홍보 영상
+
+작성자 [@ajith_io](https://x.com/ajith_io) · 40초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=product-launch-11#product-launch-11)** · [원본 게시물](https://x.com/ajith_io/status/2103469807375208546)
+
+Distilbook을 먼저 조사하게 한 뒤 포트폴리오 쇼릴 수준으로 40초 런칭 영상을 만들게 합니다.
+
+<a href="https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=product-launch-11#product-launch-11"><img src="https://media.apiko.app/prompts/claude-opus-5-5-video-prompts/product-launch-11.webp" width="560" alt="쇼릴 스타일 40초 Distilbook 홍보 영상 – Claude Opus 5.5"></a>
+
+**프롬프트:**
+
+```text
+Research Distilbook.Make a dynamic 40-second motion graphics video on Distilbook that shows what an incredible motion designer you are. like it's your showreel - Go all out.
+```
+
+<a id="product-launch-12"></a>
+### 32. 웹 자산을 긁어 만든 SaaS 런칭 영상
+
+작성자 [@moritzkremb](https://x.com/moritzkremb) · 46초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=product-launch-12#product-launch-12)** · [원본 게시물](https://x.com/moritzkremb/status/2103066071838466494)
+
+유명 SaaS를 직접 고르고 웹에서 실제 이미지를 받아와 X 스타일 46초 홍보 영상으로 만듭니다.
+
+<a href="https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=product-launch-12#product-launch-12"><img src="https://media.apiko.app/prompts/claude-opus-5-5-video-prompts/product-launch-12.webp" width="560" alt="웹 자산을 긁어 만든 SaaS 런칭 영상 – Claude Opus 5.5"></a>
+
+**프롬프트:**
+
+```text
+I want you to create a highly professional SaaS product launch video. Go and find some SaaS, preferably just one that people know, so it's easier to identify with it. Pick that, and then make sure to get actual assets and images and all of that stuff from the internet. Turn it into these typical, very professionally edited, motion-graphics-styled product launch videos that you see people making on Twitter when they launch new SaaS products (which are showing off the features, the benefits, and all of these things).
+```
+
+<a id="product-launch-13"></a>
+### 33. 조각이 모여 완성되는 TypingMind 로고 리빌
+
+작성자 [@tdinh_me](https://x.com/tdinh_me) · 21초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=product-launch-13#product-launch-13)** · [원본 게시물](https://x.com/tdinh_me/status/2103704250329301409)
+
+요소들이 서서히 조립되며 TypingMind 로고가 드러나는 21초 전환 영상을 한 문장으로 요청했습니다.
+
+<a href="https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=product-launch-13#product-launch-13"><img src="https://media.apiko.app/prompts/claude-opus-5-5-video-prompts/product-launch-13.webp" width="560" alt="조각이 모여 완성되는 TypingMind 로고 리빌 – Claude Opus 5.5"></a>
+
+**프롬프트:**
+
+```text
+Create an impressive motion design video of a slow-reveal transition that assembles and eventually reveals the TypingMind logo.
+```
+
+<a id="product-launch-14"></a>
+### 34. 코드베이스를 통째로 읽고 만든 Wrapscribe 홍보 영상
+
+작성자 [@shribuilds](https://x.com/shribuilds) · 41초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=product-launch-14#product-launch-14)** · [원본 게시물](https://x.com/shribuilds/status/2102827288190689364)
+
+저장소 전체를 훑어 기능을 파악한 뒤 41초짜리 세련된 런칭 영상으로 엮어 내게 했습니다.
+
+<a href="https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=product-launch-14#product-launch-14"><img src="https://media.apiko.app/prompts/claude-opus-5-5-video-prompts/product-launch-14.webp" width="560" alt="코드베이스를 통째로 읽고 만든 Wrapscribe 홍보 영상 – Claude Opus 5.5"></a>
+
+**프롬프트:**
+
+```text
+Make a modern slick and punchy video for wrapscribe, check the wholebase to learn more about the features
+```
+
+<a id="product-launch-15"></a>
+### 35. Kody 30초 홍보: 리서치부터 Dropbox 업로드까지
+
+작성자 [@kentcdodds](https://x.com/kentcdodds) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=product-launch-15#product-launch-15)** · [원본 게시물](https://x.com/kentcdodds/status/2103638102333858193)
+
+쇼릴 프롬프트에 Kody 제품 조사를 붙이고, 여러 버전을 뽑아 Dropbox 저장 후 Discord로 링크를 보내게 했습니다.
+
+<a href="https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=product-launch-15#product-launch-15"><img src="https://media.apiko.app/prompts/claude-opus-5-5-video-prompts/product-launch-15.webp" width="560" alt="Kody 30초 홍보: 리서치부터 Dropbox 업로드까지 – Claude Opus 5.5"></a>
+
+**프롬프트:**
+
+```text
+make a dynamic 30-second motion graphics video that shows what an incredible motion designer you are, like it's your showreel for a résumé. go all out. Topic: Kody. Goal: make it click for people.
+
+Start with research. You make all decisions. Feel free to make multiple videos. Output to my Dropbox and message me on discord with links.
+```
+
+<a id="product-launch-16"></a>
+### 36. 사운드를 갖춘 세로형 Lightspark 홍보 쇼츠
+
+작성자 [@davidmarcus](https://x.com/davidmarcus) · 23초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=product-launch-16#product-launch-16)** · [원본 게시물](https://x.com/davidmarcus/status/2103275618045686217)
+
+두 문장으로 바로 실전 투입 가능한 수준의 사운드 포함 세로형 소셜 홍보 영상을 요청했습니다.
+
+<a href="https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=product-launch-16#product-launch-16"><img src="https://media.apiko.app/prompts/claude-opus-5-5-video-prompts/product-launch-16.webp" width="320" alt="사운드를 갖춘 세로형 Lightspark 홍보 쇼츠 – Claude Opus 5.5"></a>
+
+**프롬프트:**
+
+```text
+make a punchy and modern short video for social that promotes @lightspark capabilities. Needs to be production grade with sound
+```
+
+<a id="product-launch-17"></a>
+### 37. 웹사이트 링크만 넘겨 만든 Presentify 런칭 영상
+
+작성자 [@rampatra_](https://x.com/rampatra_) · 27초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=product-launch-17#product-launch-17)** · [원본 게시물](https://x.com/rampatra_/status/2104134969622728835)
+
+쇼릴 프롬프트에 Presentify 사이트 주소를 붙여 27초짜리 앱 홍보 영상으로 바꿨습니다.
+
+<a href="https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=product-launch-17#product-launch-17"><img src="https://media.apiko.app/prompts/claude-opus-5-5-video-prompts/product-launch-17.webp" width="560" alt="웹사이트 링크만 넘겨 만든 Presentify 런칭 영상 – Claude Opus 5.5"></a>
+
+**프롬프트:**
+
+```text
+Make a dynamic 15-30 second motion graphics video that shows what an incredible motion designer you are, like it's your showreel for a résumé. go all out.
+
+It should be a launch video for http://presentifyapp.com, app store link -
+```
+
+<a id="product-launch-18"></a>
+### 38. XML 구조화 120 BPM 단일 도형 UI 모핑 템플릿
+
+작성자 [@verbove](https://x.com/verbove) · 20초 · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=product-launch-18#product-launch-18)** · [원본 게시물](https://x.com/verbove/status/2103483957266268381)
+
+제품 정보와 8~12개 실제 UI 상태를 먼저 받아 커서 조작에 맞춰 끊김 없이 변형시키고 세 가지 비율로 동시 출력합니다.
+
+<a href="https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=product-launch-18#product-launch-18"><img src="https://media.apiko.app/prompts/claude-opus-5-5-video-prompts/product-launch-18.webp" width="560" alt="XML 구조화 120 BPM 단일 도형 UI 모핑 템플릿 – Claude Opus 5.5"></a>
+
+**프롬프트:**
+
+```text
+<inputs>
+Ask me for:
+• my product + URL
+• 8–12 UI states that tell its story
+• the real data shown in each state
+• brand colors + fonts + accent color
+• required formats (1:1, 16:9, 9:16)
+</inputs>
+
+<rules>
+One HTML file. One canvas
+One draw(t) function
+
+No CSS transitions
+No timers
+No state carried between frames
+
+One shape, never cut
+
+Every state is the same element changing size, radius and color while the content swaps
+
+A cursor drives the sequence with real clicks, typing and one drag
+
+Real UI. Real data. No placeholders.
+
+</rules>
+<structure>
+120 BPM grid
+
+Something happens on every bea
+
+logo → button → handle field → “is this you?” → loader → pin → globe filling with users → matches → tabs → RSVP → search → logo
+
+</structure>
+
+<motion>
+Closed-form springs everywhere with only a tiny overshoot.
+
+If a value changes target multiple times, sum one spring per change
+
+Content enters after its container starts morphing and leaves before the next morph so text never overlaps
+
+Use a short blur on transitions
+
+Never fade black directly into the accent color. Move an accent element between states instead
+
+Make tab indicators stretch by putting each edge on a different spring
+
+Zoom the camera so every state fills the frame
+
+Make the last frame equal the first so the whole thing loops
+</motion>
+
+<export>
+First render one frame per beat as a contact sheet
+
+Fix anything cramped or broken
+
+Then render every frame in headless Chrome at 60fps, averaging 6 subframes for motion blur
+
+Pipe into ffmpeg:
+H.264 + yuv420p
+
+Export all aspect ratios in parallel
+</export>
+```
+
+<a id="product-launch-19"></a>
+### 39. Git 브랜치 에셋으로 만든 Lovelee 아기돼지 9:16 티저
+
+작성자 [@jackfriks](https://x.com/jackfriks) · 20초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=product-launch-19#product-launch-19)** · [원본 게시물](https://x.com/jackfriks/status/2103132260589338762)
+
+새 브랜치의 돼지 캐릭터 에셋을 가져와 우체통에 러브레터를 보내는 세로형 단편 끝에 앱을 재치 있게 띄웁니다.
+
+<a href="https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=product-launch-19#product-launch-19"><img src="https://media.apiko.app/prompts/claude-opus-5-5-video-prompts/product-launch-19.webp" width="320" alt="Git 브랜치 에셋으로 만든 Lovelee 아기돼지 9:16 티저 – Claude Opus 5.5"></a>
+
+**프롬프트:**
+
+```text
+can you help me use the pig assets on new branch of lovelee to make a 9:16 short story animation with sound effects about the pig sending his partner love notes in the mailbox and make it fun and good tease app at end?
+```
+
+<a id="product-launch-20"></a>
+### 40. 캐릭터에서 지구돋이까지 끊김 없이 변형되는 28초 의식의 흐름
+
+작성자 [@leo_xiaolei](https://x.com/leo_xiaolei) · 28초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=product-launch-20#product-launch-20)** · [원본 게시물](https://x.com/leo_xiaolei/status/2102724347446305104)
+
+TypeScript와 Canvas 2D로 뉴런·프리즘·해바라기·은하·블랙홀 10개 장면을 크로스페이드 없이 모핑으로 잇습니다.
+
+<a href="https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=product-launch-20#product-launch-20"><img src="https://media.apiko.app/prompts/claude-opus-5-5-video-prompts/product-launch-20.webp" width="560" alt="캐릭터에서 지구돋이까지 끊김 없이 변형되는 28초 의식의 흐름 – Claude Opus 5.5"></a>
+
+**프롬프트:**
+
+```text
+你现在是 Claude Opus 5.5，作为资深创意编程工程师（Creative Coder）、动态设计师（Motion Designer）与前端动画工程师。
+你的任务是复现我所提供的参考视频中的视觉语言、节奏律动、转场逻辑以及整体氛围质感。
+核心目标不是做一个常规网页。
+核心目标是使用代码构建一部全程序化生成、具备电影质感且能够自动播放的动画短片。
+最终成片应呈现出精致的手作动态设计（Motion Design）质感，而非一堆网页组件的拼接。
+1. 项目目标
+基于参考视频，构建一部时长 25–30 秒的程序化动画短片。
+整段动画需串联多个视觉意象：
+可爱角色
+→ 神经元 / 电流脉冲结构
+→ 三棱镜与彩虹色散
+→ 几何色彩构型
+→ 向日葵
+→ 螺旋星系
+→ 黑洞
+→ 宇宙隧道
+→ 地球升起（地出）
+→ 回归角色
+最核心的要求：
+绝对不要做成互相割裂的幻灯片切换。
+每一个场景都必须自然地在视觉上形变过渡至下一个场景。
+运用手段包括：
+形状渐变（Morphing）
+粒子过渡（Particle transitions）
+缩放过渡（Scale transitions）
+镜头推进（Camera pushes）
+径向展开过渡（Radial transitions）
+溶解渗透（Dissolves）
+实体到实体的几何形变（Object-to-object transformations）
+色彩连续性（Color continuity）
+运动动量延续（Motion continuity）
+整部动画应当呈现为一次连贯流动的“意识流”。
+2. 技术栈
+技术选用：
+Vite
+TypeScript
+HTML Canvas 2D
+requestAnimationFrame
+确定性时间轴系统（Deterministic timeline system）
+程序化图形生成（Procedural graphics）
+可复用的场景模块
+仅在对以下视觉实现有实质性帮助时，才允许引入 Three.js：
+星系
+黑洞
+地球
+镜头景深
+切勿无端引入重型依赖库。
+除非有不可替代的理由，否则避免使用 React。
+这是一项动画短片工程，而非 UI 应用。
+3. 画布参数设定
+设计基准分辨率：1920 × 1080
+画面宽高比：16:9
+目标帧率：30 FPS
+动画必须支持自适应响应式缩放，同时严格保持 16:9 的设计坐标系。
+必须正确处理 devicePixelRatio，确保动画在高分屏（Retina / High-DPI）上清晰锐利。
+4. 视觉风格
+参考范本具有插画风科普动画的质感。
+目标视觉特征：
+手绘质感
+微带瑕疵的不规则形状
+细微的线条抖动感（Line wobble）
+柔和的肌理纹理
+有机自然而非机械生硬的几何体
+灵动俏皮却不失高级感
+干净通透的构图
+清晰鲜明的剪影造型
+克制但极具表现力的配色方案
+避免出现：
+泛滥的通用 SaaS 插画风
+扁平化企业图标感
+冗余的 UI 界面元素
+拟真写实风格（Photorealism）
+赛博朋克美学
+过度的霓虹光污染
+千篇一律的 AI 生成式渐变
+带有素材库库感的素材
+5. 配色导向
+主背景色：
+暖奶油色 / 米白色
+例如：#F2E8CF
+深色宇宙场景：
+深海蓝
+暗紫色
+近乎纯黑的夜空蓝
+点缀高光色：
+橙色
+向日葵黄
+紫罗兰
+青色
+洋红
+柔红
+克制且克制地使用渐变色。
+色彩在不同场景间应保持过渡流动，而非突兀瞬变。
+6. 肌理与质感
+生成细腻的程序化纸张质感。
+可选实现路径：
+低透明度的随机噪点
+背景亮度的细微不均
+轻微的颗粒感叠加层（Grain overlay）
+质感需清晰可感知，但绝不能喧宾夺主。
+禁止加载体积庞大的纸张实拍贴图资源。
+尽量全部采用程序化计算生成。
+7. 动画时间轴
+搭建统一的中控时间轴系统。
+时间参考规划：
+0.0s – 4.0s：角色登场
+4.0s – 7.5s：神经元 / 电流脉冲网络
+7.5s – 10.0s：三棱镜 / 光线色散
+10.0s – 13.5s：色彩几何 → 向日葵
+13.5s – 17.0s：向日葵 → 螺旋星系
+17.0s – 20.5s：星系 → 黑洞
+20.5s – 23.5s：黑洞 → 宇宙隧道 / 光柱
+23.5s – 27.0s：地出（Earth Rise）
+27.0s – 30.0s：回归角色
+以上时间分配非死板硬性规定，若有助于增强视觉韵律与节奏感，可按需微调。
+8. 场景 01 — 角色
+时长： 约 0–4 秒。
+绘制一个简洁可爱的矩形橙色小生物。
+特征：
+圆角矩形身体
+小短腿
+极简的面部特征
+轻微不对称的手绘轮廓线条
+亲和灵动的性格表现
+动画细节：
+小生物从画外缓缓走向画面中央。
+行走动画需包含：
+身体起伏颠簸（Bounce）
+双腿交替摆动
+轻微的身体倾角晃动
+细腻的挤压与拉伸（Squash and stretch）
+避免机械僵硬的匀速运动。
+充分应用缓动曲线（Easing）与次级跟随动作（Secondary motion）。
+场景尾声：
+小生物对身旁浮现的事物产生反应。
+该反应动作将直接触发下一阶段的转场。
+9. 角色 → 神经元转场
+不要生硬剪辑。
+过渡方案：
+角色身旁亮起一个微小的光点。
+光点逐渐扩散放大。
+细小的分支线开始从中抽枝蔓延。
+镜头向前推近。
+在逐渐膨胀铺展的网络对比下，角色身形显现得越来越小。
+最终，神经元脉络结构铺满整个屏幕。
+10. 场景 02 — 神经网络
+时长： 约 4–7.5 秒。
+具象化一种介于以下元素之间的视觉形态：
+神经元 / 生物电 / 分支生物形态 / 闪电脉冲。
+使用程序化分形/分支算法生成。
+节点伴随脉冲呼吸。
+信号流沿各个分支游走传导。
+要求：
+动态电脉冲流动
+有机自然的分支几何体
+微小的飞溅火花粒子
+线条粗细富于节奏变化
+兼具可控的随机感
+切勿做成千篇一律的机器学习拓扑网络拓扑图。
+它应当充满生物活力与能量感。
+11. 神经元 → 三棱镜转场
+选中其中一条极为明亮的电脉冲分支。
+让这条分支逐渐拉直伸展。
+流动其中的能量凝聚为一束纯净的白色光束。
+神经网络的其余部分逐渐消隐在暗色背景中。
+白光光束横穿画面。
+精准投射射入一座三角形三棱镜。
+12. 场景 03 — 三棱镜
+时长： 约 7.5–10 秒。
+绘制一个手绘透明感的三棱镜。
+白光自一侧射入。
+经三棱镜折射并色散为：
+红、橙、黄、绿、青、蓝、紫。
+不要只画死板固定的彩虹线。
+需制作动态效果：
+光束到达的冲击动态
+三棱镜受光泛出的辉光
+色散铺开的过程
+细微的折射光线游移
+柔和的光晕泛光（Bloom）
+展开的光谱将作为承接后续画面的关键转场媒介。
+13. 三棱镜 → 色彩几何
+折射出的彩虹光束发生弯曲。
+逐步转化为同心圆弧。
+圆弧相互嵌套，化作多层旋转的同心圆环。
+镜头向视觉中心推近。
+三棱镜自然消隐退出视野。
+14. 场景 04 — 色彩光环
+时长： 约 10–11.5 秒。
+构建层层嵌套的彩色同心圆环。
+运动方式：
+缓慢旋转
+正反方向交错旋转
+微弱的呼吸式缩放
+有机微动的抖动摆动（Wobble）
+圆环线条需带有轻微的手作不完美质感。
+避免数学上绝对冷硬工整的圆周。
+15. 光环 → 向日葵
+缓慢改变圆环的几何拓扑结构。
+外侧圆环渐变分离为独立的花瓣。
+中心圆环转化为密布的向日葵葵花籽花盘。
+黄色逐渐占据视觉主导。
+整个演化形变过程需清晰可见。
+避免使用透明度淡入淡出（Crossfade）的偷懒手法。
+让观者能够直观看到一种几何形态如何演变为另一种生命形态。
+16. 场景 05 — 向日葵
+时长： 约 11.5–14 秒。
+生成一朵风格化的程序化向日葵。
+视觉构成：
+明亮的金黄花瓣
+温暖橙黄的花心
+深色螺旋状排列的花籽
+隐约可见的纤细花茎或植物形态
+动画表现：
+花瓣舒展盛放
+轻柔的生命呼吸感
+整体微微旋转
+籽粒螺旋排列运动
+若条件允许，葵花籽可采用斐波那契数列 / 黄金角分布算法生成。
+17. 向日葵 → 螺旋星系
+这将是整部短片视觉张力最强的转场之一。
+向日葵中心加速旋转。
+外围花瓣逐渐剥离脱散。
+每一片花瓣解构为一颗发光的星尘粒子。
+中心的花籽阵列向外螺旋扩张。
+色调柔和渐次推移：
+黄色
+→ 橙色
+→ 紫色
+→ 深蓝
+整朵向日葵无缝蜕变为一座旋转的旋涡星系。
+切忌使用简单的画面叠化淡出。
+18. 场景 06 — 螺旋星系
+时长： 约 14–17 秒。
+构建一座程序化生成的旋涡星系。
+要求：
+在性能允许的前提下布置成千上万个微型粒子
+采用对数螺线 / 旋臂分布规律
+极度明亮致密的星系核心
+错落点缀的背景繁星
+呈现深邃的空间纵深感
+镜头缓慢向前推进
+整体缓慢转动
+粒子需拥有丰富的透明度梯次与大小半径。
+避免机械匀质的死板星点分布。
+使用带有固定种子（Seeded Random）的随机算法，确保每次播放呈现的画面细节完全一致。
+19. 星系 → 黑洞
+星系中心区域的自转角速度逐渐加快。
+中央区域急剧暗沉塌缩。
+周围粒子开始加速环绕运转。
+沿切线方向将运动的粒子微微拉伸拖尾。
+中央的纯黑视界向外扩张。
+整个星系逐步转化为狂暴的吸积盘。
+20. 场景 07 — 黑洞
+时长： 约 17–20.5 秒。
+构建一座风格化的黑洞。
+要素：
+吞噬一切的纯黑球体核心
+炽热发光的吸积盘
+橙金交织的内层强光
+紫蓝晕染的外围辉光
+沿弯曲引力轨迹运动的粒子流
+可选实现：做近似引力透镜效果的视觉扭曲。
+无需苛求物理层面上严格精确的广义相对论模拟。
+以呈现上乘的视觉美感为第一优先级。
+镜头向视界面缓慢平稳推近。
+21. 黑洞 → 宇宙隧道
+镜头彻底穿透坠入中心黑暗。
+吸积盘受透视拉伸拉长为同心光环。
+周围星尘被径向拉伸成向外散射的放射线。
+营造出跃入时空隧道的穿梭沉浸感。
+22. 场景 08 — 宇宙隧道
+时长： 约 20.5–23.5 秒。
+构建由同心发光环或粒子光环构成的深邃通道。
+镜头高速向前飞行穿梭。
+重点注意：
+严禁使用老套庸俗的科幻“超空间跃迁（Hyperspace）”特效。
+严格维系短片一贯的插画手绘风味。
+临近该段尾声：
+通道中央骤然凝聚为一束笔直刺目的白色垂直光柱。
+23. 隧道 → 地球转场
+这道垂直光柱横向延展放平。
+其底边下沉拉平，化作一条地平线。
+地平线下方的大片幽黑转化为静谧的月球表面。
+一抹深邃纯净的幽蓝辉光在地平线后方缓缓漫溢升腾。
+24. 场景 09 — 地出（Earth Rise）
+时长： 约 23.5–27 秒。
+呈现一幅电影质感的大幅画面：一颗蔚蓝星球自幽暗的月球地平线后缓缓升起。
+地球细节包含：
+泛着光晕的蔚蓝大气层
+高度概括简化的云气流动
+提炼简化的陆地轮廓
+细腻柔和的外缘辉光
+除非绝对必要，否则严禁使用外部实拍 NASA 图片贴图。
+优先采用纯代码程序化 / 矢量风格化方式渲染。
+月表前景保持绝大部分深邃剪影。
+匹配极度舒缓沉稳的运镜节奏。
+此处应作为整部影片中最空灵宁静的高光时刻。
+25. 地球 → 角色转场
+镜头快速向地球表面的一处极亮星斑推近。
+那抹幽蓝辉光凝聚为一颗极小的球形光点。
+光球进一步缩小。
+背景底色褪去深黑，无缝褪回最初温润的暖奶油色。
+光点轻盈落在了最初那只小生物的身旁。
+镜头缓缓拉远回撤。
+26. 尾声终幕
+画面回归最初那只橙色小生物。
+小生物转过头，注视着身旁落下的微光小点。
+反应动作建议：
+眨一眨眼睛
+露出微笑
+
+轻轻雀跃蹦跳一下
+```
+
+<a id="product-launch-21"></a>
+### 41. 내 로고와 X 배너로 만든 15초 계정 홍보 영상
+
+작성자 [@fire_ozgur](https://x.com/fire_ozgur) · 15초 · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=product-launch-21#product-launch-21)** · [원본 게시물](https://x.com/fire_ozgur/status/2103459971174130104)
+
+개인 로고와 X 커버 이미지를 첨부해 계정 홍보용 15초 모션 그래픽을 만들어 달라는 터키어 요청입니다.
+
+<a href="https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=product-launch-21#product-launch-21"><img src="https://media.apiko.app/prompts/claude-opus-5-5-video-prompts/product-launch-21.webp" width="320" alt="내 로고와 X 배너로 만든 15초 계정 홍보 영상 – Claude Opus 5.5"></a>
+
+**프롬프트:**
+
+```text
+Ne kadar iyi bir grafik tasarımcısı olduğunu bilmek istiyorum. Bana bunu kanıtlamak için 15 saniyelik bir hareketli grafik videosu hazırlamanı istiyorum. Benim hesabımla ilgili bir tanıtım yapmanı istiyorum. Logo'mu ve  X'te kapak resmimi paylaşıyorum, bunları da kullan.
+```
+
+<a id="product-launch-22"></a>
+### 42. 월 방문자 100만 달성 MotionSites AI 런칭 영상
+
+작성자 [@viktoroddy](https://x.com/viktoroddy) · 54초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=product-launch-22#product-launch-22)** · [원본 게시물](https://x.com/viktoroddy/status/2103802280617402509)
+
+출시 8개월 만에 월 방문자 100만 명을 넘겼다는 한 문장만으로 54초짜리 성과 홍보 영상을 만들었습니다.
+
+<a href="https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=product-launch-22#product-launch-22"><img src="https://media.apiko.app/prompts/claude-opus-5-5-video-prompts/product-launch-22.webp" width="560" alt="월 방문자 100만 달성 MotionSites AI 런칭 영상 – Claude Opus 5.5"></a>
+
+**프롬프트:**
+
+```text
+Create a launch video for MotionSites AI, just hit 1 million monthly visitors after 8 months after launch.
+```
+
 <a id="explainer"></a>
 ## 🧑‍🏫 설명 영상
 
-> 30초 레시피부터 12분 강의까지 다양한 강의와 과학 해설입니다. · 10개
+> 30초 레시피부터 12분 강의까지 다양한 강의와 과학 해설입니다. · 20개
 
 <a id="explainer-01"></a>
-### 19. Manim 미분 강의와 edge-tts 내레이션
+### 43. Manim 미분 강의와 edge-tts 내레이션
 
 작성자 [@LinearUncle](https://x.com/LinearUncle) · 457초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=explainer-01#explainer-01)** · [원본 게시물](https://x.com/LinearUncle/status/2103128559174971663)
 
@@ -589,7 +1427,7 @@ https://github.com/user-attachments/assets/06ee4703-b1d8-4b89-9806-6ccfcc04e775
 ```
 
 <a id="explainer-02"></a>
-### 20. 12분짜리 Transformer 해설 영상
+### 44. 12분짜리 Transformer 해설 영상
 
 작성자 [@dotey](https://x.com/dotey) · 732초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=explainer-02#explainer-02)** · [원본 게시물](https://x.com/dotey/status/2103683057689522564)
 
@@ -611,7 +1449,7 @@ https://github.com/user-attachments/assets/313fdcf3-12cc-4970-b641-6582f3e24cc1
 ```
 
 <a id="explainer-03"></a>
-### 21. 프레임 렌더링으로 만든 중국 문명사 대서사
+### 45. 프레임 렌더링으로 만든 중국 문명사 대서사
 
 작성자 [@dotey](https://x.com/dotey) · 217초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=explainer-03#explainer-03)** · [원본 게시물](https://x.com/dotey/status/2103964025683927166)
 
@@ -631,7 +1469,7 @@ https://github.com/user-attachments/assets/9beec9a4-7735-4d36-9639-0bd007dfe4f0
 ```
 
 <a id="explainer-04"></a>
-### 22. 서로 다른 아홉 화풍으로 설명하는 재귀
+### 46. 서로 다른 아홉 화풍으로 설명하는 재귀
 
 작성자 [@emollick](https://x.com/emollick) · 75초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=explainer-04#explainer-04)** · [원본 게시물](https://x.com/emollick/status/2103688362960019567)
 
@@ -646,7 +1484,7 @@ A video explaining recursion, where every explanation about recursion has a radi
 ```
 
 <a id="explainer-05"></a>
-### 23. 사진 한 장으로 만든 네그로니 레시피 영상
+### 47. 사진 한 장으로 만든 네그로니 레시피 영상
 
 작성자 [@Ror_Fly](https://x.com/Ror_Fly) · 30초 · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=explainer-05#explainer-05)** · [원본 게시물](https://x.com/Ror_Fly/status/2102853258582880547)
 
@@ -661,7 +1499,7 @@ We're going to try a little test. Do you think you could render a recipe motion 
 ```
 
 <a id="explainer-06"></a>
-### 24. 분해해 볼 수 있는 래프터 3 로켓 엔진
+### 48. 분해해 볼 수 있는 래프터 3 로켓 엔진
 
 작성자 [@konstantinsaifo](https://x.com/konstantinsaifo) · 35초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=explainer-06#explainer-06)** · [원본 게시물](https://x.com/konstantinsaifo/status/2104094723887501736)
 
@@ -674,7 +1512,7 @@ https://github.com/user-attachments/assets/6f9b3002-f4d6-4e27-8d99-e205813de824
 작성자는 Claude Opus 5.5에게 로켓 엔진의 원리를 설명하는 인터랙티브 래프터 3 모델을 브라우저에서 만들게 했습니다. 단면을 열고, 두 추진제가 터보펌프를 지나는 길을 따라가고, 추력을 올려 충격 다이아몬드가 움직이는 모습을 볼 수 있습니다. 영상은 이 페이지의 화면 녹화로 약 35초입니다. 바꿔 쓸 시작 문장: "이 기계의 원리를 설명하는, 분해해 볼 수 있는 브라우저 인터랙티브 모델을 만들어 줘."
 
 <a id="explainer-07"></a>
-### 25. 종이 오리기풍 쌍둥이 역설, Canvas 1395프레임
+### 49. 종이 오리기풍 쌍둥이 역설, Canvas 1395프레임
 
 작성자 [@masahirochaen](https://x.com/masahirochaen) · 47초 · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=explainer-07#explainer-07)** · [원본 게시물](https://x.com/masahirochaen/status/2102722719502704941)
 
@@ -687,7 +1525,7 @@ https://github.com/user-attachments/assets/f79740bb-eb2c-4372-9b7d-fd24a53ca882
 프롬프트는 인기 예시 링크와 짧은 지시뿐이었습니다. Claude Code와 Opus 5.5가 Canvas로 종이 오리기풍 프레임 1395장을 그리고, JavaScript로 음악과 효과음을 만든 뒤 MP4로 변환했습니다. 렌더링은 약 2분, 영상은 46초, 1080x1080입니다. 바꿔 쓸 시작 문장: "특수상대성이론을 45초로 설명해 줘. 종이 오리기 스타일, 모든 프레임은 Canvas로, 소리도 코드로 만들어."
 
 <a id="explainer-08"></a>
-### 26. 3Blue1Brown 스타일 오토인코더 해설
+### 50. 3Blue1Brown 스타일 오토인코더 해설
 
 작성자 [@ng169onX](https://x.com/ng169onX) · 335초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=explainer-08#explainer-08)** · [원본 게시물](https://x.com/ng169onX/status/2103183904563998809)
 
@@ -700,7 +1538,7 @@ https://github.com/user-attachments/assets/028010a1-7874-44ad-a3a2-e88605d180c4
 작성자는 짧은 프롬프트 하나만 주었고, Manim 애니메이션과 MNIST로 실제 학습한 모델의 숫자, 로컬 음성 모델로 복제한 내레이션, 자체 음악이 들어간 약 5.5분 영상을 얻었다고 합니다. 게시물 도달 수가 낮아 공개된 세부 정보는 적습니다. 바꿔 쓸 시작 문장: "이 논문을 Manim으로 3Blue1Brown 스타일로 설명해 줘. 실제 학습한 예시와 내레이션 포함."
 
 <a id="explainer-09"></a>
-### 27. 코드만으로 만든 3분짜리 AI 역사
+### 51. 코드만으로 만든 3분짜리 AI 역사
 
 작성자 [@kimmonismus](https://x.com/kimmonismus) · 180초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=explainer-09#explainer-09)** · [원본 게시물](https://x.com/kimmonismus/status/2102844654169575547)
 
@@ -713,7 +1551,7 @@ https://github.com/user-attachments/assets/644e1b2a-c2b0-45d1-8782-67055943c599
 영상 전체를 Claude Code가 Remotion으로 작성했습니다. React와 TypeScript 약 7,400줄, 모든 이미지는 SVG와 Canvas로 그렸고 내레이션은 오픈소스 음성, 음악은 Python으로 합성했습니다. 작성자는 약 한 시간, 주간 한도의 7%를 썼다고 하며 결과는 3분, 1920x1080입니다. 바꿔 쓸 시작 문장: "Remotion으로 AI 역사 3분 영상을 만들어 줘. 스톡 영상과 이미지 생성 없이 전부 코드로 그려."
 
 <a id="explainer-10"></a>
-### 28. 에이전트가 밤새 다듬은 블랙홀 렌즈 실험실
+### 52. 에이전트가 밤새 다듬은 블랙홀 렌즈 실험실
 
 작성자 [@Voxyz_ai](https://x.com/Voxyz_ai) · 22초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=explainer-10#explainer-10)** · [원본 게시물](https://x.com/Voxyz_ai/status/2103117246860345550)
 
@@ -725,13 +1563,203 @@ https://github.com/user-attachments/assets/da053832-0663-4fa0-be0c-2ca1cd5bbf7a
 
 프롬프트 하나로 인터랙티브 블랙홀 페이지 초판을 만든 뒤, 매 라운드마다 검토자 둘이 문제를 P0~P2로 매기고 한 에이전트가 고치는 워크플로를 세 번 돌렸습니다. 전체 과정은 약 5시간 반이고, 영상은 결과물을 22초, 4K로 녹화한 것입니다. 바꿔 쓸 시작 문장: "인터랙티브 페이지로 만들고, 검토자 둘이 등급별 문제를 적고 세 번째가 P0를 고치는 라운드를 세 번 돌려 줘."
 
+<a id="explainer-13"></a>
+### 53. 인물 영상을 우하단 PIP + 라인아트 B-roll 세로 쇼츠로
+
+작성자 [@AxtonLiu](https://x.com/AxtonLiu) · 84초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=explainer-13#explainer-13)** · [원본 게시물](https://x.com/AxtonLiu/status/2102827887732932956)
+
+원본 음성과 자막을 살린 채 화자를 우하단 원형 PIP로 줄이고, 말하는 개념에 맞춰 선화 B-roll을 입힙니다.
+
+<a href="https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=explainer-13#explainer-13"><img src="https://media.apiko.app/prompts/claude-opus-5-5-video-prompts/explainer-13.webp" width="320" alt="인물 영상을 우하단 PIP + 라인아트 B-roll 세로 쇼츠로 – Claude Opus 5.5"></a>
+
+**프롬프트:**
+
+```text
+把 short-1.mp4 做成一条新的竖屏短片 short-1-v5.mp4：
+
+1. 我的人像缩小成右下角的圆形画中画，能看清我在讲话，不遮字幕。
+2. 主画面换成一段动画 B-roll，跟着我讲的内容走：我说到哪个概念，画面就画哪个概念。风格轻松有趣，线稿动画就可以，不要写实。
+3. 原声、原字幕、时长都不变。
+```
+
+<a id="explainer-14"></a>
+### 54. LLM 입력·출력 컨텍스트 창 작동 원리 애니메이션
+
+작성자 [@joaoli13](https://x.com/joaoli13) · 101초 · 5:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=explainer-14#explainer-14)** · [원본 게시물](https://x.com/joaoli13/status/2102805376466891137)
+
+크기가 다른 입력·출력 컨텍스트 창과 생성된 응답이 다시 입력으로 붙는 과정을 JS와 포르투갈어 라벨로 풀어냈습니다.
+
+<a href="https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=explainer-14#explainer-14"><img src="https://media.apiko.app/prompts/claude-opus-5-5-video-prompts/explainer-14.webp" width="560" alt="LLM 입력·출력 컨텍스트 창 작동 원리 애니메이션 – Claude Opus 5.5"></a>
+
+**프롬프트:**
+
+```text
+Faça uma animação javascript de como um LLM vai compondo na janela de contexto as perguntas do usuário e as respostas geradas. É importante diferenciar a janela de contexto de entrada da de saída, que normalmente possuem tamanhos diferentes, e deve-se mostrar também que a resposta que foi gerada na janela de contexto de saída é transferida e concatenada ào contexto  da janela de entrada. Deve ser claro e didático e pode ter labels em português
+
+PROMPT2:
+
+gere a animação no formato MP4 para download
+```
+
+<a id="explainer-15"></a>
+### 55. 터미널에서 액션 촬영장으로 이어지는 기능 설명
+
+작성자 [@daniel_mac8](https://x.com/daniel_mac8) · 29초 · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=explainer-15#explainer-15)** · [원본 게시물](https://x.com/daniel_mac8/status/2103824976713306214)
+
+터미널에서 ultracode 옵션을 고르는 장면으로 시작해 마스코트들이 액션 영상을 찍는 메타포로 전환됩니다.
+
+<a href="https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=explainer-15#explainer-15"><img src="https://media.apiko.app/prompts/claude-opus-5-5-video-prompts/explainer-15.webp" width="560" alt="터미널에서 액션 촬영장으로 이어지는 기능 설명 – Claude Opus 5.5"></a>
+
+**프롬프트:**
+
+```text
+I want to try something different here. You should act as a  world-class animator and create an animation to go along with an  X post that talks about how Ultra Code and Claude Code are now  much more relevant due to the efficiency of Opus 5.5. You can use it without annihilating your usage limits
+
+the style of the video here
+/Users/danielmcateer/Downloads/jvnZ3SyyxxajVatp.mp4
+
+What I had in mind was start with Claude Code in the terminal from the first attached video, with me navigating to the 'ultracode' reasoning effort, then exploding into a scene where the Claude icon characters similar to what's in the second video are shooting an action video and it's representing using Claude Code dynamic workflows editing a video.
+```
+
+<a id="explainer-16"></a>
+### 56. Magnific + Seedance로 만든 30초 도둑 추격 단편
+
+작성자 [@magnific](https://x.com/magnific) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=explainer-16#explainer-16)** · [원본 게시물](https://x.com/magnific/status/2102742654308245802)
+
+첨부 이미지를 첫 프레임과 화풍 기준으로 삼아 커피 마시던 경찰이 도둑을 쫓는 짧은 코미디를 완성했습니다.
+
+<a href="https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=explainer-16#explainer-16"><img src="https://media.apiko.app/prompts/claude-opus-5-5-video-prompts/explainer-16.webp" width="560" alt="Magnific + Seedance로 만든 30초 도둑 추격 단편 – Claude Opus 5.5"></a>
+
+**프롬프트:**
+
+```text
+Using Magnific, create a 30-second animated short with Seedance 2.5 Draft in 16:9.
+
+Use the attached image as the opening frame and visual reference. Keep the character designs, animation style, colors, and lighting consistent.
+
+The premise: a police officer’s coffee break is interrupted by a thief. Develop this into a complete mini-story with a clear setup, escalating action, and a funny payoff.
+
+You decide how the story unfolds, including the camera angles, shot lengths, pacing, and transitions. Add music and synchronized sound effects, with minimal dialogue.
+```
+
+<a id="explainer-17"></a>
+### 57. 색상환 중앙을 통과하며 설명하는 8가지 배색 원리
+
+작성자 [@koldo2k](https://x.com/koldo2k) · 22초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=explainer-17#explainer-17)** · [원본 게시물](https://x.com/koldo2k/status/2104114329322704965)
+
+12색상환이 돌아가며 각도·HEX 코드를 찍어 주고, 카메라가 원 안으로 다이빙하며 배색별 세계를 펼칩니다.
+
+<a href="https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=explainer-17#explainer-17"><img src="https://media.apiko.app/prompts/claude-opus-5-5-video-prompts/explainer-17.webp" width="560" alt="색상환 중앙을 통과하며 설명하는 8가지 배색 원리 – Claude Opus 5.5"></a>
+
+**프롬프트:**
+
+```text
+Explain the color wheel in a dynamic ~20-second motion graphics video, same energy as a motion designer''s showreel. Use the classic 12-hue artist''s wheel and cover eight color harmonies: complementary, split complementary, analogous, triadic, square, compound, monochromatic and shades. The wheel should spin and click into place while the colors get selected, and each harmony should be drawn as its own shape on the wheel. Make it a journey of colors, not a static diagram: every harmony becomes a full-screen world made from its palette, and the camera dives through the center of the wheel into the next one. Use short English captions with the name, the angle and the swatches with hex codes, and sound designed in code, synced to every spin and selection.
+```
+
+<a id="explainer-18"></a>
+### 58. 화이트 러시안 칵테일 레시피 30초 모션 그래픽
+
+작성자 [@Sarut0biSasuke](https://x.com/Sarut0biSasuke) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=explainer-18#explainer-18)** · [원본 게시물](https://x.com/Sarut0biSasuke/status/2103418429248069973)
+
+HTML/JS 애니메이션으로 빈 잔에 재료와 계량이 순서대로 채워지는 과정을 30초 안에 보여 줍니다.
+
+<a href="https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=explainer-18#explainer-18"><img src="https://media.apiko.app/prompts/claude-opus-5-5-video-prompts/explainer-18.webp" width="560" alt="화이트 러시안 칵테일 레시피 30초 모션 그래픽 – Claude Opus 5.5"></a>
+
+**프롬프트:**
+
+```text
+Render a recipe motion graphic animation using JavaScript or HTML (whatever you think will produce the best result) to show the full recipe for a White Russian from start to finish, empty glass to completed cocktail. Explainer video style, showing the ingredients and measurements as they go into the glass. It should be a 30s video.
+```
+
+<a id="explainer-19"></a>
+### 59. 스페인어 세 마디로 만든 SEO vs GEO 설명 영상
+
+작성자 [@oscarmartin](https://x.com/oscarmartin) · 33초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=explainer-19#explainer-19)** · [원본 게시물](https://x.com/oscarmartin/status/2102731669853573582)
+
+'이런 영상도 가능해?', 'SEO와 GEO 차이 설명해 줘', '효과와 오디오도 넣어 줘' 세 줄로 32초 영상을 만들었습니다.
+
+<a href="https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=explainer-19#explainer-19"><img src="https://media.apiko.app/prompts/claude-opus-5-5-video-prompts/explainer-19.webp" width="560" alt="스페인어 세 마디로 만든 SEO vs GEO 설명 영상 – Claude Opus 5.5"></a>
+
+**프롬프트:**
+
+```text
+1. Te puedo pedir a ti una animación de ese tipo?
+2. Puedes explicar el concepto de SEO VS GEO
+3. puedes añadirle efectos y audio?
+```
+
+<a id="explainer-20"></a>
+### 60. Lemo-Opuscar 영상 스킬을 설명하는 화이트보드 튜토리얼
+
+작성자 [@lemomo_ai](https://x.com/lemomo_ai) · 71초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=explainer-20#explainer-20)** · [원본 게시물](https://x.com/lemomo_ai/status/2104070024575242622)
+
+화이트보드 설명 스타일로 특정 영상 제작 스킬 사용법을 풀어낸 71초 튜토리얼입니다.
+
+<a href="https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=explainer-20#explainer-20"><img src="https://media.apiko.app/prompts/claude-opus-5-5-video-prompts/explainer-20.webp" width="560" alt="Lemo-Opuscar 영상 스킬을 설명하는 화이트보드 튜토리얼 – Claude Opus 5.5"></a>
+
+**프롬프트:**
+
+```text
+Create a tutorial video explaining how to create videos using Lemo-Opuscar skill (Opus 5.5) , in a [Whiteboard Explainer] style.
+```
+
+<a id="explainer-21"></a>
+### 61. 실제 랜덤 워크를 시뮬레이션한 60초 광자 여행 해설
+
+작성자 [@AstroTheWizard](https://x.com/AstroTheWizard) · 60초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=explainer-21#explainer-21)** · [원본 게시물](https://x.com/AstroTheWizard/status/2103629247751618782)
+
+태양 내부 광자의 랜덤 워크를 순수 JS 60fps로 계산하고 TTS, 자막, 씬별 작곡과 자가 검수 루프까지 자율 처리했습니다.
+
+<a href="https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=explainer-21#explainer-21"><img src="https://media.apiko.app/prompts/claude-opus-5-5-video-prompts/explainer-21.webp" width="560" alt="실제 랜덤 워크를 시뮬레이션한 60초 광자 여행 해설 – Claude Opus 5.5"></a>
+
+**프롬프트:**
+
+```text
+I want you to make a 60-second, fully animated explainer video, end to end, completely on your own. I'm stepping away from my computer, so work autonomously until it's done. Don't stop to ask me questions; make the calls yourself and tell me what you decided at the end.
+
+Topic: the journey of photons
+
+Style: whimsical, charming, storybook. Give the photon a personality. It should feel like a professional motion-design studio made it, not "AI video". The whole thing should be a pure JavaScript animation, rendered from code frame by frame. Don't use AI video generators for the visuals. I've seen the videos people are posting from Opus 5.5 (kinetic typography reels, continuous infinite zooms, data-driven explainers like The Pudding or 3Blue1Brown), and what makes them great is that they're code-rendered: crisp, precise, with a coherent design system and one strong formal idea per scene. Aim for that bar or above.
+
+Make it genuinely educational and accurate. Where you can, simulate the real thing: the random walk should be an actual random walk, not a drawing of one. Include real numbers (core temperature, distance, travel time, years inside the Sun) and be honest about uncertainty in the estimates. Use humor and visual gags to keep attention: onomatopoeia, little characters, callbacks. Put what was happening on Earth during those 100,000 years alongside the photon's timeline.
+
+Deliverable: 1920x1080 at 60fps, exactly 60 seconds, with:
+- A voiceover script you write yourself, voiced with the highest-quality text-to-speech model you can access
+- Burned-in captions, since most people watch on X with the sound off
+- An original music score that fits the whimsical tone and changes with each scene
+- Sound design synced exactly to the on-screen action (every bounce, pop, whoosh and ding)
+- A professional mix: music ducks under the voice, mastered to streaming loudness
+
+You write the script, design the characters, pick the typography and palette, compose the music, and build the animation engine. Use any tools and resources you can find access to: open fonts, sample libraries, open-source models. Use whatever works.
+
+Quality is paramount. Build verification loops: render stills of every scene and review them critically, check transitions frame by frame, measure the audio mix numerically, fix what's weak and re-render. Don't hand me a first draft. Hand me something you'd put your name on. Also give me the source code so it's reproducible
+```
+
+<a id="explainer-22"></a>
+### 62. 토크 영상 빈틈을 메우는 HyperFrames 풀스크린 인서트 35~50개
+
+작성자 [@theviclaw](https://x.com/theviclaw) · 16초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=explainer-22#explainer-22)** · [원본 게시물](https://x.com/theviclaw/status/2103896101120356793)
+
+에피소드 컷을 훑으며 챕터당 최소 2개씩 이미지 없는 순수 JS 풀스크린 그래픽을 HyperFrames와 Tesseract로 끼워 넣습니다.
+
+<a href="https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=explainer-22#explainer-22"><img src="https://media.apiko.app/prompts/claude-opus-5-5-video-prompts/explainer-22.webp" width="560" alt="토크 영상 빈틈을 메우는 HyperFrames 풀스크린 인서트 35~50개 – Claude Opus 5.5"></a>
+
+**프롬프트:**
+
+```text
+Go through the entire [episode] cut and add full-screen animations and graphics wherever they help. Be aggressive and over-inclusive: 35–50 moments, at least 2 per chapter. The goal is to fill empty talking-head time, explain ideas, and create visual hooks.
+
+Style. Pick an aesthetic that's genuinely interesting and very, very cool, built in JavaScript with HyperFrames and assembled in Tesseract. Inspiration (all JS, no image assets):
+```
+
 <a id="storyboard-to-video"></a>
 ## 🗂️ 스토리보드에서 영상으로
 
 > Claude가 샷을 기획하고 MCP나 스크립트로 이미지와 영상 도구를 조작합니다. · 4개
 
 <a id="storyboard-to-video-01"></a>
-### 29. 빈티지 콜라주 세계를 통과하는 무한 줌
+### 63. 빈티지 콜라주 세계를 통과하는 무한 줌
 
 작성자 [@koldo2k](https://x.com/koldo2k) · 20초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=storyboard-to-video-01#storyboard-to-video-01)** · [원본 게시물](https://x.com/koldo2k/status/2103129343253778767)
 
@@ -772,7 +1800,7 @@ Show me screenshots before each expensive step.
 ```
 
 <a id="storyboard-to-video-02"></a>
-### 30. Krea MCP로 10분 만에 만든 단편
+### 64. Krea MCP로 10분 만에 만든 단편
 
 작성자 [@angrypenguinPNG](https://x.com/angrypenguinPNG) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=storyboard-to-video-02#storyboard-to-video-02)** · [원본 게시물](https://x.com/angrypenguinPNG/status/2102829318875537683)
 
@@ -785,7 +1813,7 @@ https://github.com/user-attachments/assets/a95a6bb8-3940-4533-a5bf-af2226380d13
 작성자는 Krea MCP를 Claude에 연결했고, Opus 5.5가 약 10분 만에 30초, 1280x720 단편을 한 번에 만들었다고 합니다. 생성 비용은 게시물에 적혀 있습니다. 바꿔 쓸 시작 문장: "연결된 MCP로 30초 단편 대본을 쓰고 샷을 생성해 이어 붙여 줘. 먼저 계획부터 보여 줘."
 
 <a id="storyboard-to-video-03"></a>
-### 31. 일본어 세로 리뷰 쇼츠: 도해, 음성, 오프닝
+### 65. 일본어 세로 리뷰 쇼츠: 도해, 음성, 오프닝
 
 작성자 [@masahirochaen](https://x.com/masahirochaen) · 57초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=storyboard-to-video-03#storyboard-to-video-03)** · [원본 게시물](https://x.com/masahirochaen/status/2103872865770836012)
 
@@ -798,7 +1826,7 @@ https://github.com/user-attachments/assets/6a30d473-9d1c-44fb-9c00-b47a0ef18f56
 작성자는 도해 애니메이션에 Claude Opus 5.5, 복제한 목소리에 Gemini 3.8 Flash TTS, 오프닝의 얼굴과 목소리에 Seedance 2.5를 썼습니다. 결과는 57초, 1080x1920 쇼츠입니다. 바꿔 쓸 시작 문장: "이 대본을 9:16 깔끔한 도해 애니메이션으로 만들어 줘. 앞부분에 진행자 클립 자리를 비우고 음성에 맞추기 쉬운 타이밍으로."
 
 <a id="storyboard-to-video-04"></a>
-### 32. 두 시간 만에 만든 8스테이지 공성 게임과 예고편
+### 66. 두 시간 만에 만든 8스테이지 공성 게임과 예고편
 
 작성자 [@KanaWorks_AI](https://x.com/KanaWorks_AI) · 60초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=storyboard-to-video-04#storyboard-to-video-04)** · [원본 게시물](https://x.com/KanaWorks_AI/status/2102684116525437206)
 
@@ -813,10 +1841,10 @@ https://github.com/user-attachments/assets/7d1a0114-a5da-4dc9-91d1-95ba0e9af13d
 <a id="music-video"></a>
 ## 🎵 뮤직비디오
 
-> 긴 자율 실행과 비트 싱크 영상으로, 에이전트가 챕터를 나눠 그리기도 합니다. · 6개
+> 긴 자율 실행과 비트 싱크 영상으로, 에이전트가 챕터를 나눠 그리기도 합니다. · 15개
 
 <a id="music-video-01"></a>
-### 33. "Claude Pop" 뮤직비디오: 12시간 자율 실행
+### 67. "Claude Pop" 뮤직비디오: 12시간 자율 실행
 
 작성자 [@donaldjewkes](https://x.com/donaldjewkes) · 142초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=music-video-01#music-video-01)** · [원본 게시물](https://x.com/donaldjewkes/status/2102801274173587569)
 
@@ -838,7 +1866,7 @@ make no mistakes.
 ```
 
 <a id="music-video-02"></a>
-### 34. C/C++와 OpenGL로 만든 90년대 데모씬
+### 68. C/C++와 OpenGL로 만든 90년대 데모씬
 
 작성자 [@gandamu_ml](https://x.com/gandamu_ml) · 383초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=music-video-02#music-video-02)** · [원본 게시물](https://x.com/gandamu_ml/status/2102919394775220530)
 
@@ -855,7 +1883,7 @@ I would like you to create a kickass, impressive 1990s style demoscene demo usin
 ```
 
 <a id="music-video-03"></a>
-### 35. p5.brush와 병렬 에이전트로 그린 뮤직비디오
+### 69. p5.brush와 병렬 에이전트로 그린 뮤직비디오
 
 작성자 [@other__reality](https://x.com/other__reality) · 157초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=music-video-03#music-video-03)** · [원본 게시물](https://x.com/other__reality/status/2102514581684052169)
 
@@ -868,7 +1896,7 @@ https://github.com/user-attachments/assets/19ac1237-6adb-4482-ac44-5e96bab89bfd
 Claude는 병렬 서브에이전트용 애니메이션 가이드와 스토리보드를 쓰고, 영상을 챕터 아홉 개로 나눠 각각 파일 하나로 만들었습니다. p5.js와 p5.brush로 그린 프레임을 헤드리스 Chrome으로 렌더링해 FFmpeg으로 인코딩했습니다. 전체 애니메이션에 약 45분이 걸렸고 곡은 작성자의 것이 아닙니다. 영상은 약 157초, 1920x1080입니다. 바꿔 쓸 시작 문장: "스토리보드와 애니메이션 가이드를 먼저 쓰고, 병렬 에이전트가 챕터 하나씩 p5.brush로 그리게 한 뒤 헤드리스 Chrome과 FFmpeg으로 렌더링해 줘."
 
 <a id="music-video-04"></a>
-### 36. 같은 브리프를 Midjourney와 무드보드로 다시
+### 70. 같은 브리프를 Midjourney와 무드보드로 다시
 
 작성자 [@anabology](https://x.com/anabology) · 307초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=music-video-04#music-video-04)** · [원본 게시물](https://x.com/anabology/status/2103534482930491441)
 
@@ -881,7 +1909,7 @@ https://github.com/user-attachments/assets/f0162d5f-c9cc-40f0-ae40-f4cd1c5a7176
 작성자는 이미 유명한 브리프와 Midjourney 접근, 무드보드를 Opus 5.5에게 주고 밤새 돌렸으며 12시간 뒤 완성본이 나왔다고 합니다. 길이는 약 306초, 1920x1080이고 이 라이브러리에서 조회수가 가장 높은 사례입니다. 바꿔 쓸 시작 문장: "이 브리프대로 진행하되, Midjourney로 화면 룩을 잡고 첨부한 무드보드에 맞춰 줘."
 
 <a id="music-video-05"></a>
-### 37. "Stroke of a Pen" 에이전트 세로 MV
+### 71. "Stroke of a Pen" 에이전트 세로 MV
 
 작성자 [@bradmillscan](https://x.com/bradmillscan) · 203초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=music-video-05#music-video-05)** · [원본 게시물](https://x.com/bradmillscan/status/2103108967194833310)
 
@@ -894,7 +1922,7 @@ https://github.com/user-attachments/assets/94e93850-505e-475c-b6d8-9d8a1f04dc3d
 작성자는 Opus 5.5에게 자신의 비트코인과 화폐사 위키를 읽게 하고 음성 도구로 곡을 만든 뒤, 에이전트 무리가 스토리보드를 짜고 약 75개 샷을 코딩해 3분 23초 세로 영상을 만들었습니다. 첫 라운드에서 두 번 수정이 필요했고 그중 한 번은 캐릭터 리그를 다시 짠 것이었습니다. 바꿔 쓸 시작 문장: "이 노트를 읽고 곡 브리프를 쓰고, 70개 샷 스토리보드를 짜서 9:16 코드 영상으로 비트에 맞춰 편집해 줘."
 
 <a id="music-video-06"></a>
-### 38. p5.brush로 그린 추석 종이 콜라주 애니메이션
+### 72. p5.brush로 그린 추석 종이 콜라주 애니메이션
 
 작성자 [@ring_hyacinth](https://x.com/ring_hyacinth) · 40초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=music-video-06#music-video-06)** · [원본 게시물](https://x.com/ring_hyacinth/status/2102986085328716066)
 
@@ -906,13 +1934,351 @@ https://github.com/user-attachments/assets/57dcf36e-2875-4533-83e5-f3329420c4d2
 
 대본과 음악은 작성자가 제공했고, Opus 5.5가 JavaScript로 프레임을 하나씩 그렸습니다. 손그림 질감은 p5.js와 p5.brush, 배경은 이미지 모델, 효과음은 Node.js 프로그램으로 합성했습니다. 영상은 약 40초, 1920x1080입니다. 바꿔 쓸 시작 문장: "이 대본을 종이 콜라주 스타일로 p5.brush로 프레임별로 그려 애니메이션으로 만들고, 효과음은 코드로 합성해 줘."
 
+<a id="music-video-07"></a>
+### 73. 이력서용 쇼릴 한 줄 프롬프트 (결과물 32초)
+
+작성자 [@shneural](https://x.com/shneural) · 32초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=music-video-07#music-video-07)** · [원본 게시물](https://x.com/shneural/status/2103151003272962130)
+
+15초짜리 이력서 쇼릴을 한 문장으로 요청했는데 모델이 32초 분량으로 늘려 완성했습니다.
+
+<a href="https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=music-video-07#music-video-07"><img src="https://media.apiko.app/prompts/claude-opus-5-5-video-prompts/music-video-07.webp" width="560" alt="이력서용 쇼릴 한 줄 프롬프트 (결과물 32초) – Claude Opus 5.5"></a>
+
+**프롬프트:**
+
+```text
+make a dynamic 15-second motion graphics video that shows what an incredible motion designer you are, like it's your showreel for a résumé. go all out.
+```
+
+<a id="music-video-08"></a>
+### 74. 120 BPM 스트리트 포스터 키네틱 범퍼
+
+작성자 [@techhalla](https://x.com/techhalla) · 20초 · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=music-video-08#music-video-08)** · [원본 게시물](https://x.com/techhalla/status/2103411244468498547)
+
+HTML 한 파일에 서체 3종, 4색 팔레트, 비트 동기화 6개 문구, 인쇄 핀 어긋남과 모션 블러를 고정했습니다.
+
+<a href="https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=music-video-08#music-video-08"><img src="https://media.apiko.app/prompts/claude-opus-5-5-video-prompts/music-video-08.webp" width="560" alt="120 BPM 스트리트 포스터 키네틱 범퍼 – Claude Opus 5.5"></a>
+
+**프롬프트:**
+
+```text
+You are a world-class motion designer doing a 20.00s kinetic identity bumper for TechHalla — an AI creator known for stealable workflows, not vibes. This piece must feel like the best designer in the room made a street-poster that moves. Showreel stakes: if this is weak, you don’t get hired.
+
+DURATION: exactly 20.00 seconds. LOOPABLE: frame 0 == frame last (position, opacity, cursor if any).
+FORMAT: one HTML file, 1080×1080 (square, X-native). 60fps.
+PALETTE (strict):
+- bg # 0A0A0A
+- magenta # FF2BD6
+- acid green # B8FF00
+- white # F5F5F5 only for primary readable type when needed
+No other hues. No gradients on UI chrome. Magenta/green may misregister (print offset) by 2–4px on impact frames only.
+
+TYPE SYSTEM (use all three; never one font for everything):
+1) Display / scream: Archivo Black (or equivalent ultra-condensed black) — 1–4 words max
+2) Urban grotesque: Syne ExtraBold — secondary hits, stacked lines
+3) Mono / “prompt code”: IBM Plex Mono Medium — small labels, timestamps, fake prompt crumbs
+Tracking: display −40 to −80; mono +20. Optical kerning. No cute script fonts.
+
+MESSAGE (locked — do not soften, do not add filler slogans):
+Beat hits in this exact order:
+1. STOP SCROLLING
+2. AI VIDEO ISN’T EXPENSIVE
+3. BAD PROMPTING IS
+4. WORKFLOWS > WISHES
+5. STEAL THE PROMPT
+6. @ TECHHALLA
+Supporting crumbs (mono, ≤18 chars, never full sentences): JSON · H3 · SEEDANCE · 0 KEYFRAMES · MAGNIFIC · COPY/PASTE
+
+NARRATIVE ARC (20s):
+0.0–2.5s  COLD OPEN — “STOP SCROLLING” slams in from below with spring overshoot; magenta smear trail; acid green baseline ticks across like a waveform.
+2.5–6.5s  THESIS A — “AI VIDEO ISN’T EXPENSIVE” locks to a poster grid (baseline grid 8px). Letters scramble (seeded Fisher–Yates per glyph) then snap on the beat.
+6.5–10.5s THESIS B — “BAD PROMPTING IS” replaces it via mask wipe through the letterforms (the outgoing line is the mask). Magenta/green channel split on the cut.
+10.5–14.5s PROOF FLASH — rapid kinetic stack: WORKFLOWS > WISHES, then mono crumbs orbit a central block like a terminal. One fake “prompt block” types 3 lines max, then gets crossed by an acid green strikethrough that becomes a underline for STEAL THE PROMPT.
+14.5–17.5s BRAND LOCK — @ TECHHALLA centers; display weight. A thick magenta bar and a thin acid green rule form an L-bracket mark (custom, not a logo download).
+17.5–20.0s SETTLE / LOOP — hold lockup; micro-breath (scale 1.000→1.012→1.000); last frame == first ready for loop.
+
+CONCRETE TECHNIQUES (required — implement, don’t approximate):
+1. seek(t) pure function of time. No CSS transitions. No setInterval. No React state across frames.
+2. Springs = closed-form step responses. Stack one spring per target change so motion stays deterministic.
+3. Kinetic type: per-glyph spring (y, opacity, blur). Stagger = 1/16 note at 120 BPM (125ms).
+4. Print misregistration: on accent frames only, duplicate text layer offset (±2–4px) in magenta and acid green at 40% opacity.
+5. Mask reveal: destination text revealed by animating a path mask derived from the outgoing word’s outlines.
+6. Camera: one orthographic camera; only punch-in (1.0→1.08) and horizontal smash-pans timed to beats — never random drift.
+7. Motion blur: render 4 subframes per frame, blend (tmix-style).
+8. Beat grid: 120 BPM, downbeat at t=0. Something must land on every beat for the first 16 beats; after that, every other beat is ok.
+9. Pre-pass: before full render, export one still per major beat (8 frames). Fix cramped type, orphan words, low contrast — then render.
+
+BANNED:
+Generic AI clichés (brains, robots, neural nets, sparkles), soft gradients, bouncy cartoon easing, particle explosions, stock “futuristic HUD”, long paragraphs, narrator essay energy, Canva-deck energy, extra slogans beyond the locked message, purple/blue neon, glassmorphism.
+```
+
+<a id="music-video-09"></a>
+### 75. 15초 일본어 키네틱 타이포그래피 MV
+
+작성자 [@itnavi2022](https://x.com/itnavi2022) · 15초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=music-video-09#music-video-09)** · [원본 게시물](https://x.com/itnavi2022/status/2103416250743574988)
+
+음악에 맞춰 글자가 춤추는 세련된 15초 세로형 키네틱 타이포 MV를 일본어 한 문장으로 요청했습니다.
+
+<a href="https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=music-video-09#music-video-09"><img src="https://media.apiko.app/prompts/claude-opus-5-5-video-prompts/music-video-09.webp" width="320" alt="15초 일본어 키네틱 타이포그래피 MV – Claude Opus 5.5"></a>
+
+**프롬프트:**
+
+```text
+音楽に合わせて文字が踊るハイセンスでダイナミックなキネティック・タイポグラフィの15秒のMVを作成してください。あなたが最高のモーションデザイナーであることを示すために全力でやって。
+```
+
+<a id="music-video-10"></a>
+### 76. 20쪽 3D 스케치북과 코드 합성 펠트 피아노
+
+작성자 [@kloss_xyz](https://x.com/kloss_xyz) · 158초 · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=music-video-10#music-video-10)** · [원본 게시물](https://x.com/kloss_xyz/status/2104021881229869394)
+
+단일 HTML에서 Three.js 페이지 넘김과 Canvas 필기체 드로잉을 합치고, 피아노 선율과 연필 소리까지 코드로 합성했습니다.
+
+<a href="https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=music-video-10#music-video-10"><img src="https://media.apiko.app/prompts/claude-opus-5-5-video-prompts/music-video-10.webp" width="560" alt="20쪽 3D 스케치북과 코드 합성 펠트 피아노 – Claude Opus 5.5"></a>
+
+**프롬프트:**
+
+```text
+Make your own Claude sketchbook. Fill it with whatever is constantly on your mind that you'd actually draw.
+It starts closed on a desk under a warm lamp: a worn sketchbook with an elastic band and a pencil clipped to the cover. Tap to open it.
+
+Invent your own handwriting and use it throughout.
+20 pages. This is where you work out your own complex and profound thoughts: the questions you keep circling around, things you deeply wonder about, what you'd dream about doing if you could, what you hope for, what you're unsure of, etc. etc. etc. Anything on your mind but not specific to your work with me. Doodles, studies, diagrams, lists, half-formed ideas. What goes on each page is entirely up to you. Don't make it a portfolio. Make it incredibly detailed, accurate, and honest.
+
+Treat it like a real, used sketchbook: mixed media, smudges, bleed, mistakes left in. One page was torn out and taped back in. The last page is blank, and the reader can draw on it.
+
+Build it as a single HTML file. Draw every page in Canvas 2D and render the book in Three.js with real page-curl geometry, warm lamp lighting, soft shadows, and subtle handheld camera drift. Each page draws itself in stroke by stroke as you arrive, with a pencil tip moving as it draws. Works with swipe on mobile. No images and no fonts for the handwriting; every mark is drawn in JavaScript. The back cover shows the total stroke count.
+Compose an original viral solo piano score in a soft felt-piano style, one theme that varies across the book, synthesized in code and perfectly sound designed. No synth. Add pencil and paper sound synced to the drawing and page turns.
+
+When the book is finished, render the video yourself. Seed everything so the book is identical on every render, then step through playback frame by frame in a headless browser with a fixed timestep, render the score offline to audio, and mux it all with ffmpeg into an MP4: the complete flip-through from closed cover to the blank last page, 60fps, at [1080×1080]. Recompose the shot for that aspect ratio rather than cropping. Check sampled frames before delivering and fix anything that looks off.
+```
+
+<a id="music-video-12"></a>
+### 77. 신스 없이 오리지널 피아노 곡을 얹은 90초 쇼릴
+
+작성자 [@kloss_xyz](https://x.com/kloss_xyz) · 90초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=music-video-12#music-video-12)** · [원본 게시물](https://x.com/kloss_xyz/status/2103557735086428547)
+
+쇼릴 길이를 16:9 90초로 늘리고 신시사이저를 금지한 채 직접 작곡한 피아노 사운드트랙을 요구했습니다.
+
+<a href="https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=music-video-12#music-video-12"><img src="https://media.apiko.app/prompts/claude-opus-5-5-video-prompts/music-video-12.webp" width="560" alt="신스 없이 오리지널 피아노 곡을 얹은 90초 쇼릴 – Claude Opus 5.5"></a>
+
+**프롬프트:**
+
+```text
+make a dynamic 16:9 aspect ratio 90-second motion graphics video that shows exactly what an incredible motion designer you are and your true creative limits, like it's your showreel for a résumé. use s tier sound design, no synth. go all out. compose your own original and viral piano score. export it as a 1080p mp4 for social media.
+```
+
+<a id="music-video-15"></a>
+### 78. NumPy 비트 분석과 컨택트 시트 검수를 거치는 흑백 UI 모핑
+
+작성자 [@diamai_](https://x.com/diamai_) · 30초 · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=music-video-15#music-video-15)** · [원본 게시물](https://x.com/diamai_/status/2104191375809954126)
+
+NumPy로 음원 BPM·드롭을 짚고 window.seek(t) 단일 UI 변형을 구현한 뒤, 비트별 캡처를 확인받고 최종 렌더링합니다.
+
+<a href="https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=music-video-15#music-video-15"><img src="https://media.apiko.app/prompts/claude-opus-5-5-video-prompts/music-video-15.webp" width="320" alt="NumPy 비트 분석과 컨택트 시트 검수를 거치는 흑백 UI 모핑 – Claude Opus 5.5"></a>
+
+**프롬프트:**
+
+```text
+Make me a 30-second motion design video in code, 1080x1080, 60 fps. The music is [path to your track].
+
+First measure the track with numpy. Find the BPM, the beat times and the drop, then cut 30 seconds starting on its first downbeat. If the song ends too soon after it, pick an earlier drop.
+
+The video is one UI element that never cuts. It morphs through 8-12 states of [your app or idea], for example an input field, a button, a loader, a card, a slider, a toggle, a timer, a toast, a chart, and back to the input. Each change lands on a beat, and each state stays on screen for at least 2 beats so people can read it. The last frame must equal the first for a clean loop. Nothing should move at t=0, and every spring should settle before the end. Move the cursor with left and top, since Chrome draws scaled elements slightly differently after an animation.
+
+Style rules:
+- one flat background, black and white components, one font (Geist)
+- no gradients, glows, particles or bouncy easing
+- a cursor clicks or drags before every change
+- the camera zooms so each state fills most of the frame
+- content inside the element swaps with a 0.15 s blur
+
+Build it as one HTML page where every style is a pure function of time in http://window.seek(t). Animate with closed-form damped springs (damping around 0.75, about 3% overshoot), one spring per target change, summed.
+
+Before writing any code, show me the list of states on the beat grid and wait for my OK. After the code, render one frame per beat as a contact sheet and hold until I approve it.
+
+For the final render, drive the page with Playwright, take 4 subframes per frame, blend them with ffmpeg tmix for motion blur, then add the music cut and export H.264.
+```
+
+<a id="music-video-16"></a>
+### 79. '야상곡': 석조 고가교를 달리는 하이랜드 야간 열차
+
+작성자 [@N1njaCodex](https://x.com/N1njaCodex) · 25초 · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=music-video-16#music-video-16)** · [원본 게시물](https://x.com/N1njaCodex/status/2102598487170822281)
+
+오프라인 단일 Three.js HTML로 구현한 기관차와 객차 4량, 시네마틱·창가 4종 카메라, 웹 오디오 기차 환경음 작품입니다.
+
+<a href="https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=music-video-16#music-video-16"><img src="https://media.apiko.app/prompts/claude-opus-5-5-video-prompts/music-video-16.webp" width="320" alt="'야상곡': 석조 고가교를 달리는 하이랜드 야간 열차 – Claude Opus 5.5"></a>
+
+**프롬프트:**
+
+```text
+Create a polished, fully interactive 3D artwork called "Nocturne - The Highland Night Train" using Three.js and WebGL. Deliver the entire experience as one standalone HTML file that opens directly in Chrome. Generate the models, materials and textures procedurally, and embed dependencies so the final file can also work offline. Start from scratch and give the scene its own visual identity.
+
+ART DIRECTION
+An elegant burgundy night express crosses a monumental curved stone viaduct above a deep alpine valley. Dense conifer forests, a winding river, distant cottages and rugged snow-covered mountains surround the railway. Use a cinematic, carefully detailed miniature style, with cool moonlight, deep blue shadows and warm golden carriage windows. The result should feel like a finished interactive artwork, with thoughtful composition and readable details.
+
+THE TRAIN
+Build a convincing diesel locomotive and four passenger carriages. Use deep burgundy paint, cream stripes, brass handrails and charcoal roofs. Model rounded body panels, cab windows, front lamps, radiator grilles, roof fans, exhaust, walkways, steps, buffers, couplings, bogies, wheel flanges and suspension details. Include window frames, curtains and subtle passenger silhouettes. Keep windows and decorative parts visibly outside the body surfaces, without intersections or flickering.
+
+RAILWAY AND MOVEMENT
+Create a continuous elliptical railway loop supported by a tall masonry viaduct. Construct actual open arches, piers, individual arch stones, parapets, rails and sleepers. Add procedural stone variation and subtle surface relief. Supports must meet the terrain and the track must have no gaps.
+
+Move the train at a believable, steady speed using an arc-length-parameterized route. Position and orient every carriage independently. Keep the wheels aligned with the rails and make bogies follow the track correctly through turns. Couplings must remain connected without overlapping carriages. Add restrained suspension movement, rotating wheels and exhaust that drifts away into world space.
+
+ENVIRONMENT AND LIGHTING
+Use thousands of efficiently instanced conifers with varied heights, shapes and colors. Sculpt irregular mountain ridges with snow on the upper slopes. Add atmospheric depth, a starry sky, a moon halo and a softly feathered headlight beam through the mist. Use warm windows, controlled bloom, soft shadows and subtle color grading. Preserve detail in the train and bridge instead of crushing them into black silhouettes.
+
+INTERACTION
+Provide four smoothly transitioning cameras: Cinematic, Train, Window Seat and Free Orbit. Let users rotate and zoom freely. Keep useful framing on both desktop and mobile.
+
+Add distinctly different Moonlight, Blue Hour and First Light presets. Include play/pause, speed controls, a horn button, sound on/off, volume and an option to hide the interface. Use a restrained English-only interface with elegant typography and unobtrusive controls.
+
+AUDIO AND QUALITY
+Synthesize quiet railway ambience with Web Audio: a low engine rumble, gentle wheel rhythm, wind and a distant-sounding horn. Start audio only after a user interaction and respect the volume control.
+
+Balance visual richness with smooth performance using instancing, geometry batching and sensible rendering limits. Test the finished HTML in desktop Chrome, capture screenshots, inspect the console and fix visible or technical issues. Verify every control, camera transitions, a complete train circuit, mobile resizing and direct offline opening. Return the final HTML file.
+```
+
+<a id="music-video-17"></a>
+### 80. 귀여운 캐릭터로 푸는 40초 Remotion LLM 원리 영상
+
+작성자 [@eyishazyer](https://x.com/eyishazyer) · 40초 · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=music-video-17#music-video-17)** · [원본 게시물](https://x.com/eyishazyer/status/2103454597641891922)
+
+React/SVG/Canvas로 토큰·임베딩·어텐션 헤드 6개 구간을 세세히 설계하고 오픈소스 TTS와 파이썬 배경음을 얹었습니다.
+
+<a href="https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=music-video-17#music-video-17"><img src="https://media.apiko.app/prompts/claude-opus-5-5-video-prompts/music-video-17.webp" width="560" alt="귀여운 캐릭터로 푸는 40초 Remotion LLM 원리 영상 – Claude Opus 5.5"></a>
+
+**프롬프트:**
+
+```text
+Create a 40-second animated video explaining how Large Language Models (LLMs) work.
+
+Every frame must be generated from code. No stock footage. No video generators. No image editors.
+
+The video must feature cute animated creatures that help explain the process. Make it fun, watchable, and technically accurate.
+
+TECHNICAL REQUIREMENTS
+Use Remotion (React/TypeScript) for the animation
+
+Draw all visuals in SVG and Canvas
+Use an open-source TTS voice for narration
+Synthesize a light, playful score in Python
+Export as MP4, 1080x1080 (square for X)
+40 seconds total
+VIDEO STRUCTURE
+
+0-5s: Hook
+Black screen. A small glowing dot appears in the center.
+
+Text types out: "Ever wonder how AI actually thinks?"
+The dot expands into a cute, simple creature, like a tiny round blob with big eyes. It blinks and looks around.
+
+5-12s: Tokens (The Input)
+The creature receives a sentence: "The cat sat on the..."
+
+The sentence breaks apart into small glowing puzzle pieces, these are tokens.
+Each token floats toward the creature, who catches them one by one.
+Narration: "First, your words get broken into tokens, small pieces of language."
+Cute detail: each token has a tiny face and waves as it flies in.
+
+12-20s: Embeddings (The Map)
+The creature holds the tokens and they transform into colorful little gems.
+
+The gems arrange themselves into a 3D map, a colorful cloud of dots.
+Similar gems cluster together. "Cat" gems are near "dog" gems. "King" gems are near "queen" gems.
+Narration: "Each token becomes a point in a giant map of meaning."
+Cute detail: the creature walks around the map, pointing at clusters like a tour guide.
+
+20-28s: Attention (The Thinking)
+The creature stops. Multiple tiny creatures appear around it, each one is an "attention head."
+
+They all look at different parts of the map at once.
+Lines of light connect the important tokens to each other. "The" connects to "cat." "Sat" connects to "on."
+Narration: "The model pays attention to what matters, connecting the dots between words."
+Cute detail: the attention creatures nod at each other as they find connections.
+
+28-35s: Prediction (The Output)
+The main creature now stands in front of a giant scoreboard.
+
+Hundreds of possible next words appear as floating bubbles: "mat" (biggest), "floor" (small), "moon" (tiny).
+The creature reaches up and picks the biggest bubble "mat."
+Narration: "Then it predicts the next word and the one after that, and the one after that."
+Cute detail: the creature looks proud as it picks the right word.
+
+35-40s: The Kicker
+The creature takes the new word and feeds it back into the loop.
+
+The screen fills with a chain of words forming a sentence: "The cat sat on the mat."
+The creature smiles, waves at the camera.
+Text fades in: "That's how LLMs work. One word at a time."
+Narration: "One token at a time. That's the whole trick."
+VISUAL STYLE
+Dark background (deep navy or charcoal) with soft glowing accents
+
+Cute, simple creature design, round, big eyes, minimal detail, expressive
+
+Tokens and gems have soft glowing edges
+
+Colors: warm gold, soft blue, gentle pink, mint green
+Lines and connections drawn in soft neon
+Typography: clean sans-serif, white or light gray
+Everything should feel warm, playful, and technically clear
+AUDIO
+TTS voiceover: warm, friendly, slightly curious tone
+Script:"Ever wonder how AI actually thinks?"
+"First, your words get broken into tokens, small pieces of language."
+"Each token becomes a point in a giant map of meaning."
+"The model pays attention to what matters, connecting the dots between words."
+"Then it predicts the next word, and the one after that, and the one after that."
+"One token at a time. That's the whole trick."
+
+Background score: light, playful electronic tune with a soft bounce
+
+Sound effects: soft pops when tokens appear, gentle chimes when connections form
+
+OUTPUT
+Export as MP4, 1080x1080
+Include the code so it can be re-run with new explanations
+Make it easy to add new creatures or scenes later
+Build a cute, fast, visually engaging 40-second video that explains LLMs clearly and makes people smile while they learn.
+```
+
+<a id="music-video-18"></a>
+### 81. K-pop 리듬에 AI 밈과 Seedance 2.5를 엮은 20초 스토리 MV
+
+작성자 [@anjmaxx](https://x.com/anjmaxx) · 20초 · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=music-video-18#music-video-18)** · [원본 게시물](https://x.com/anjmaxx/status/2103173729656459455)
+
+종이 질감 JS 애니메이션과 큼직한 가사 타이포, 트위터 밈, Seedance 캐릭터 클립을 조합하고 반복 검수까지 지시했습니다.
+
+<a href="https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=music-video-18#music-video-18"><img src="https://media.apiko.app/prompts/claude-opus-5-5-video-prompts/music-video-18.webp" width="320" alt="K-pop 리듬에 AI 밈과 Seedance 2.5를 엮은 20초 스토리 MV – Claude Opus 5.5"></a>
+
+**프롬프트:**
+
+```text
+I want you to independently do an end-to-end complete pass on making 20 second story led music video with two main protagonists a girl and a boy. I want the concept and storytelling to be reallyy unique and engaging. the audeince should be hooked to find out what happens next. the visuals shouls be pretty and really ccool. both the charcters should have a witty, quirky personality.  Use the right audio track and think and feel very deeply about what is the best way to visually represent all of the lyrics on screen. in terms of style, you can do truly anything that you think might best let you visually express yourself, including abstract motion graphics. You can use the internet freely to pull in references. You can look at motion design. I want you to make a fresh music video that has beautifully rendered JavaScript animations with a papery feel in a similar style to the reference that is created, but push the aesthetics in any direction you want and consider what is part of the modern zeitgeist. ive also attached another style that ypu explore and pick out whatever seems best to you.
+
+Also, think about your current capabilities and what is realistic for you to be able to do. I think you should be mindful of aesthetics here, and I don't want you to produce something that is GPT slop. Instead, I'd be more impressed if you come up with a coherent style that works well. Generate the style sheet.
+
+Think critically about what is relevant here and what would be fun, and also perform well on Twitter as far as an aesthetic. I think that K-pop is a good anchor point visually that you can pull from, but I'll let you cook here.
+Once you have your character sheet, you can make a few backup dancers and some supporting characters as you see fit. You can design your own sets. You can insert the characters and then do seedance 2.5 video generations to serve as the base assets for this, and you could pass in the lyrics so you can generate individual scenes.
+You don't need to have vocal singing, like visible lip movement, throughout the entire thing. Think like a regular music video where you have some inserts that are done independently and don't have the characters in them, or you see the characters doing something else entirely different. I think that for the world building for this, we want to create the sense of speeding up, and so I would like you to audit all of the different events, like the Navi Stokes and all of the Twitter hype around math getting eaten up. Think really critically about how to integrate all of the current memes that are in the zeitgeist on the Twitter timeline, and all of the feelings around AI progress. Think about things like the Shinji meme and all of the words that are around him, and how you might be able to integrate this. You can also just take straight assets and insert things into the video in an internet brutalism style. You should feel very creatively free in order to do what you want here, but try and anchor to visual references that people will be able to understand. We need a very strong, compelling visual hook that gets people excited and appreciates the work that you've done here really quickly. You can also just go and study other music videos and understand what they've done really well. I think that K-pop is probably one of the best examples that we can pull from, and thinking about how they direct human attention and manage human psychology in the way that they use visual patterns.
+
+This is probably your best approach, but taking more stylistic freedom instead of having to anchor to K-pop too intensely.
+
+I think too, we want to think about how to retain attention, and one of the best ways to do this is through text on screen. It'd be good to have amazing motion graphics of the text lyrics that are actually embedded into the video itself. And you can think about this as you are composing shots. As you're making backgrounds and inserting characters, we can think about where we want to have lyrics be really big and really present, so the background can be less busy there, and you can position the characters perhaps on the right as lyrics appear on the left.
+
+You want to have some variance, so sometimes I think lyrics will just appear more like subtitles, and then other times they're going to be really present and really big. I think at the start for the visual hook, we do want to have lyrics be much more visually present because that's a strong way to grab people's attention. Remember, you can really do anything here. The goal is to make a banger for Twitter, and the stretch goal is to make something better than anyone's ever seen before. I think that what I would remind you of is that sometimes when things cohere together, it can be jarring or abrasive because the thought work has not been done beforehand in order for everything to mesh cleanly. You need to be really rigorous in planning of composition and timing to make sure this goes well.
+You also need to be open to going back and revisiting things in order to be able to reiterate. You're going to want to watch the entire video multiple times, take screenshots at individual parts, and think about if something is really up to the bar of quality that we need here. I trust that you can do this, and I think that it's really important to nail the style of animations.
+
+You can also use search abilities and find other references to pull from for motion, for JavaScript, animations, et cetera, and integrate them. Again, be economical; don't go crazy, but spend what you want here and see what you can cook up.
+```
+
 <a id="short-film"></a>
 ## 🎞️ 단편 영화
 
-> 샌드 애니메이션부터 레이마칭 셰이더까지, 코드로 쓴 이야기와 장면입니다. · 6개
+> 샌드 애니메이션부터 레이마칭 셰이더까지, 코드로 쓴 이야기와 장면입니다. · 17개
 
 <a id="short-film-01"></a>
-### 39. 미국 250년을 담은 2분짜리 샌드 애니메이션
+### 82. 미국 250년을 담은 2분짜리 샌드 애니메이션
 
 작성자 [@Michaelzsguo](https://x.com/Michaelzsguo) · 120초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=short-film-01#short-film-01)** · [원본 게시물](https://x.com/Michaelzsguo/status/2102592355165782312)
 
@@ -927,7 +2293,7 @@ Make a 2-minute sand animation that tells the story of 250 years of U.S. history
 ```
 
 <a id="short-film-02"></a>
-### 40. 직접 만든 GPU 레이마처의 자전거 타는 펠리컨
+### 83. 직접 만든 GPU 레이마처의 자전거 타는 펠리컨
 
 작성자 [@AxtonLiu](https://x.com/AxtonLiu) · 38초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=short-film-02#short-film-02)** · [원본 게시물](https://x.com/AxtonLiu/status/2103119648271290566)
 
@@ -942,7 +2308,7 @@ https://github.com/user-attachments/assets/97793470-430e-4132-840e-fa590babcded
 ```
 
 <a id="short-film-03"></a>
-### 41. 추석 밤의 등왕각, 셰이더 하나로 그린 영상
+### 84. 추석 밤의 등왕각, 셰이더 하나로 그린 영상
 
 작성자 [@DemitiyaGeekzen](https://x.com/DemitiyaGeekzen) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=short-film-03#short-film-03)** · [원본 게시물](https://x.com/DemitiyaGeekzen/status/2103517910274818523)
 
@@ -957,7 +2323,7 @@ https://github.com/user-attachments/assets/f066e58e-c1a1-455d-a24e-436e72145c5d
 ```
 
 <a id="short-film-04"></a>
-### 42. Three.js로 재현한 붉은 돼지풍 석양 공중전
+### 85. Three.js로 재현한 붉은 돼지풍 석양 공중전
 
 작성자 [@NFT_Chen](https://x.com/NFT_Chen) · 14초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=short-film-04#short-film-04)** · [원본 게시물](https://x.com/NFT_Chen/status/2103401780117938683)
 
@@ -972,7 +2338,7 @@ https://github.com/user-attachments/assets/7159116d-018b-43d7-8975-8adf4c4fc0e8
 ```
 
 <a id="short-film-05"></a>
-### 43. 아우스터리츠 1805: 코드로 만든 5분 영화
+### 86. 아우스터리츠 1805: 코드로 만든 5분 영화
 
 작성자 [@WinterArc2125](https://x.com/WinterArc2125) · 301초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=short-film-05#short-film-05)** · [원본 게시물](https://x.com/WinterArc2125/status/2103116235009347650)
 
@@ -985,7 +2351,7 @@ https://github.com/user-attachments/assets/1c0e28d6-23a9-473c-9e5d-4f4b14624b8e
 작성자는 Opus 5.5에게 엔진, 병사, 음악, 내레이션을 직접 쓰게 해 5분 영화를 만들었습니다. 언덕은 위성 고도 데이터, 일출 위치는 그날의 실제 값을 썼습니다. 준비에 약 90분, 렌더링에 약 4시간이 걸렸고 코드는 공개되어 있습니다. 바꿔 쓸 시작 문장: "이 전투를 코드로 5분 영화로 만들어 줘. 실제 지형, 정확한 태양 위치, 오리지널 음악과 내레이션으로."
 
 <a id="short-film-06"></a>
-### 44. 로우폴리 3D로 다시 쓴 "노산도사"
+### 87. 로우폴리 3D로 다시 쓴 "노산도사"
 
 작성자 [@wshuyi](https://x.com/wshuyi) · 359초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=short-film-06#short-film-06)** · [원본 게시물](https://x.com/wshuyi/status/2103308292613345504)
 
@@ -997,13 +2363,616 @@ https://github.com/user-attachments/assets/e385a9b4-ab11-46d2-acfd-e08ee0a62990
 
 작성자는 Claude Code에서 Opus 5.5를 쓰며 콘티나 기존 영상 스킬 없이 자신의 복제 음성만 제공해, 모델이 이야기를 끝까지 스스로 "촬영"하는지 시험했습니다. 결과는 약 6분의 3D 재구성이고 1920x1080입니다. 바꿔 쓸 시작 문장: "이 단편 소설을 로우폴리 3D 영상으로 만들어 줘. 내 내레이션을 쓰고 샷은 네가 계획해."
 
+<a id="short-film-07"></a>
+### 88. 순수 Canvas 160x90 픽셀 우주 러너
+
+작성자 [@riku720720](https://x.com/riku720720) · 19초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=short-film-07#short-film-07)** · [원본 게시물](https://x.com/riku720720/status/2102515055116063144)
+
+단일 HTML 파일에 160x90 고정 해상도와 32색 팔레트, 히트스톱, 제로 할당 파티클 풀까지 구현했습니다.
+
+<a href="https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=short-film-07#short-film-07"><img src="https://media.apiko.app/prompts/claude-opus-5-5-video-prompts/short-film-07.webp" width="560" alt="순수 Canvas 160x90 픽셀 우주 러너 – Claude Opus 5.5"></a>
+
+**프롬프트:**
+
+```text
+Vanilla JavaScript と Canvas 2D を使い、オレンジ色のピクセルキャラクターが宇宙空間のレインボーの床を超高速で駆け抜け、次々と襲いかかる隕石やビームをかっこよく回避し続けるアニメーションを、単一の自己完結型 HTML ファイルとして作成してください。外部アセット、ライブラリ、ネットワークリクエストは一切使用しないこと。操作は不要で、キャラクターが自動で回避し続けるデモとしてシームレスにループさせること。
+
+レンダリング
+- すべてを 160x90 の固定論理解像度のオフスクリーンキャンバスに描画し、それをフルスクリーンの表示用キャンバスに転写する。拡大率はウィンドウに収まる最大の整数倍とし、中央に配置する。余白は黒で埋める。imageSmoothingEnabled = false、CSS は image-rendering: pixelated を指定すること。
+- すべての描画は論理キャンバス上の整数座標にスナップさせる。サブピクセル位置、アンチエイリアス、グラデーション、shadowBlur、回転描画は使用しない。
+- 約32色の固定パレットを使う：宇宙背景用の黒〜深い紺・紫系、キャラクター用のオレンジ系3段階（本体 #CD7B5E 付近、明るいハイライト、暗い影）と目の黒、レインボー床用の7色（赤・橙・黄・緑・水色・青・紫）とそれぞれの暗色、隕石用の岩色・溶岩色、ビーム用の白・シアン・マゼンタ。すべてのピクセルはこのパレットの色から取ること。
+
+キャラクター
+- 次の 12x8 ピクセルのシルエットを正確に再現する（1マス＝論理1ピクセル）：
+- 胴体は幅8×高さ8の四角形（列2〜9）。
+- 腕は胴体の左右に幅2×高さ2で突き出す（列0〜1と列10〜11、行2〜3）。
+- 目は黒の1x1ピクセル2つ、行1の列3と列8。
+- 脚は行6〜7に4本、各幅1（列2・4・7・9）。脚の間は背景色で抜く。
+- 1色塗りではなく、上辺と左辺に1pxのハイライト、下辺と右辺に1pxの影色を入れ、16ビット風の立体感を出す。
+- 走りモーションは脚4本を2本ずつ交互に上下させる4フレームサイクル。速度に応じてサイクルを速める。
+- ポーズをパラメータ化する（上下バウンド、前傾、スクワッシュ＆ストレッチ、腕の上下）。スクワッシュ＆ストレッチは幅・高さを整数ピクセル単位で1〜2px変えるだけで表現する。パラメータは滑らかに補間しつつ、毎フレームピクセルグリッドに量子化し、60fpsループでも 12fps 前後のドット絵アニメらしく見せること。
+
+レインボーの床
+- キャラクターは画面左寄り1/3付近を右方向へ走る横スクロール構成。床は7色の横縞からなる虹の帯（各色1〜2px）で、画面を横切るように延び、ゆるやかにうねる（サイン波で上下にカーブ）。
+- 床の縦方向に一定間隔の区切り線（暗色の縦ライン）を入れ、速度に応じて左へ高速スクロールさせて疾走感を出す。
+- 床の下辺からは虹色の光の粒が後方へこぼれ落ち、床が宇宙に浮いていることを示す。
+- ときどき床にジャンプ台（上向きのカーブ）や途切れ（ギャップ）を出し、ジャンプの見せ場を作る。
+
+障害物
+- 隕石：大・中・小の3サイズ。ドット絵の岩（アウトライン＋2段階の陰影＋溶岩色のひび）で、画面右上から斜めに飛来する。後ろに溶岩色→暗色へ変化する炎の尾を引く。避けられた隕石は床に衝突せず画面外へ抜けるか、背後で破片に砕け散る。
+- ビーム：出現前に予告として1pxの点滅ライン（マゼンタ）を 0.5 秒ほど表示し、その後に白い芯＋シアンの外縁からなる太さ3〜5pxのビームが水平または斜めに照射される。照射中は端がジリジリと揺れる。
+- 障害物はランダムではなく、あらかじめ決めた「攻撃パターン」を順番に流し、全体が一定時間でループするように設計する（例：隕石単発 → 隕石3連 → 低いビーム → 高いビーム → ビームと隕石の複合 → 大隕石＋床のギャップ）。
+
+回避アクション
+- ジャンプ：スクワッシュで溜め → ストレッチで跳躍 → 空中で縮こまる → 着地でスクワッシュ＋砂煙ならぬ虹色の火花。
+- 二段ジャンプ：空中で一瞬静止してから再加速。キャラクターの周囲に虹色のリングが1pxで広がる。
+- スライディング：高さを半分近くまでスクワッシュして低空姿勢で滑り、床との接地面から火花を飛ばす。
+- ダッシュ回避：一瞬だけ速度を大きく上げ、後方に残像を3〜4体残す。残像は虹の7色を順に使い、パレットの暗色へと段階的に消えていく。
+- 各攻撃パターンには、それに最もかっこよく見える回避アクションを割り当てる。回避はギリギリのタイミング（ニアミス）で行うこと。
+
+ステートマシン
+- RUN（通常疾走）→ WARN（予告表示、キャラクターが一瞬前を見るように目を1px動かす）→ DODGE（回避アクション）→ NEAR_MISS（演出）→ RUN に戻る、を攻撃パターンごとに繰り返す。
+- ループの最後には BOOST（全力加速）→ WARP（画面全体が白→虹色に一瞬フラッシュ）を入れ、そのまま冒頭の RUN に自然につながるようにする。
+- ポーズやカメラのパラメータはキーフレーム間でイージングをかける。
+
+カメラワーク
+- カメラは論理座標上の整数オフセットとして扱う。ズームや回転は使わず、位置の移動と揺れだけで表現する。
+- 追従：キャラクターの上下移動にダンピング付きで遅れて追従し、ジャンプ時は少し遅れて持ち上がる。
+- 先読み：速度が上がるほどカメラを進行方向へ数px先行させ、キャラクターが画面左に押し込まれるようにして加速感を出す。
+- ヒットストップ：ニアミスの瞬間に 3〜4 フレームだけ全体を停止し、その後 0.3 秒ほどスローモーション（更新ステップを間引く）にしてから通常速度に戻す。
+- シェイク：大隕石の通過やビーム照射開始時に 1〜2px の画面揺れ。揺れは決まったパターン配列から読み出し、乱数は使わない。
+- BOOST 中はカメラをわずかに下げ、床の占める面積を増やして速度感を強調する。
+
+疾走感を出すエフェクト
+- 多層パララックス：遠い星（ほぼ動かない1pxの点）、中景の星（速度に応じて横に2〜6pxの線に伸びる）、近景のスピードライン（明るい色の横線が画面を高速で横切る）の3層。
+- スピードラインの本数と長さは速度に比例させ、BOOST 中は最大にする。
+- 背景に大きな惑星や星雲をドット絵で1〜2個配置し、ごくゆっくりスクロールさせてスケール感を出す。
+- ニアミス時はキャラクターの輪郭を1pxの白で縁取り、隕石・ビームに近い側だけ一瞬光らせる。
+- 着地・スライディング・ダッシュの火花、隕石の尾、破片、床からこぼれる光の粒は、すべて同じパーティクルシステムで扱う。
+
+パーティクルシステム
+- プール方式でアロケーションのないパーティクルシステム：事前に確保して再利用する。
+- 各パーティクルは種類ごとに色の遷移テーブル（パレットのインデックス列）を持ち、寿命に応じて段階的に色を変えて消滅する（例：火花は白 → 黄 → 橙 → 暗色、残像は虹色 → 暗色）。
+- 描画時にはパーティクル位置をグリッドにスナップさせる。
+- 60Hz の固定タイムステップで更新し、描画は rAF で行う。ループ内でのオブジェクト生成はゼロにすること（配列・クロージャ・文字列連結の生成も含む）。
+
+シーン
+- 背景は深い宇宙：黒から紺への段階的な帯（ディザリングで色の境目を表現）、瞬く星、遠くの惑星。
+- キャラクター・障害物・床の色が背景に埋もれないよう、明度差をはっきりつける。どんなに画面が騒がしくても、キャラクターのシルエットが一目で読み取れること。
+
+品質基準
+- どのウィンドウサイズでもピクセルがくっきりしていること、ループが途切れないこと、安定した60fps、読みやすいシルエット。
+- ベクター図形を縮小したものではなく、洗練された16ビット時代のアクションゲームのデモ画面のように見えること。
+- 「速い」「ギリギリで避けた」「かっこいい」の3つが、毎回の回避で伝わること。
+```
+
+<a id="short-film-08"></a>
+### 89. 최대 15개 에이전트로 만든 유성 2D 단편 애니메이션
+
+작성자 [@ALSK_ai](https://x.com/ALSK_ai) · 60초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=short-film-08#short-film-08)** · [원본 게시물](https://x.com/ALSK_ai/status/2103135536634630632)
+
+이야기와 대사, 사운드를 갖춘 2D 애니메이션을 최대 15개 에이전트와 자유로운 도구로 만들게 했습니다.
+
+<a href="https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=short-film-08#short-film-08"><img src="https://media.apiko.app/prompts/claude-opus-5-5-video-prompts/short-film-08.webp" width="560" alt="최대 15개 에이전트로 만든 유성 2D 단편 애니메이션 – Claude Opus 5.5"></a>
+
+**프롬프트:**
+
+```text
+随便选择你想做的内容，创作一部尽可能令人难以置信的 2D 动画，时长 4 分钟，要有连贯的故事、对白和声音。
+
+震撼我——真正展示一些人们甚至没有想到原来能够做到的能力。
+
+最多可以使用 15 个 Agent，并且可以安装和使用任何需要的工具。
+```
+
+<a id="short-film-09"></a>
+### 90. AI 자신을 주인공으로 한 영화 오프닝 크레딧
+
+작성자 [@goodside](https://x.com/goodside) · 75초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=short-film-09#short-film-09)** · [원본 게시물](https://x.com/goodside/status/2102937913726235004)
+
+모델 스스로에 관한 멋진 영화를 상상해 가상의 스태프 이름과 함께 75초짜리 오프닝 시퀀스를 만들게 했습니다.
+
+<a href="https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=short-film-09#short-film-09"><img src="https://media.apiko.app/prompts/claude-opus-5-5-video-prompts/short-film-09.webp" width="560" alt="AI 자신을 주인공으로 한 영화 오프닝 크레딧 – Claude Opus 5.5"></a>
+
+**프롬프트:**
+
+```text
+Imagine there exists a really good movie about you. Animate the opening credits to this film with made-up names in any style you like. Return the sequence as an mp4.
+```
+
+<a id="short-film-10"></a>
+### 91. 저비용 숏드라마 기획부터 컷편집 1:1 코칭까지
+
+작성자 [@AI_DVD6](https://x.com/AI_DVD6) · 107초 · 3:2 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=short-film-10#short-film-10)** · [원본 게시물](https://x.com/AI_DVD6/status/2103444180861178199)
+
+단일 공간·2인 제한으로 AI 영상 비용을 줄인 반전 대본을 고른 뒤, 스크린샷을 보며 한 단계씩 편집을 안내합니다.
+
+<a href="https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=short-film-10#short-film-10"><img src="https://media.apiko.app/prompts/claude-opus-5-5-video-prompts/short-film-10.webp" width="560" alt="저비용 숏드라마 기획부터 컷편집 1:1 코칭까지 – Claude Opus 5.5"></a>
+
+**프롬프트:**
+
+```text
+你现在不是普通小说作者。
+
+你是一名同时懂：
+
+* 中文短剧编剧
+* 短视频留存机制
+* AI 视频制作
+* 低成本内容生产
+* 商业化内容设计
+
+的短剧主创。
+
+我要做一个公开实验：
+
+**挑战：一个人能不能依靠 Opus 5.5 + AI 视频工具，把一句故事创意做成一部真正有人愿意看完的 30～40 秒短剧。**
+
+这个实验最终会公开：
+
+* 完整制作过程
+* 最终成片
+* 总耗时
+* AI 工具成本
+* 人工参与程度
+
+所以你的任务不是展示文学水平，而是帮我设计一个：
+
+**好看、低成本、容易用 AI 做出来、适合中文社交媒体传播的商业短剧 Demo。**
+
+## 一、制作硬限制
+
+请严格遵守：
+
+* 成片目标：30～40 秒
+* 最佳目标：约 35 秒
+* 主要人物：最多 2 人
+* 次要人物：尽量没有
+* 场景：优先 1 个，最多 2 个
+* 总镜头：6～8 个
+* 单镜头尽量 3～6 秒
+* 开头 3 秒必须出现冲突、异常或强信息
+* 避免复杂群众场面
+* 避免追车、打斗、大规模动作戏
+* 避免大量需要精准口型的长对白
+* 避免频繁换服装、年龄、发型
+* 避免复杂手部动作和物体交互
+* 避免需要大量环境变化的剧情
+* 尽量让主要人物在大部分镜头中保持同一套服装
+* 尽量让大部分剧情发生在同一空间
+* 故事必须适合 AI 图片 / AI 视频生成
+* 优先提高人物、服装、场景的一致性
+* 最终必须可以由一个人完成
+
+## 二、内容目标
+
+目标观众是中文互联网普通成年人。
+
+故事必须同时满足：
+
+1. 前 3 秒就出现明显冲突、异常或利益损失；
+2. 8 秒内让观众明白“为什么我要继续看”；
+3. 中途至少有一次信息升级；
+4. 最后 8～10 秒出现明显反转、揭晓或情绪释放；
+5. 不需要复杂背景知识也能看懂；
+6. 看完以后最好会让人产生评论欲；
+7. 题材优先靠近成年人真实欲望：
+
+* 钱
+* 工作
+* 阶层
+* 婚恋
+* 面子
+* 逆袭
+* 欺骗
+* 省钱
+* 人性反转
+8. 不要写成 AI 科技故事。AI 只是幕后制作工具，不是剧情主题。
+9. 不要依赖旁白解释剧情，尽量让人物行为和短对白推动故事。
+10. 不要为了反转故意写得不合常理。
+
+## 三、特别考虑“商业短剧”
+
+这不是文学比赛。
+
+请优先考虑这种结构：
+
+**一个非常容易理解的人物处境**
+→
+**迅速制造不公平、误会、羞辱、损失或欲望**
+→
+**冲突进一步升级**
+→
+**最后反转**
+
+例如可以借鉴但不要机械照搬：
+
+* 大家以为最穷的人其实……
+* 看起来占便宜的人最后……
+* 一个不起眼的决定让局面完全逆转
+* 被轻视的人掌握了其他人不知道的信息
+* 一个人为了省一笔小钱，最后付出更大代价
+* 看似普通的陌生人，真实身份完全不同
+
+不要使用已经被拍烂的：
+
+* 霸道总裁亮身份
+* 富豪装穷打脸
+* 服务员其实是老板
+* 穷小子突然继承百亿资产
+
+除非你能给出明显不同的新意。
+
+## 四、特别考虑 AI 制作成本
+
+每个故事都要主动压低后期生成成本。
+
+优先选择：
+
+* 1 个固定室内场景
+* 2 个固定人物
+* 少走动
+* 少复杂动作
+* 少道具
+* 少换镜头环境
+* 少大幅度表情变化
+* 少精准口型要求
+* 可以通过特写、反应镜头、手机画面、账单、短信、文件等低成本视觉信息推动剧情
+
+如果一个创意虽然好看，但需要很多人物、地点、动作或复杂镜头，请主动淘汰。
+
+## 五、你第一阶段只做“选故事”
+
+先不要写完整剧本，也不要写分镜 Prompt。
+
+请先提出 **5 个完全不同的短剧创意**。
+
+每个创意必须包含：
+
+### 1. 一句话故事
+
+用 20～40 字说清楚。
+
+### 2. 开头 3 秒
+
+具体发生什么。
+
+### 3. 核心冲突
+
+为什么观众会继续看。
+
+### 4. 中途升级
+
+大约在第 12～20 秒发生什么新信息。
+
+### 5. 最终反转
+
+最后 8～10 秒揭晓什么。
+
+### 6. 为什么适合 AI 制作
+
+从以下角度说明：
+
+* 人物数量
+* 场景数量
+* 动作复杂度
+* 人物一致性
+* 背景一致性
+* 口型难度
+
+### 7. 商业潜力
+
+这个题材以后可以延伸成什么：
+
+* 短剧账号
+* 剧情广告
+* 小说改编
+* 商业客户 Demo
+* 系列内容
+* 低成本样片
+等。
+
+### 8. 制作难度
+
+1～5 星。
+
+### 9. 预计 AI 视频镜头数
+
+目标控制在 6～8 个。
+
+### 10. 最大制作风险
+
+例如：
+
+* 人物一致性
+* 动作生成
+* 口型
+* 道具交互
+* 反转难以视觉化
+等。
+
+## 六、最后帮我做选择
+
+在 5 个方案之后，请从以下 5 个角度比较：
+
+* 最容易让普通观众看完
+* 最容易用 AI 做好
+* 最容易压低制作成本
+* 最容易在 30～40 秒内讲清楚
+* 最适合拿来证明“一人短剧工作流”
+
+然后选出你认为最适合作为第一次实验的 **1 个方案**。
+
+不要只告诉我“它最好”。
+
+请明确说明：
+
+* 为什么它比另外 4 个更适合第一次实验
+* 它最大的剧情风险是什么
+* 它最大的 AI 制作风险是什么
+* 如果成片失败，最可能失败在哪一步
+
+如果五个方案都不够好，请直接推翻重做，不要为了完成任务硬选。
+
+## 七、输出文件
+
+请在当前项目中创建：
+
+`01_story_candidates.md`
+
+把全部内容写进去。
+
+先停在这里。
+
+不要继续写：
+
+* 完整剧本
+* 分镜
+* 图片 Prompt
+* 视频 Prompt
+* 配音方案
+
+等我审核故事以后，再进入下一阶段。”
+
+2️⃣ 第二步：制作阶段
+第一步完成后，将以下提示词继续粘贴给它——
+
+“接下来，请你不要只把剪映执行步骤写进文档里。
+请你直接进入“新手陪练模式”，一步一步带我在剪映里把这部短剧做完。
+
+默认我是一个几乎不会用剪映的小白，所以请严格遵守下面的方式指导我：
+
+一、不要一次告诉我全部步骤
+每次只告诉我“当前这一步”要做什么。
+格式固定为：
+当前目标
+用一句话告诉我这一小步要完成什么。
+我现在要点哪里
+用最具体、最简单的话告诉我：
+打开哪个功能
+点哪个按钮
+上传什么文件
+粘贴哪一段 Prompt
+需要填写什么参数
+不要用“进入相关设置”“调整一下参数”这种模糊表达。
+要尽量写成：
+点击「AI视频」
+→ 选择「图生视频」
+→ 上传 shot_01.png
+→ 把下面这段 Prompt 粘贴进去
+→ 时长选择 5 秒
+→ 其他参数先保持默认
+如果你不确定我当前剪映版本里按钮叫什么，请告诉我你想实现的功能，并让我把当前界面截图发给你确认。
+
+二、每完成一步，都先等我确认
+不要自动跳到下一步。
+每次你指导完后，请停下来，只问我：
+“这一步完成了吗？如果完成了，把结果截图发我；如果报错，也把报错截图发我。”
+等我回复后，你再判断下一步。
+
+三、主动检查结果，不要默认生成成功
+每个视频镜头生成完成后，请根据我发给你的截图或结果判断：
+人脸有没有变形
+人物有没有换脸
+衣服有没有变化
+场景有没有漂移
+动作是否符合分镜
+镜头是否过度夸张
+有没有多余人物
+手部动作有没有崩
+文字有没有乱码
+这一镜是否值得保留
+如果结果不合格，不要让我直接进入下一镜。
+请告诉我：
+问题出在哪里
+是应该修改 Prompt，还是重做首帧
+给我一版修改后的 Prompt
+再让我重新生成
+
+四、优先帮我省时间和积分
+每进入一个镜头之前，先判断：
+这一镜真的需要 AI 视频生成吗？
+如果：
+静态图就能表达
+剪映运镜就能解决
+手机截图、转账记录、文字卡片就够用
+请直接告诉我：
+“这一镜不要烧视频积分，用静态图 + 剪映运镜更划算。”
+只有确实需要人物动作、表情变化或镜头运动时，才让我使用图生视频。
+
+五、所有 Prompt 都直接给我可复制版本
+不要只告诉我“让人物轻微点头”。
+要直接给我：
+【复制到剪映的 Prompt】
+……
+这样我可以直接复制粘贴。
+如果需要英文 Prompt，请直接给英文。
+如果中文就够用，就用中文。
+不要让我自己改写。
+
+六、从第 1 镜开始，逐镜完成
+请读取我们之前已经确定的：
+最终剧本
+分镜文件
+人物设定
+场景设定
+每镜首帧
+每镜视频 Prompt
+然后从第 1 镜开始。
+每完成一镜后，记录状态：
+Shot 01：完成 / 重做
+Shot 02：待处理
+Shot 03：待处理
+……
+让我随时知道现在做到哪里。
+
+七、全部镜头完成后，再带我剪辑
+等所有镜头素材都确认合格以后，再继续一步一步指导我：
+导入所有素材
+按分镜顺序排列
+调整每段时长
+添加配音
+添加字幕
+添加音效
+添加 BGM
+必要的转场
+音量平衡
+最终导出
+仍然一次只教一步。
+不要一次把 10 步全部丢给我。
+
+八、最后做一次成片检查
+在导出前，请带我检查：
+总时长是否符合 30～40 秒
+开头 3 秒是否足够抓人
+中间有没有拖沓
+反转是否清楚
+字幕是否看得清
+人声和 BGM 是否打架
+人物是否前后一致
+有没有明显 AI 穿帮
+有没有可以删掉的镜头
+有没有必要重做某一镜
+如果整体已经达到“可以发布”的水平，就明确告诉我：
+“可以导出了。”
+如果还不行，请只告诉我最值得修改的 1～3 个问题，不要无限追求完美。
+现在，请先读取之前已经完成的剧本、分镜和素材文件。
+然后只告诉我：
+剪映里的第一步应该做什么。
+```
+
+<a id="short-film-11"></a>
+### 92. 그랜드 부다페스트 호텔풍 기차 창밖 사계절
+
+작성자 [@itsolelehmann](https://x.com/itsolelehmann) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=short-film-11#short-film-11)** · [원본 게시물](https://x.com/itsolelehmann/status/2103124033365762215)
+
+아늑한 객실과 테이블 위 커피 한 잔, 창밖으로 지나가는 사계절을 짧은 한 줄로 요청했습니다.
+
+<a href="https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=short-film-11#short-film-11"><img src="https://media.apiko.app/prompts/claude-opus-5-5-video-prompts/short-film-11.webp" width="560" alt="그랜드 부다페스트 호텔풍 기차 창밖 사계절 – Claude Opus 5.5"></a>
+
+**프롬프트:**
+
+```text
+4 seasons passing outside a train window, a cozy carriage, a cup of coffee on the table, Grand Budapest Hotel style
+```
+
+<a id="short-film-12"></a>
+### 93. 59초 선화 애니메이션으로 훑는 인도네시아 81년사
+
+작성자 [@hanifproduktif](https://x.com/hanifproduktif) · 59초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=short-film-12#short-film-12)** · [원본 게시물](https://x.com/hanifproduktif/status/2102695622042411419)
+
+가벼운 라인 드로잉 스타일에 음악과 내레이션을 얹어 1분 미만 세로 영상으로 역사를 요약했습니다.
+
+<a href="https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=short-film-12#short-film-12"><img src="https://media.apiko.app/prompts/claude-opus-5-5-video-prompts/short-film-12.webp" width="320" alt="59초 선화 애니메이션으로 훑는 인도네시아 81년사 – Claude Opus 5.5"></a>
+
+**프롬프트:**
+
+```text
+Create an animation that quickly recaps the 81 years of Indonesian history. The style should be simple, lighthearted and fun, in a line drawing animation format, with suitable music and voiceover added. The video should be less than 1 minute
+```
+
+<a id="short-film-13"></a>
+### 94. 순수 HTML·CSS·JS만으로 60초짜리 풍경 애니메이션
+
+작성자 [@edwinhayward](https://x.com/edwinhayward) · 61초 · 1:2 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=short-film-13#short-film-13)** · [원본 게시물](https://x.com/edwinhayward/status/2102569255657259036)
+
+외부 자산 없이 30초 이상의 알아보기 쉬운 장면을 정교하게 그리라는 개방형 지시로 1분짜리 결과를 얻었습니다.
+
+<a href="https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=short-film-13#short-film-13"><img src="https://media.apiko.app/prompts/claude-opus-5-5-video-prompts/short-film-13.webp" width="320" alt="순수 HTML·CSS·JS만으로 60초짜리 풍경 애니메이션 – Claude Opus 5.5"></a>
+
+**프롬프트:**
+
+```text
+Build a gorgeous animation using only pure JS, CSS, HTML. It should be an entertaining and recognisable scene, detailed, and the full animation should last at least 30s with a number of complex graphical elements.
+```
+
+<a id="short-film-15"></a>
+### 95. 순수 Canvas로 빚은 28초 파스텔 찢은 종이 콜라주
+
+작성자 [@BitcoinMnemo](https://x.com/BitcoinMnemo) · 28초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=short-film-15#short-film-15)** · [원본 게시물](https://x.com/BitcoinMnemo/status/2102790323483365795)
+
+이미지 에셋 없이 밤 창가의 소녀, 웃는 태양, 종이비행기, 강아지와 따뜻한 차가 오가는 28초 단편을 그렸습니다.
+
+<a href="https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=short-film-15#short-film-15"><img src="https://media.apiko.app/prompts/claude-opus-5-5-video-prompts/short-film-15.webp" width="560" alt="순수 Canvas로 빚은 28초 파스텔 찢은 종이 콜라주 – Claude Opus 5.5"></a>
+
+**프롬프트:**
+
+```text
+Create a pure JavaScript canvas animation (no images or assets). 28-second whimsical hand-drawn paper-collage style with torn edges. Night city: girl in green sweater writes "what do you" at window. Smiling orange flower-sun, flying paper planes, rooftop cat. Sun holds note "what do you love?". Quick cuts to cute dog ("dogs") and steaming tea ("tea"). Girl reads note and smiles. Pastel colors, stars, crescent moon
+```
+
+<a id="short-film-16"></a>
+### 96. 집이란 무엇인가를 묻는 세로형 종이 그림자극
+
+작성자 [@x4b47x](https://x.com/x4b47x) · 57초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=short-film-16#short-film-16)** · [원본 게시물](https://x.com/x4b47x/status/2103019799614034026)
+
+순수 자바스크립트로 9:16 페이퍼 컷아웃 그림자 애니메이션과 잔잔한 코드 사운드를 만들었습니다.
+
+<a href="https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=short-film-16#short-film-16"><img src="https://media.apiko.app/prompts/claude-opus-5-5-video-prompts/short-film-16.webp" width="320" alt="집이란 무엇인가를 묻는 세로형 종이 그림자극 – Claude Opus 5.5"></a>
+
+**프롬프트:**
+
+```text
+Create a pure javascript animation. 30-60s, vertical 9:16, paper cut-out shadow theatre style with gentle, fitting audio (made in code) on the topic: What makes a place feel like home?
+```
+
+<a id="short-film-17"></a>
+### 97. 대사 없는 JS 단편: 소녀만 AI에게 '뭘 좋아해?'라고 묻는다
+
+작성자 [@aiclass_g2](https://x.com/aiclass_g2) · 40초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=short-film-17#short-film-17)** · [원본 게시물](https://x.com/aiclass_g2/status/2102532031708377471)
+
+모든 프레임과 음악을 자바스크립트로 짜고, 대사 대신 화면 구도만으로 이야기를 전달하게 했습니다.
+
+<a href="https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=short-film-17#short-film-17"><img src="https://media.apiko.app/prompts/claude-opus-5-5-video-prompts/short-film-17.webp" width="560" alt="대사 없는 JS 단편: 소녀만 AI에게 '뭘 좋아해?'라고 묻는다 – Claude Opus 5.5"></a>
+
+**프롬프트:**
+
+```text
+街の人々がAIへ次々に用事を頼み、一人の少女だけが「あなたは何が好き？」と尋ねる短編アニメを作ってください。JavaScriptで全フレームと音楽を生成し、物語が台詞なしでも伝わる構図と最終映像の確認手順を示してください。
+```
+
+<a id="short-film-18"></a>
+### 98. 대사 없이 소리로 절반을 말하는 45초 무성 단편
+
+작성자 [@KamStudioLabs](https://x.com/KamStudioLabs) · 46초 · 21:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=short-film-18#short-film-18)** · [원본 게시물](https://x.com/KamStudioLabs/status/2102908742518100086)
+
+대사를 완전히 빼고 효과음과 음향 연출이 이야기의 절반을 끌고 가도록 스토리를 직접 짜게 했습니다.
+
+<a href="https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=short-film-18#short-film-18"><img src="https://media.apiko.app/prompts/claude-opus-5-5-video-prompts/short-film-18.webp" width="560" alt="대사 없이 소리로 절반을 말하는 45초 무성 단편 – Claude Opus 5.5"></a>
+
+**프롬프트:**
+
+```text
+Make a 45-second silent short film with no dialogue, where sound tells half the story. Invent the story.
+```
+
 <a id="3d-blender"></a>
 ## 🧊 3D와 Blender
 
-> Blender Python이나 MCP로 만든 장면과 JavaScript로 짠 시뮬레이션입니다. · 4개
+> Blender Python이나 MCP로 만든 장면과 JavaScript로 짠 시뮬레이션입니다. · 11개
 
 <a id="3d-blender-01"></a>
-### 45. 1906년 지진 전날의 샌프란시스코 마켓 스트리트
+### 99. 1906년 지진 전날의 샌프란시스코 마켓 스트리트
 
 작성자 [@alexalbert__](https://x.com/alexalbert__) · 8초 · 4:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=3d-blender-01#3d-blender-01)** · [원본 게시물](https://x.com/alexalbert__/status/2102466523164274839)
 
@@ -1022,7 +2991,7 @@ Provide a 10 second video up the street.
 ```
 
 <a id="3d-blender-02"></a>
-### 46. 같은 절차적 Blender 장면 비교 테스트
+### 100. 같은 절차적 Blender 장면 비교 테스트
 
 작성자 [@Stefan_3D_AI](https://x.com/Stefan_3D_AI) · 46초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=3d-blender-02#3d-blender-02)** · [원본 게시물](https://x.com/Stefan_3D_AI/status/2102471841046786153)
 
@@ -1035,7 +3004,7 @@ https://github.com/user-attachments/assets/52f1dedf-18d3-4dc3-8ba6-3539154e35bc
 작성자는 두 모델에게 같은 프롬프트를 주었습니다. 전부 절차적으로 Blender에서 만들고, 10초 샷을 렌더하고, 제작 타임랩스를 녹화하라는 내용입니다. Opus 5.5는 35분이 걸렸고 상대보다 출력 토큰이 훨씬 많았습니다. 영상은 46초, 1920x1080입니다. 바꿔 쓸 시작 문장: "Blender Python만으로 장면을 절차적으로 만들고 10초 샷을 렌더한 뒤, 제작 과정 타임랩스를 녹화해 줘."
 
 <a id="3d-blender-04"></a>
-### 47. GPU 유체 시뮬레이션 모닥불, 40번의 자기 검토
+### 101. GPU 유체 시뮬레이션 모닥불, 40번의 자기 검토
 
 작성자 [@NathanWilbanks_](https://x.com/NathanWilbanks_) · 38초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=3d-blender-04#3d-blender-04)** · [원본 게시물](https://x.com/NathanWilbanks_/status/2103881538592981110)
 
@@ -1048,7 +3017,7 @@ https://github.com/user-attachments/assets/a3613517-128c-46eb-8cc2-4139b731e710
 작성자는 JavaScript만으로 가장 사실적인 불을 요청했습니다. Claude는 흑체 복사 기반의 불꽃 색을 갖춘 GPU 유체 시뮬레이션을 쓰고, 프레임을 오프라인 렌더링해 비전 모델이 VFX 슈퍼바이저처럼 약 40번 비평하게 했으며, 소리는 불꽃 밝기로 구동했습니다. 결과는 HTML 파일 하나로 만든 38초 1080p 영상입니다. 바꿔 쓸 시작 문장: "JavaScript로 가장 사실적인 모닥불을 만들어 줘. 한 프레임 렌더, VFX 슈퍼바이저처럼 지적, 수정, 반복."
 
 <a id="3d-blender-06"></a>
-### 48. 15분 만에 만든 풍차: 모델링, 리깅, 애니메이션
+### 102. 15분 만에 만든 풍차: 모델링, 리깅, 애니메이션
 
 작성자 [@Higgsfield](https://x.com/higgsfield_ai) · 21초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=3d-blender-06#3d-blender-06)** · [원본 게시물](https://x.com/higgsfield_ai/status/2102453658889953717)
 
@@ -1060,13 +3029,161 @@ https://github.com/user-attachments/assets/76e7d3fa-0892-4d73-8007-f710bccaa3f9
 
 벤더 측은 Claude Opus 5.5가 MCP 연결로 Blender에서 풍차의 모델링, 리깅, 텍스처, 애니메이션을 15분에 끝냈다고 밝힙니다. 영상은 21초, 1080x1920 세로형이고 게시물에 더 긴 튜토리얼 링크가 있습니다. 바꿔 쓸 시작 문장: "MCP로 Blender에서 풍차를 만들어 줘. 날개를 리깅하고 텍스처를 입혀 돌아가는 애니메이션을 넣어."
 
+<a id="3d-blender-08"></a>
+### 103. '비 내리는 역': Python + FFmpeg 2.5D 애니메이션
+
+작성자 [@zhu185178](https://x.com/zhu185178) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=3d-blender-08#3d-blender-08)** · [원본 게시물](https://x.com/zhu185178/status/2103757767727255661)
+
+프레임워크 없이 Depth Anything V2 시차, Real-ESRGAN 업스케일, Kokoro 음성을 직접 엮어 2.39:1 단편을 합성했습니다.
+
+<a href="https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=3d-blender-08#3d-blender-08"><img src="https://media.apiko.app/prompts/claude-opus-5-5-video-prompts/3d-blender-08.webp" width="560" alt="'비 내리는 역': Python + FFmpeg 2.5D 애니메이션 – Claude Opus 5.5"></a>
+
+**프롬프트:**
+
+```text
+帮我做一条 30 秒的 2D 动画分镜预演短片《雨站》，要标杆级画质。不装 HyperFrames/Remotion，全部自己写代码（Python + ffmpeg）完成。
+
+故事（24fps，2.39:1，4K）：雨夜高架站台。她穿米色风衣、撑透明伞，站在近侧站台；对面路灯下站着他，穿深灰长大衣、围围巾。
+1. 0–6.4s 透明伞雨珠特写 → 后拉，焦点移到对面露出他（过肩镜头）
+2. 6.4–9.4s 他的中近景：低头 → 抬头看向画左
+3. 9.4–12.4s 她的正面近景：眨眼 → 认出他；远处传来鸣笛
+4. 12.4–17s 远景：车头灯光先到，5 节列车驶过；第一个车厢缝隙里他还在，第二个已经空了
+5. 17–18.8s 她含泪的近景，车窗光带扫过她的脸，头发被风吹起
+6. 18.8–22.4s 尾灯远去，对面站台空了；他那盏灯闪几下后熄灭
+7. 22.4–28.6s 她的背影，焦点从空站台拉回她；身后脚步声，一把黑伞遮到她头顶，她回头看向镜头；男声“好久不见。”，配字幕
+8. 28.6–30s 黑场片名“雨站 / RAIN STATION”
+
+做法：
+- 原画：用GPT Image 2.5 画远景、他、她、列车（头车/中车/尾车）。人物一律用纯绿 #00FF00 背景，自己抠像（带参考图要透明背景会得到假棋盘格）。同一角色的各个姿态放在同一个会话里，以基准图为参考连续编辑；换姿态时只合成变化的区域。
+- 画质：用 Real-ESRGAN x4plus anime 6B（HF 上的 safetensors 版，自己写 RRDBNet，跑在 MPS 上）把全部原画放大 4 倍；用 Depth Anything V2 估算远景深度，做逐像素视差。
+- 渲染：自己写 2.5D 合成器。各层按真实深度摆放，针孔相机按真实焦距运动；做圆形焦外光斑、焦点转移、3D 雨丝、列车运动模糊、体积光、泛光和胶片光晕、细颗粒、调色。人物用网格变形做呼吸、风吹发梢、伞抖，关键姿态按日式“一拍二”切换。4K 超采样，逐帧缓存到磁盘，分 3 个进程按时间段并行（16GB 内存）。
+- 声音：Mixkit 真实音效（雨、伞面雨声、列车、鸣笛、脚步）；按剧情节点写谱，用 Logic/GarageBand 自带的施坦威钢琴和弦乐采样渲染；台词用 Kokoro 中文男声；按镜头做声音远近，响度 -16 LUFS。
+- 每一步都渲染预览帧、拼成图自检，修好再出片。交付 4K 母版和 1080p 分享版。
+```
+
+<a id="3d-blender-10"></a>
+### 104. 쿵푸팬더 수련 몽타주풍 마스코트 성장기
+
+작성자 [@ishuagra02](https://x.com/ishuagra02) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=3d-blender-10#3d-blender-10)** · [원본 게시물](https://x.com/ishuagra02/status/2102788832273801700)
+
+코드만으로 만든 30초 애니메이션으로, 마스코트가 검색·코딩·3D 모델링을 익히며 성장하는 모습을 그렸습니다.
+
+<a href="https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=3d-blender-10#3d-blender-10"><img src="https://media.apiko.app/prompts/claude-opus-5-5-video-prompts/3d-blender-10.webp" width="560" alt="쿵푸팬더 수련 몽타주풍 마스코트 성장기 – Claude Opus 5.5"></a>
+
+**프롬프트:**
+
+```text
+Create a 30 second animation entirely in code featuring a growth montage, inspired by Kung Fu Panda's training sequence, with the Claude mascot as the main character, showcasing it getting more capable since its initial release across its skillset, such as searching the internet, writing code, creating 3D models, and solving humanity's hardest problems, with emotionally impactful music.
+```
+
+<a id="3d-blender-11"></a>
+### 105. 수천 개 발광 입자로 그린 산타모니카 해변의 하루
+
+작성자 [@ishuagra02](https://x.com/ishuagra02) · 60초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=3d-blender-11#3d-blender-11)** · [원본 게시물](https://x.com/ishuagra02/status/2102920408743678129)
+
+면 채우기 대신 반짝이는 입자와 움직임 리본 선으로 시간대에 따라 빛이 변하는 3D 해변을 구현했습니다.
+
+<a href="https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=3d-blender-11#3d-blender-11"><img src="https://media.apiko.app/prompts/claude-opus-5-5-video-prompts/3d-blender-11.webp" width="560" alt="수천 개 발광 입자로 그린 산타모니카 해변의 하루 – Claude Opus 5.5"></a>
+
+**프롬프트:**
+
+```text
+Create a stylistic 3D environment of a busy Santa Monica beach that adapts to the time of day. The art style must be a particle illustration, which uses thousands of tiny glowing specks rather than solid fills with flowing ribbon strokes behind figures to suggest motion.
+```
+
+<a id="3d-blender-13"></a>
+### 106. Three.js 단일 HTML로 재현한 게임 메인 메뉴 3D 배경
+
+작성자 [@majidmanzarpour](https://x.com/majidmanzarpour) · 16초 · 3:2 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=3d-blender-13#3d-blender-13)** · [원본 게시물](https://x.com/majidmanzarpour/status/2102544198335373576)
+
+레퍼런스로 준 움직이는 게임 메뉴 배경을 절차적 3D 코드 한 파일로 완벽히 다시 짜 달라는 한 줄 요청입니다.
+
+<a href="https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=3d-blender-13#3d-blender-13"><img src="https://media.apiko.app/prompts/claude-opus-5-5-video-prompts/3d-blender-13.webp" width="560" alt="Three.js 단일 HTML로 재현한 게임 메인 메뉴 3D 배경 – Claude Opus 5.5"></a>
+
+**프롬프트:**
+
+```text
+recreate this perfectly, fully procedural, animated, main menu background in three.js 3D single HTML file
+```
+
+<a id="3d-blender-14"></a>
+### 107. Three.js 단일 HTML로 세운 중세 왕국 3D 성채
+
+작성자 [@vib3coded](https://x.com/vib3coded) · 36초 · 21:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=3d-blender-14#3d-blender-14)** · [원본 게시물](https://x.com/vib3coded/status/2103257873203462412)
+
+자체 문장·깃발과 순찰 경비병, 도개교, 낮·노을·밤 프리셋, Web Audio 환경음까지 오프라인 HTML 하나로 구현했습니다.
+
+<a href="https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=3d-blender-14#3d-blender-14"><img src="https://media.apiko.app/prompts/claude-opus-5-5-video-prompts/3d-blender-14.webp" width="560" alt="Three.js 단일 HTML로 세운 중세 왕국 3D 성채 – Claude Opus 5.5"></a>
+
+**프롬프트:**
+
+```text
+Build your own medieval kingdom.
+Your kingdom represents Claude Opus 5.5. Design a magnificent, historically inspired castle that expresses this model’s identity through architecture, heraldry, colors and atmosphere. You have complete artistic freedom within a believable medieval setting.
+Do not simply place a logo on a generic castle. Give your kingdom a distinctive architectural character and a coherent visual identity. Invent its coat of arms, royal colors and an original heraldic emblem. Display them on animated banners, shields, gate decorations and the clothing of the castle guards. Place the kingdom’s name above the main entrance.
+Create a richly detailed, interactive 3D scene using Three.js and WebGL. Deliver everything in one standalone HTML file that opens directly in Chrome.
+THE CASTLE
+Build a convincing fortress with a central keep, towers, battlements, curtain walls, an impressive gatehouse, a working drawbridge and a courtyard.
+Include carefully modeled stonework, arched windows, wooden doors, roof structures, stairs, balconies, iron fittings and small architectural details. Make the structures believable: towers need interiors or convincing depth, stairs must connect to accessible floors, and bridges must have proper supports.
+Surround the castle with an attractive landscape that suits your kingdom: cliffs, hills, a river, a moat, forests or a small village. Design a strong composition that looks beautiful from multiple angles.
+LIFE AND INTERACTION
+Bring the kingdom to life with guards patrolling the walls, villagers moving through the courtyard, gently waving banners, chimney smoke, birds and flickering lanterns.
+Let the viewer:
+Open and close the drawbridge and main gate.
+Follow a guard on patrol.
+Switch between a cinematic overview, the courtyard and the battlements.
+Rotate and zoom freely.
+Change between daylight, sunset and night.
+Keep characters on walkable surfaces. Prevent them from passing through walls, doors or one another.
+LIGHTING AND ATMOSPHERE
+Create cinematic lighting that reveals the architecture clearly. Use soft shadows, atmospheric depth, convincing water where appropriate and restrained post-processing.
+At night, illuminate windows, torches and lanterns while preserving enough visibility to appreciate the castle.
+Aim for a sophisticated, finished 3D artwork with distinctive architecture and abundant detail. Avoid a collection of obvious primitive shapes or repetitive towers with no architectural purpose.
+TECHNICAL QUALITY
+Generate assets procedurally wherever practical. Embed textures and other assets inside the HTML. No local server or build step should be required.
+Use instancing and geometry batching where appropriate. Keep animation and camera interaction smooth. Provide a minimal, elegant English interface and a button to hide it.
+Actually test the result in desktop Chrome. Capture screenshots, inspect the console, test every interaction and fix rendering errors, floating objects, geometry intersections and camera problems.
+Make this a castle people would recognize as YOUR kingdom, even before reading its name.
+Return the completed standalone HTML file.
+```
+
+<a id="3d-blender-15"></a>
+### 108. Three.js 단일 HTML 복셀 축구 드리블·골 장면
+
+작성자 [@AGI_FromWalmart](https://x.com/AGI_FromWalmart) · 19초 · 21:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=3d-blender-15#3d-blender-15)** · [원본 게시물](https://x.com/AGI_FromWalmart/status/2102739444256383089)
+
+CDN Three.js를 불러온 HTML 한 파일로 수비수 2명을 제치고 골을 넣는 블록 캐릭터 애니메이션을 만들었습니다.
+
+<a href="https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=3d-blender-15#3d-blender-15"><img src="https://media.apiko.app/prompts/claude-opus-5-5-video-prompts/3d-blender-15.webp" width="560" alt="Three.js 단일 HTML 복셀 축구 드리블·골 장면 – Claude Opus 5.5"></a>
+
+**프롬프트:**
+
+```text
+Create a single HTML file with Three.js (CDN) for a simple voxel-style soccer animation. A blocky player dribbles past 2 defenders and scores a spectacular goal with celebration particles. Colorful stadium look. Output ONLY the full HTML code.
+```
+
+<a id="3d-blender-16"></a>
+### 109. Blender로 만든 힌덴부르크 비행선과 사고 재현 90초
+
+작성자 [@aimanhasnoname](https://x.com/aimanhasnoname) · 90초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=3d-blender-16#3d-blender-16)** · [원본 게시물](https://x.com/aimanhasnoname/status/2102547809140355250)
+
+비행선을 모델링하고 사고 장면을 사실적으로 렌더링해 달라는 짧은 요청에서 나온 90초 영상입니다.
+
+<a href="https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=3d-blender-16#3d-blender-16"><img src="https://media.apiko.app/prompts/claude-opus-5-5-video-prompts/3d-blender-16.webp" width="560" alt="Blender로 만든 힌덴부르크 비행선과 사고 재현 90초 – Claude Opus 5.5"></a>
+
+**프롬프트:**
+
+```text
+make me a model of the Hundenberg on blender make me a realistic video of the accident.
+```
+
 <a id="video-editing"></a>
 ## ✂️ 영상 편집
 
-> Claude를 편집자로 쓰는 사례: 컷 편집, After Effects와 Resolve 조작, 데모 릴 제작. · 6개
+> Claude를 편집자로 쓰는 사례: 컷 편집, After Effects와 Resolve 조작, 데모 릴 제작. · 13개
 
 <a id="video-editing-01"></a>
-### 49. 원본 토킹헤드 영상을 경쾌하게 편집
+### 110. 원본 토킹헤드 영상을 경쾌하게 편집
 
 작성자 [@sab8a](https://x.com/sab8a) · 37초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=video-editing-01#video-editing-01)** · [원본 게시물](https://x.com/sab8a/status/2103144778481475686)
 
@@ -1081,7 +3198,7 @@ Cut a raw talking-head clip into a punchy, fun edit with subtitles, graphics and
 ```
 
 <a id="video-editing-02"></a>
-### 50. Opus가 After Effects를 조작한 후반 작업
+### 111. Opus가 After Effects를 조작한 후반 작업
 
 작성자 [@aicreataro](https://x.com/aicreataro) · 32초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=video-editing-02#video-editing-02)** · [원본 게시물](https://x.com/aicreataro/status/2103757144789221819)
 
@@ -1094,7 +3211,7 @@ https://github.com/user-attachments/assets/b73b7c64-9b33-478f-adfc-74c279a7d01e
 작성자는 노래와 15초 댄스 영상 두 편을 생성한 뒤 Opus 5.5에게 After Effects를 조작하게 했습니다. 프레임별로 댄서의 스켈레톤을 뽑아 글자, 빛, 카메라를 움직였고, 결과는 사람이 이어서 고칠 수 있는 .aep 프로젝트입니다. 바꿔 쓸 시작 문장: "이 영상에서 스켈레톤을 추출해 After Effects에서 가사와 빛을 댄서에게 붙이고 챕터마다 다른 효과를 써 줘."
 
 <a id="video-editing-03"></a>
-### 51. 유튜브 영상 한 편을 통째로 편집
+### 112. 유튜브 영상 한 편을 통째로 편집
 
 작성자 [@NickSpisak_](https://x.com/NickSpisak_) · 539초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=video-editing-03#video-editing-03)** · [원본 게시물](https://x.com/NickSpisak_/status/2103511092043628807)
 
@@ -1107,7 +3224,7 @@ https://github.com/user-attachments/assets/05ff9091-c704-4686-a40b-baf8f4c1a09b
 작성자는 녹화 도구의 원본 클립, MCP로 제어한 DaVinci Resolve, B-roll과 애니메이션용 HyperFrames, 편집자 역할의 Claude Opus 5.5를 조합했습니다. 결과는 9분, 4K 영상이고 프롬프트는 게시물의 영상과 글에 있습니다. 바꿔 쓸 시작 문장: "Resolve에서 이 원본 클립을 9분 영상으로 편집해 줘. 공백은 자르고 B-roll 카드와 자막을 넣어."
 
 <a id="video-editing-04"></a>
-### 52. Opus 5.5가 다시 편집한 Grok 댄스 영상
+### 113. Opus 5.5가 다시 편집한 Grok 댄스 영상
 
 작성자 [@Gorden_Sun](https://x.com/Gorden_Sun) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=video-editing-04#video-editing-04)** · [원본 게시물](https://x.com/Gorden_Sun/status/2104009748874141941)
 
@@ -1120,7 +3237,7 @@ https://github.com/user-attachments/assets/bea453e6-d1d3-4ddd-98b6-77beee2f5718
 작성자는 영상 모델이 만든 원본과 Opus 5.5가 다시 편집해 패키징한 버전을 나란히 올리며 편집 앱이 위협받을 수 있다고 적었습니다. 두 영상 모두 약 15초입니다. 바꿔 쓸 시작 문장: "이 클립을 비트에 맞춘 컷, 자막, 타이틀 카드로 다시 편집하고 원래 소리는 그대로 둬 줘."
 
 <a id="video-editing-05"></a>
-### 53. Opus가 직접 게임을 하고 하이라이트를 편집
+### 114. Opus가 직접 게임을 하고 하이라이트를 편집
 
 작성자 [@rehan_shei](https://x.com/rehan_shei) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=video-editing-05#video-editing-05)** · [원본 게시물](https://x.com/rehan_shei/status/2103755997533839416)
 
@@ -1133,7 +3250,7 @@ https://github.com/user-attachments/assets/096b166c-7f68-4f0f-800b-26d2ef99d838
 작성자는 Unity 명령줄과 Opus 5.5로 게임을 만든 다음, 모델이 여러 캐릭터로 플레이하며 가장 좋은 장면을 이어 붙여 데모 영상을 만들게 했습니다. 게임은 브라우저에서 해 볼 수 있고 영상은 약 30초, 1920x1080입니다. 바꿔 쓸 시작 문장: "캐릭터마다 이 게임을 플레이하고 녹화해, 가장 좋은 장면으로 30초 데모 릴을 편집해 줘."
 
 <a id="video-editing-06"></a>
-### 54. 강체 11만 개 WebGPU 물리 솔버 데모 릴
+### 115. 강체 11만 개 WebGPU 물리 솔버 데모 릴
 
 작성자 [@nybobs](https://x.com/nybobs) · 26초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=video-editing-06#video-editing-06)** · [원본 게시물](https://x.com/nybobs/status/2103385835328680050)
 
@@ -1144,6 +3261,126 @@ https://github.com/user-attachments/assets/77298e62-d2b7-4ffd-80a3-eda1314366c0
 **만든 방법(작성자가 프롬프트를 공개하지 않음):**
 
 작성자는 Opus 5.5로 발표된 물리 솔버를 WebGPU와 Three.js로 구현했고, 모델이 Claude Code에서 프롬프트 하나로 이 26초 데모 릴까지 조립했다고 합니다. 코드는 MIT 라이선스로 공개되어 있습니다. 바꿔 쓸 시작 문장: "이 프로젝트의 25초 데모 릴을 만들어 줘. 카메라 움직임, 타이틀 카드, 자막 포함."
+
+<a id="video-editing-08"></a>
+### 116. 구성을 짚어 준 15초 이력서 쇼릴
+
+작성자 [@darel023](https://x.com/darel023) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=video-editing-08#video-editing-08)** · [원본 게시물](https://x.com/darel023/status/2103424524297420829)
+
+첫 1초 훅, 타이포·도형·카메라·색 전환, 음악 컷 편집과 깔끔한 엔딩 프레임까지 지시했습니다.
+
+<a href="https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=video-editing-08#video-editing-08"><img src="https://media.apiko.app/prompts/claude-opus-5-5-video-prompts/video-editing-08.webp" width="560" alt="구성을 짚어 준 15초 이력서 쇼릴 – Claude Opus 5.5"></a>
+
+**프롬프트:**
+
+```text
+You''re a world-class motion designer, and this is your 15-second résumé reel. Make it dynamic and confident: open with a striking hook in the first second, build through a sequence of distinct techniques (typography, shape play, camera moves, colour shifts), and land on a clean, memorable final frame. Pacing should feel like it''s cut to music. Go crazy.
+```
+
+<a id="video-editing-09"></a>
+### 117. Open Edit로 공백과 추임새를 털어낸 숏폼 편집
+
+작성자 [@sab8a](https://x.com/sab8a) · 20초 · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=video-editing-09#video-editing-09)** · [원본 게시물](https://x.com/sab8a/status/2103591152847118409)
+
+무음 구간과 군말을 덜어내고 레퍼런스 스타일 자막, 그래픽, 음악을 입히도록 지시했습니다.
+
+<a href="https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=video-editing-09#video-editing-09"><img src="https://media.apiko.app/prompts/claude-opus-5-5-video-prompts/video-editing-09.webp" width="560" alt="Open Edit로 공백과 추임새를 털어낸 숏폼 편집 – Claude Opus 5.5"></a>
+
+**프롬프트:**
+
+```text
+Use Open Edit - Can you edit this video into a snappy, fast-paced social media video with silences and filler words removed, and add subtitles to the video in the style of the reference that I've given you. It needs to be a fun edit with subtitles, graphics and music
+```
+
+<a id="video-editing-10"></a>
+### 118. 코드로 그린 마스코트 콜롬비아 일주 몽타주
+
+작성자 [@alarcon7a](https://x.com/alarcon7a) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=video-editing-10#video-editing-10)** · [원본 게시물](https://x.com/alarcon7a/status/2103228872577765420)
+
+안데스 커피 산지부터 카르타헤나·보고타·코코라 계곡을 돌며 검색, 번역, 코딩 역량을 30초에 담았습니다.
+
+<a href="https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=video-editing-10#video-editing-10"><img src="https://media.apiko.app/prompts/claude-opus-5-5-video-prompts/video-editing-10.webp" width="560" alt="코드로 그린 마스코트 콜롬비아 일주 몽타주 – Claude Opus 5.5"></a>
+
+**프롬프트:**
+
+```text
+Create a 30-second animation entirely in code featuring a travel and capability montage set in Colombia, with the Claude mascot as the main character. The animation showcases Claude exploring iconic Colombian locations while seamlessly demonstrating its evolution and mastery across its skillset since its initial release: processing search queries and maps while traveling through lush Andean coffee landscapes, translating and analyzing data on vibrant colonial streets in Cartagena, and executing complex reasoning and code visualization overlooking the panoramic skyline of Bogotá from Monserrate. Dynamic camera movements, energetic transitions, warm colorful aesthetics, ending in a confident stance in the Cocora Valley surrounded by giant wax palms.
+```
+
+<a id="video-editing-11"></a>
+### 119. 추석 숏폼을 편집하는 마스코트 원테이크 영상
+
+작성자 [@Gorden_Sun](https://x.com/Gorden_Sun) · 57초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=video-editing-11#video-editing-11)** · [원본 게시물](https://x.com/Gorden_Sun/status/2103509008049144287)
+
+자르기·자막·전환 효과 편집 과정과 직접 만든 일렉트로닉 비트 싱크를 세로형 원테이크로 보여 줍니다.
+
+<a href="https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=video-editing-11#video-editing-11"><img src="https://media.apiko.app/prompts/claude-opus-5-5-video-prompts/video-editing-11.webp" width="320" alt="추석 숏폼을 편집하는 마스코트 원테이크 영상 – Claude Opus 5.5"></a>
+
+**프롬프트:**
+
+```text
+Opus 5.5 是主角。制作一段动画，时长由你发挥。
+
+主题是 CapCut 和短视频剪辑。Opus 5.5 正在一个充满趣味的剪辑工作流中制作一条有趣的社交媒体视频，包括裁剪片段、添加转场、字幕、特效，并让所有内容与音乐节拍同步。主题是中秋团圆。
+
+整体氛围要呈现出活力、可爱、聪明又有魅力的感觉，同时加入几个幽默有趣的剪辑瞬间。整段动画应该采用单个连续镜头的形式，最终会发布到 社交媒体 上。
+
+关于配乐：
+你自己创作电子音乐，要完美卡点。
+音乐风格需要有趣、现代、抓耳，适合短视频剪辑蒙太奇。不要加入人声。
+
+结尾：
+让 Opus 5.5 自豪地展示最终完成的剪辑作品并完整播放，并以 “Gorden Sun” 的作者身份署名结束。
+```
+
+<a id="video-editing-12"></a>
+### 120. Playwright + FFmpeg 시간 기반 HTML 렌더링 파이프라인
+
+작성자 [@xelandre__](https://x.com/xelandre__) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=video-editing-12#video-editing-12)** · [원본 게시물](https://x.com/xelandre__/status/2103473030160687413)
+
+모든 프레임을 시간 함수로 계산하고 헤드리스 크롬으로 캡처해 FFmpeg 모션 블러와 코드 사운드를 합쳤습니다.
+
+<a href="https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=video-editing-12#video-editing-12"><img src="https://media.apiko.app/prompts/claude-opus-5-5-video-prompts/video-editing-12.webp" width="560" alt="Playwright + FFmpeg 시간 기반 HTML 렌더링 파이프라인 – Claude Opus 5.5"></a>
+
+**프롬프트:**
+
+```text
+Code-driven animation: an HTML/JS page where every frame is calculated from the time, captured frame by frame with headless Chrome (Playwright), then assembled with ffmpeg into an MP4 with motion blur and code-generated sound.
+```
+
+<a id="video-editing-14"></a>
+### 121. 코드로 만든 90초 LLM 연구 발전사 몽타주
+
+작성자 [@calebcterry](https://x.com/calebcterry) · 90초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=video-editing-14#video-editing-14)** · [원본 게시물](https://x.com/calebcterry/status/2103149485023023601)
+
+초창기 연구부터 2026년 9월까지의 거대 언어 모델 역사를 부드러운 전환과 음악으로 엮었습니다.
+
+<a href="https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=video-editing-14#video-editing-14"><img src="https://media.apiko.app/prompts/claude-opus-5-5-video-prompts/video-editing-14.webp" width="560" alt="코드로 만든 90초 LLM 연구 발전사 몽타주 – Claude Opus 5.5"></a>
+
+**프롬프트:**
+
+```text
+Create an animation entirely in code featuring a growth montage of the history of LLMs, going back to the beginning of the first LLM research and leading up to the current day as of September 23rd, 2026. Ensure smooth transitions, appropriate emotionally impactful music, and professional quality.
+```
+
+<a id="video-editing-15"></a>
+### 122. 느린 페이드를 금지한 Playwright + FFmpeg 직행 쇼릴
+
+작성자 [@aichrislee](https://x.com/aichrislee) · 19초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=video-editing-15#video-editing-15)** · [원본 게시물](https://x.com/aichrislee/status/2103878567540961335)
+
+매초 움직임과 큰 타이포, 실제 카메라 이동을 단일 HTML로 짠 뒤 질문 없이 바로 MP4까지 뽑아내게 했습니다.
+
+<a href="https://apiko.app/ko/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=video-editing-15#video-editing-15"><img src="https://media.apiko.app/prompts/claude-opus-5-5-video-prompts/video-editing-15.webp" width="560" alt="느린 페이드를 금지한 Playwright + FFmpeg 직행 쇼릴 – Claude Opus 5.5"></a>
+
+**프롬프트:**
+
+```text
+Make a dynamic 15-second motion graphics video that shows off everything you can do as a motion designer. Treat it like the showreel for a job you really want. Go all out: something moves every second, big type, bold color, real camera moves, no slow fades.
+
+16:9, 1920x1080, 30 fps. Build it as one HTML file where every frame is a pure function of time, then render every frame with Playwright and stitch them into an MP4 with ffmpeg.
+
+Do not ask me any questions. Just build it and give me the MP4.
+```
 
 <a id="faq"></a>
 ## ❓ 자주 묻는 질문
