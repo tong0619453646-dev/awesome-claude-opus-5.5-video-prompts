@@ -16,7 +16,7 @@
    "3d-blender",
    "video-editing"
   ],
-  "updatedAt": "2026-11-29",
+  "updatedAt": "2026-12-09",
   "cover": "/imgs/prompts/claude-opus-5-5-video-prompts.jpg"
  },
  "featured": [
@@ -9485,6 +9485,2670 @@
      "tags": [
       "1行プロンプト",
       "ショーリール"
+     ]
+    }
+   }
+  },
+  {
+   "id": "video-editing-16",
+   "category": "video-editing",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "video-editing-16.mp4"
+    ],
+    "poster": "video-editing-16.webp",
+    "width": 720,
+    "height": 1280
+   },
+   "seconds": 85,
+   "ratio": "9:16",
+   "author": {
+    "name": "wayofzorro",
+    "url": "https://x.com/wayofzorro"
+   },
+   "sourceUrl": "https://x.com/wayofzorro/status/2126505611126849543",
+   "needsReference": true,
+   "preview": "or just a topic. If I only give you a topic, pitch me five specific story ideas to choose from. - How long are we going? Default to 60 to 90 seconds, with the option to make a 10-second test scene. - What are we doing for voice? I can upload a voiceover, record a script you",
+   "complete": false,
+   "prompt": "or just a topic. If I only give you a topic, pitch me five specific story ideas to choose from.\n- How long are we going? Default to 60 to 90 seconds, with the option to make a 10-second test scene.\n- What are we doing for voice? I can upload a voiceover, record a script you write, or go captions only.\n- Am I uploading reference frames or a sound effects pack?\n\nYou decide the era, cast, locations and palette based on the story. If I give you references, study them at full size, then zoom in until you can see how the strokes taper, where the shadows break and what happens around the edges of the color.\n\n2. Give me a story people actually want to finish\n\nOpen with one short line, in present tense, right in the middle of the worst or strangest thing that happens. Then tell me who this person is, what they wanted, where things went sideways and what the twist changes. Finish with one line that lands.\n\nKeep the sentences short enough to say out loud. Aim for about 3.5 words per second with very little dead air. That gives you roughly 210 words for a minute. For a true story, check every factual claim and flag anything you couldn't confirm.\n\nGive me three title options built around a specific action or outcome. Use formats like",
+   "text": {
+    "en": {
+     "title": "Code-drawn cartoon story script engine",
+     "summary": "85-second vertical workflow turning a short topic or script into hand-crafted cartoon scenes and secondary character reactions purely in code.",
+     "tags": [
+      "85s",
+      "Cartoon code",
+      "Storytelling"
+     ]
+    },
+    "zh": {
+     "title": "纯代码手绘复古卡通故事短片模板",
+     "summary": "85 秒竖屏叙事工作流，按每秒约 3.5 词节奏拆解悬念故事，并用纯代码绘制角色微动作与背景细节。",
+     "tags": [
+      "85秒",
+      "复古卡通",
+      "纯代码渲染"
+     ]
+    },
+    "zh-TW": {
+     "title": "純程式碼手繪復古卡通故事短片範本",
+     "summary": "85 秒直式敘事工作流，按每秒約 3.5 詞節奏拆解懸念故事，並以純程式碼繪製角色微動作與背景細節。",
+     "tags": [
+      "85秒",
+      "復古卡通",
+      "純程式碼渲染"
+     ]
+    },
+    "ko": {
+     "title": "코드로 그리는 올드스쿨 카툰 스토리 엔진",
+     "summary": "초당 3.5단어 내레이션 호흡에 맞춰 배경 디테일과 인물 반응까지 코드로 그려내는 85초 세로형 카툰 쇼츠.",
+     "tags": [
+      "85초",
+      "카툰 애니메이션",
+      "코드 생성"
+     ]
+    },
+    "ja": {
+     "title": "コード描画のレトロカートゥーン物語生成",
+     "summary": "1秒約3.5語のテンポで導入からオチまで構成し、背景の細部や脇役のリアクションまでコードで描く85秒縦型動画。",
+     "tags": [
+      "85秒",
+      "カートゥーン",
+      "コード描画"
+     ]
+    }
+   }
+  },
+  {
+   "id": "product-launch-23",
+   "category": "product-launch",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "product-launch-23.mp4"
+    ],
+    "poster": "product-launch-23.webp",
+    "width": 1280,
+    "height": 720
+   },
+   "seconds": 15,
+   "ratio": "16:9",
+   "author": {
+    "name": "twoclipping",
+    "url": "https://x.com/twoclipping"
+   },
+   "sourceUrl": "https://x.com/twoclipping/status/2104022075782332440",
+   "needsReference": false,
+   "preview": "<direction> A 15 second product launch film, 1920x1080 at 60fps, 2D only, one continuous take. Every scene is made out of the previous one: nothing fades, blurs or cuts. Objects change shape instead: text rises out of a mask line, buttons grow into pages, a color floods out of",
+   "complete": false,
+   "prompt": "<direction>\nA 15 second product launch film, 1920x1080 at 60fps, 2D only, one continuous take. Every scene is made out of the previous one: nothing fades, blurs or cuts. Objects change shape instead: text rises out of a mask line, buttons grow into pages, a color floods out of one object and later shrinks back into another. The camera makes one move per scene on eased keyframes and never zooms in and out back to back.\nLook: warm white canvas #f5f5f2, black UI #0e0e10, lime accent #cdf24f, one orange #ff6a2a, a blue send button #2f6bff. An Apple Intelligence style iridescent glow (a rotating conic gradient of pink, orange, lime, cyan and violet, blurred) around the input. Real food photography on dark cards. Geist for UI, a serif for the product name on the end card.\nBanned: crossfades, blur-ins, 3D, particles, camera moves that reverse direction, holds longer than 1s, anything that looks like a template.\n</direction>\n\n<structure>\n130 BPM, 32 beats (14.8s). The song starts 12 beats before its drop.\nBeats 0-6, ask: close on the glowing composer (about 3x zoom, a slow push). The request types on three fixed lines with a real keystroke rhythm:",
+   "text": {
+    "en": {
+     "title": "Continuous 2D UI morph launch film",
+     "summary": "15-second 60fps one-take 2D motion film synced to 130 BPM, morphing UI elements seamlessly around an iridescent AI input glow.",
+     "tags": [
+      "15s",
+      "60fps",
+      "UI morph"
+     ]
+    },
+    "zh": {
+     "title": "60 帧无缝形变 2D 产品发布片",
+     "summary": "15 秒 60 帧一镜到底 2D 动效发布片，踩着 130 BPM 鼓点让输入框炫彩光晕、按钮与卡片连续变形衔接。",
+     "tags": [
+      "15秒",
+      "60fps",
+      "UI形变"
+     ]
+    },
+    "zh-TW": {
+     "title": "60 幀無縫形變 2D 產品發表片",
+     "summary": "15 秒 60 幀一鏡到底 2D 動態發表片，踩著 130 BPM 鼓點讓輸入框炫彩光暈、按鈕與卡片連續變形銜接。",
+     "tags": [
+      "15秒",
+      "60fps",
+      "UI形變"
+     ]
+    },
+    "ko": {
+     "title": "끊김 없는 2D UI 모핑 런치 필름",
+     "summary": "130 BPM 비트에 맞춰 무지갯빛 입력창 글로우와 버튼·카드가 컷 없이 변형되는 15초 60fps 2D 모션 영상.",
+     "tags": [
+      "15초",
+      "60fps",
+      "UI 모핑"
+     ]
+    },
+    "ja": {
+     "title": "シームレス2D UIモーフィング製品映像",
+     "summary": "130 BPMのビートに合わせ、虹色の入力欄グロウからボタンやカードへカットなしで変形し続ける15秒60fps映像。",
+     "tags": [
+      "15秒",
+      "60fps",
+      "UIモーフィング"
+     ]
+    }
+   }
+  },
+  {
+   "id": "motion-graphics-22",
+   "category": "motion-graphics",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "motion-graphics-22.mp4"
+    ],
+    "poster": "motion-graphics-22.webp",
+    "width": 1280,
+    "height": 720
+   },
+   "seconds": 4,
+   "ratio": "16:9",
+   "author": {
+    "name": "rewind02",
+    "url": "https://x.com/rewind02"
+   },
+   "sourceUrl": "https://x.com/rewind02/status/2119821740058546282",
+   "needsReference": false,
+   "preview": "build this hero part by part: curly hair, green tunic, belt, baggy trousers, boots, long scarf",
+   "complete": true,
+   "prompt": "build this hero part by part: curly hair, green tunic, belt, baggy trousers, boots, long scarf",
+   "text": {
+    "en": {
+     "title": "Blender MCP storybook hero rig",
+     "summary": "Part-by-part character modeling prompt via Blender MCP building a curly-haired storybook hero with a separately rigged trailing scarf.",
+     "tags": [
+      "Blender MCP",
+      "Character rig",
+      "3D modeling"
+     ]
+    },
+    "zh": {
+     "title": "Blender MCP 分部件搭建童话主角",
+     "summary": "通过 Blender MCP 逐部件生成卷发绿衣童话少年模型，并为飘动长围巾单独绑定骨骼动画。",
+     "tags": [
+      "Blender MCP",
+      "角色绑定",
+      "3D建模"
+     ]
+    },
+    "zh-TW": {
+     "title": "Blender MCP 分部件搭建童話主角",
+     "summary": "透過 Blender MCP 逐部件生成捲髮綠衣童話少年模型，並為飄動長圍巾單獨綁定骨架動畫。",
+     "tags": [
+      "Blender MCP",
+      "角色綁定",
+      "3D建模"
+     ]
+    },
+    "ko": {
+     "title": "Blender MCP 동화 주인공 파트별 모델링",
+     "summary": "Blender MCP로 곱슬머리와 초록 튜닉, 독립 리깅이 적용된 긴 스카프까지 부위별로 구축하는 3D 캐릭터.",
+     "tags": [
+      "Blender MCP",
+      "캐릭터 리깅",
+      "3D 모델링"
+     ]
+    },
+    "ja": {
+     "title": "Blender MCPで童話ヒーローをパーツ構築",
+     "summary": "Blender MCP経由で巻き毛や緑のチュニック、独立リグ付きの長スカーフまで部位ごとに組む3Dキャラクター。",
+     "tags": [
+      "Blender MCP",
+      "リギング",
+      "3Dモデリング"
+     ]
+    }
+   }
+  },
+  {
+   "id": "3d-blender-17",
+   "category": "3d-blender",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "3d-blender-17.mp4"
+    ],
+    "poster": "3d-blender-17.webp",
+    "width": 1280,
+    "height": 720
+   },
+   "seconds": 10,
+   "ratio": "16:9",
+   "author": {
+    "name": "PawelJLisowski",
+    "url": "https://x.com/PawelJLisowski"
+   },
+   "sourceUrl": "https://x.com/PawelJLisowski/status/2122977741993660867",
+   "needsReference": false,
+   "preview": "A lighthouse on a rocky coast in a violent storm at night. 10 seconds. One Python script. No assets.\" \n\nThey both wrote 1k+ lines of blender code, all from single prompt.\n\nCan you guess which is which?",
+   "complete": true,
+   "prompt": "A lighthouse on a rocky coast in a violent storm at night. 10 seconds. One Python script. No assets.\" \n\nThey both wrote 1k+ lines of blender code, all from single prompt.\n\nCan you guess which is which?",
+   "text": {
+    "en": {
+     "title": "Stormy coast lighthouse in Blender Python",
+     "summary": "10-second nocturnal rocky-coast storm scene generated from scratch with over 1,000 lines of Blender Python and zero external assets.",
+     "tags": [
+      "10s",
+      "Blender Python",
+      "Zero assets"
+     ]
+    },
+    "zh": {
+     "title": "零素材纯 Python 暴风雨灯塔夜景",
+     "summary": "仅靠单个提示词写出上千行 Blender Python 脚本，不依赖任何外部素材生成 10 秒夜间狂风骤雨海礁灯塔。",
+     "tags": [
+      "10秒",
+      "Blender脚本",
+      "零外部素材"
+     ]
+    },
+    "zh-TW": {
+     "title": "零素材純 Python 暴風雨燈塔夜景",
+     "summary": "僅靠單一提示詞寫出上千行 Blender Python 腳本，不依賴任何外部素材生成 10 秒夜間狂風驟雨海礁燈塔。",
+     "tags": [
+      "10秒",
+      "Blender腳本",
+      "零外部素材"
+     ]
+    },
+    "ko": {
+     "title": "에셋 없는 블렌더 파이썬 폭풍우 등대",
+     "summary": "외부 에셋 없이 단일 프롬프트로 1,000줄 이상의 블렌더 파이썬 코드를 작성해 구현한 10초 폭풍 밤 등대 씬.",
+     "tags": [
+      "10초",
+      "Blender Python",
+      "무에셋"
+     ]
+    },
+    "ja": {
+     "title": "外部アセットゼロのBlender嵐の灯台",
+     "summary": "単一プロンプトから1,000行超のBlender Pythonスクリプトを書き、夜の岩礁と暴風雨の灯台を10秒映像化。",
+     "tags": [
+      "10秒",
+      "Blender Python",
+      "アセット不要"
+     ]
+    }
+   }
+  },
+  {
+   "id": "product-launch-24",
+   "category": "product-launch",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "product-launch-24.mp4"
+    ],
+    "poster": "product-launch-24.webp",
+    "width": 1280,
+    "height": 720
+   },
+   "seconds": 15,
+   "ratio": "16:9",
+   "author": {
+    "name": "austnstuff",
+    "url": "https://x.com/austnstuff"
+   },
+   "sourceUrl": "https://x.com/austnstuff/status/2104020914413441103",
+   "needsReference": false,
+   "preview": "make a 15-second promo video for Stuff\"\n\n‼️‼️‼️‼️\n\nthis is one of those moments where the world will never be the same",
+   "complete": true,
+   "prompt": "make a 15-second promo video for Stuff\"\n\n‼️‼️‼️‼️\n\nthis is one of those moments where the world will never be the same",
+   "text": {
+    "en": {
+     "title": "One-shot 4K product promo for Stuff",
+     "summary": "15-second 4K product launch video generated on the very first attempt from a single six-word prompt.",
+     "tags": [
+      "15s",
+      "4K",
+      "One-liner"
+     ]
+    },
+    "zh": {
+     "title": "一句话直出 4K 产品宣传片 Stuff",
+     "summary": "仅用一句话提示词一次生成 15 秒 4K 商业级产品发布短片，展示高完成度镜头节奏与视觉包装。",
+     "tags": [
+      "15秒",
+      "4K画质",
+      "一句话生成"
+     ]
+    },
+    "zh-TW": {
+     "title": "一句話直出 4K 產品宣傳片 Stuff",
+     "summary": "僅用一句話提示詞一次生成 15 秒 4K 商業級產品發表短片，展現高完成度鏡頭節奏與視覺包裝。",
+     "tags": [
+      "15秒",
+      "4K畫質",
+      "一句話生成"
+     ]
+    },
+    "ko": {
+     "title": "원샷 4K 제품 홍보 영상 Stuff",
+     "summary": "짧은 한 줄 프롬프트만으로 첫 시도에 완성한 15초 4K 제품 프로모션 모션 영상.",
+     "tags": [
+      "15초",
+      "4K",
+      "한 줄 프롬프트"
+     ]
+    },
+    "ja": {
+     "title": "ワンショット4K製品プロモ Stuff",
+     "summary": "わずか一言のプロンプトから一発で仕上げた、15秒・4K解像度の製品プロモーション映像。",
+     "tags": [
+      "15秒",
+      "4K",
+      "一言プロンプト"
+     ]
+    }
+   }
+  },
+  {
+   "id": "music-video-19",
+   "category": "music-video",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "music-video-19.mp4"
+    ],
+    "poster": "music-video-19.webp",
+    "width": 1280,
+    "height": 720
+   },
+   "seconds": 40,
+   "ratio": "16:9",
+   "author": {
+    "name": "ajith_io",
+    "url": "https://x.com/ajith_io"
+   },
+   "sourceUrl": "https://x.com/ajith_io/status/2103800569584562538",
+   "needsReference": false,
+   "preview": "Make a dynamic 40-second motion graphics video on Distilbook that shows what an incredible motion designer you are, like it's your showreel - go all out. Use the Oppenheimer theme music as inspiration, but compose it yourself.",
+   "complete": true,
+   "prompt": "Make a dynamic 40-second motion graphics video on Distilbook that shows what an incredible motion designer you are, like it's your showreel - go all out. Use the Oppenheimer theme music as inspiration, but compose it yourself.",
+   "text": {
+    "en": {
+     "title": "Distilbook showreel with synthesized score",
+     "summary": "40-second motion designer showreel explaining Distilbook, backed by an original Oppenheimer-inspired soundtrack composed entirely in code.",
+     "tags": [
+      "40s",
+      "Showreel",
+      "Synth score"
+     ]
+    },
+    "zh": {
+     "title": "《奥本海默》灵感配乐 Distilbook 动效片",
+     "summary": "40 秒高燃产品动效作品集，参考《奥本海默》配乐张力并用代码原创作曲，同步音画呈现 Distilbook 能力。",
+     "tags": [
+      "40秒",
+      "作品集短片",
+      "代码作曲"
+     ]
+    },
+    "zh-TW": {
+     "title": "《奧本海默》靈感配樂 Distilbook 動態片",
+     "summary": "40 秒高燃產品動態作品集，參考《奧本海默》配樂張力並以程式碼原創作曲，同步音畫呈現 Distilbook 能力。",
+     "tags": [
+      "40秒",
+      "作品集短片",
+      "程式碼作曲"
+     ]
+    },
+    "ko": {
+     "title": "오펜하이머풍 자작곡 Distilbook 쇼릴",
+     "summary": "오펜하이머 테마에서 영감을 받은 사운드트랙을 직접 작곡·합성해 40초 모션 쇼릴과 결합한 Distilbook 소개 영상.",
+     "tags": [
+      "40초",
+      "쇼릴",
+      "코드 작곡"
+     ]
+    },
+    "ja": {
+     "title": "オッペンハイマー風自作楽曲 Distilbook紹介",
+     "summary": "コードで自作した重厚なスコアと連動させ、Distilbookの魅力を40秒のモーションデザイナー風ショーリールで表現。",
+     "tags": [
+      "40秒",
+      "ショーリール",
+      "コード作曲"
+     ]
+    }
+   }
+  },
+  {
+   "id": "3d-blender-18",
+   "category": "3d-blender",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "3d-blender-18.mp4"
+    ],
+    "poster": "3d-blender-18.webp",
+    "width": 1280,
+    "height": 720
+   },
+   "seconds": 14,
+   "ratio": "16:9",
+   "author": {
+    "name": "NFT_Chen",
+    "url": "https://x.com/NFT_Chen"
+   },
+   "sourceUrl": "https://x.com/NFT_Chen/status/2103882415299350878",
+   "needsReference": false,
+   "preview": "「用 web3D 复刻宫崎骏《红猪》日落海面上的经典空战：白绿红涂装战斗机、紫色积云、海面反光、吉卜力运镜，画面写 just breathe.」\n\n建模、配色、云层、尾迹和镜头全部一次对齐，审美直接封神。\n\n#Opus5_5 #宫崎骏 #红猪 #ThreeJS #Web3D #AIGC #vibecoding #审美天花板 #3D #AI #Dario #Anthropic",
+   "complete": true,
+   "prompt": "「用 web3D 复刻宫崎骏《红猪》日落海面上的经典空战：白绿红涂装战斗机、紫色积云、海面反光、吉卜力运镜，画面写 just breathe.」\n\n建模、配色、云层、尾迹和镜头全部一次对齐，审美直接封神。\n\n#Opus5_5 #宫崎骏 #红猪 #ThreeJS #Web3D #AIGC #vibecoding #审美天花板 #3D #AI #Dario #Anthropic",
+   "text": {
+    "en": {
+     "title": "Porco Rosso sunset dogfight in Three.js",
+     "summary": "14-second Web3D Three.js tribute to Miyazaki's Porco Rosso featuring tri-color fighter planes, violet clouds, and sea reflections.",
+     "tags": [
+      "14s",
+      "Three.js",
+      "Ghibli tribute"
+     ]
+    },
+    "zh": {
+     "title": "Three.js 复刻《红猪》日落海面空战",
+     "summary": "14 秒 Web3D 一句直出吉卜力《红猪》经典空战：白绿红战机、紫色积云、海面反光与吉卜力式流畅运镜。",
+     "tags": [
+      "14秒",
+      "Three.js",
+      "吉卜力风"
+     ]
+    },
+    "zh-TW": {
+     "title": "Three.js 復刻《紅豬》日落海面空戰",
+     "summary": "14 秒 Web3D 一句直出吉卜力《紅豬》經典空戰：白綠紅戰機、紫色積雲、海面反光與吉卜力式流暢運鏡。",
+     "tags": [
+      "14秒",
+      "Three.js",
+      "吉卜力風"
+     ]
+    },
+    "ko": {
+     "title": "Three.js 붉은 돼지 석양 해상 공중전",
+     "summary": "한 줄 프롬프트로 보라빛 적란운과 바다 반사, 지브리풍 카메라 무빙을 Three.js로 재현한 14초 공중전 씬.",
+     "tags": [
+      "14초",
+      "Three.js",
+      "지브리 오마주"
+     ]
+    },
+    "ja": {
+     "title": "Three.jsで『紅の豚』夕暮れ海上空戦を再現",
+     "summary": "白緑赤の戦闘機、紫の積乱雲、海面の反射、ジブリ風カメラワークをThree.jsワンショットで描き切った14秒Web3D。",
+     "tags": [
+      "14秒",
+      "Three.js",
+      "ジブリ風"
+     ]
+    }
+   }
+  },
+  {
+   "id": "product-launch-25",
+   "category": "product-launch",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "product-launch-25.mp4"
+    ],
+    "poster": "product-launch-25.webp",
+    "width": 1280,
+    "height": 720
+   },
+   "seconds": 55,
+   "ratio": "16:9",
+   "author": {
+    "name": "notdwd",
+    "url": "https://x.com/notdwd"
+   },
+   "sourceUrl": "https://x.com/notdwd/status/2103995183255998633",
+   "needsReference": false,
+   "preview": "), a public-domain archival clip of the old way of doing it (http://archive.org Prelinger), an archived web page from ~2000 where people asked for things (Wayback Machine), a royalty-free song ~100-120 BPM with a real drop (Mixkit, free for commercial use), and a free ElevenLabs",
+   "complete": false,
+   "prompt": "), a public-domain archival clip of the old way of doing it (http://archive.org Prelinger), an archived web page from ~2000 where people asked for things (Wayback Machine), a royalty-free song ~100-120 BPM with a real drop (Mixkit, free for commercial use), and a free ElevenLabs key for the narrator (premade voices only).\n</inputs>\n\n<direction>\nAn a16z x Content Rewards brand film, ~55s. It sells one feeling and one idea, never features. Real archival and real web pages, never stock footage, never product screens, never fake UI. One hero object: a 3D button with the logo embossed into it, the ONLY saturated colour in the film. Everything else white, silver, cream and archival black. Small white captions that light up word by word on the narrator's timestamps. Film texture: fresh grain every frame, halation on bright edges, soft vignette, warm lifted blacks. The brand appears at the end, never before.\nBanned: stock footage, dashboards, chat UIs, feature tours, cards without real profile pictures, wobbly",
+   "text": {
+    "en": {
+     "title": "Archival footage & 3D hero brand film",
+     "summary": "55-second brand film blending Prelinger archival clips, Wayback 2000s web pages, film grain, and one saturated 3D embossed hero button.",
+     "tags": [
+      "55s",
+      "Brand film",
+      "Archival mix"
+     ]
+    },
+    "zh": {
+     "title": "档案胶片与 3D 徽章混剪品牌短片",
+     "summary": "55 秒品牌理念片，融合公版历史档案影像、千禧年网页、胶片光晕颗粒与唯一高饱和 3D 浮雕按钮核心意象。",
+     "tags": [
+      "55秒",
+      "品牌宣传",
+      "档案混剪"
+     ]
+    },
+    "zh-TW": {
+     "title": "檔案膠片與 3D 徽章混剪品牌短片",
+     "summary": "55 秒品牌理念片，融合公版歷史檔案影像、千禧年網頁、底片光暈顆粒與唯一高飽和 3D 浮雕按鈕核心意象。",
+     "tags": [
+      "55秒",
+      "品牌宣傳",
+      "檔案混剪"
+     ]
+    },
+    "ko": {
+     "title": "아카이브 필름·3D 버튼 브랜드 필름",
+     "summary": "아카이브 영상과 2000년대 웹페이지, 필름 그레인 속에 단 하나의 3D 엠보싱 버튼만 컬러로 살린 55초 브랜드 필름.",
+     "tags": [
+      "55초",
+      "브랜드 필름",
+      "아카이브 믹스"
+     ]
+    },
+    "ja": {
+     "title": "アーカイブ映像×3Dボタンのブランド映画",
+     "summary": "パブリックドメイン映像と2000年代Web画面、フィルム粒子の中で唯一の3Dロゴボタンが際立つ55秒のブランド映像。",
+     "tags": [
+      "55秒",
+      "ブランド映像",
+      "アーカイブ"
+     ]
+    }
+   }
+  },
+  {
+   "id": "3d-blender-19",
+   "category": "3d-blender",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "3d-blender-19.mp4"
+    ],
+    "poster": "3d-blender-19.webp",
+    "width": 1280,
+    "height": 708
+   },
+   "seconds": 34,
+   "ratio": "16:9",
+   "author": {
+    "name": "MandelDuck",
+    "url": "https://x.com/MandelDuck"
+   },
+   "sourceUrl": "https://x.com/MandelDuck/status/2103802923465768972",
+   "needsReference": false,
+   "preview": "can you make a 3d game where you walk around and spot cats inside of a van gogh painting? we can start with stary night and its town",
+   "complete": true,
+   "prompt": "can you make a 3d game where you walk around and spot cats inside of a van gogh painting? we can start with stary night and its town",
+   "text": {
+    "en": {
+     "title": "Walkable Starry Night 3D cat-spotting game",
+     "summary": "34-second playable 3D painterly world built from one prompt where players roam Van Gogh's Starry Night town to find hidden cats.",
+     "tags": [
+      "34s",
+      "3D game",
+      "Van Gogh style"
+     ]
+    },
+    "zh": {
+     "title": "走进梵高《星空》找猫的 3D 小游戏",
+     "summary": "34 秒可交互 3D 油画世界，玩家能在梵高《星空》与小镇街道中自由漫步，寻找藏在画里的猫咪。",
+     "tags": [
+      "34秒",
+      "3D游戏",
+      "梵高画风"
+     ]
+    },
+    "zh-TW": {
+     "title": "走進梵谷《星夜》找貓的 3D 小遊戲",
+     "summary": "34 秒可互動 3D 油畫世界，玩家能在梵谷《星夜》與小鎮街道中自由漫步，尋找藏在畫裡的貓咪。",
+     "tags": [
+      "34秒",
+      "3D遊戲",
+      "梵谷畫風"
+     ]
+    },
+    "ko": {
+     "title": "반 고흐 별이 빛나는 밤 고양이 찾기 3D 게임",
+     "summary": "단일 프롬프트로 구현한 34초 플레이 영상으로, 반 고흐의 별이 빛나는 밤 마을 속을 걸으며 고양이를 찾는 3D 게임.",
+     "tags": [
+      "34초",
+      "3D 게임",
+      "반 고흐풍"
+     ]
+    },
+    "ja": {
+     "title": "ゴッホ『星月夜』を歩く猫探し3Dゲーム",
+     "summary": "単一プロンプトで生成した34秒の3Dゲーム。ゴッホの星月夜の街並みを散策しながら隠れた猫を見つけ出す。",
+     "tags": [
+      "34秒",
+      "3Dゲーム",
+      "ゴッホ風"
+     ]
+    }
+   }
+  },
+  {
+   "id": "product-launch-26",
+   "category": "product-launch",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "product-launch-26.mp4"
+    ],
+    "poster": "product-launch-26.webp",
+    "width": 1280,
+    "height": 720
+   },
+   "seconds": 20,
+   "ratio": "16:9",
+   "author": {
+    "name": "RatheeJaisal",
+    "url": "https://x.com/RatheeJaisal"
+   },
+   "sourceUrl": "https://x.com/RatheeJaisal/status/2103774864742154698",
+   "needsReference": false,
+   "preview": "build me a beautiful launch video 20 seconds or under that shows all our key features, make it fast paced and fit our brand",
+   "complete": true,
+   "prompt": "build me a beautiful launch video 20 seconds or under that shows all our key features, make it fast paced and fit our brand",
+   "text": {
+    "en": {
+     "title": "20s fast-paced SaaS launch cut",
+     "summary": "20-second brand-aligned product launch video showcasing every core feature of founder.page in a single fast-paced generation.",
+     "tags": [
+      "20s",
+      "Product launch",
+      "Fast-paced"
+     ]
+    },
+    "zh": {
+     "title": "20 秒快节奏品牌产品功能发布片",
+     "summary": "20 秒快剪产品发布短片，贴合 founder.page 品牌视觉与配色，紧凑展示全部核心功能卖点。",
+     "tags": [
+      "20秒",
+      "产品发布",
+      "快节奏"
+     ]
+    },
+    "zh-TW": {
+     "title": "20 秒快節奏品牌產品功能發表片",
+     "summary": "20 秒快剪產品發表短片，貼合 founder.page 品牌視覺與配色，緊湊展示全部核心功能賣點。",
+     "tags": [
+      "20秒",
+      "產品發表",
+      "快節奏"
+     ]
+    },
+    "ko": {
+     "title": "20초 초고속 SaaS 런치 영상",
+     "summary": "founder.page 브랜드 톤에 맞춰 핵심 기능을 20초 안에 속도감 있게 압축해 낸 원샷 런치 비디오.",
+     "tags": [
+      "20초",
+      "제품 런치",
+      "패스트 컷"
+     ]
+    },
+    "ja": {
+     "title": "20秒ハイテンポSaaS製品ローンチ映像",
+     "summary": "founder.pageのブランド観に合わせて主要機能を20秒に凝縮し、テンポ良く紹介するワンショット発表映像。",
+     "tags": [
+      "20秒",
+      "製品ローンチ",
+      "ハイテンポ"
+     ]
+    }
+   }
+  },
+  {
+   "id": "motion-graphics-23",
+   "category": "motion-graphics",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "motion-graphics-23.mp4"
+    ],
+    "poster": "motion-graphics-23.webp",
+    "width": 1280,
+    "height": 720
+   },
+   "seconds": 30,
+   "ratio": "16:9",
+   "author": {
+    "name": "1littlecoder",
+    "url": "https://x.com/1littlecoder"
+   },
+   "sourceUrl": "https://x.com/1littlecoder/status/2103746736980378066",
+   "needsReference": false,
+   "preview": "create a 30 second ad for Opus 5.5 inspired by Apple 1984 ad, iykyk! avoid the border text or frames!",
+   "complete": true,
+   "prompt": "create a 30 second ad for Opus 5.5 inspired by Apple 1984 ad, iykyk! avoid the border text or frames!",
+   "text": {
+    "en": {
+     "title": "Apple 1984-inspired Opus 5.5 ad in code",
+     "summary": "30-second self-referential tribute to Apple's 1984 spot built purely in code with calibrated audio levels and full-bleed framing.",
+     "tags": [
+      "30s",
+      "1984 homage",
+      "Code-rendered"
+     ]
+    },
+    "zh": {
+     "title": "纯代码致敬苹果 1984 经典广告",
+     "summary": "30 秒无边框全画幅广告短片，纯代码复刻苹果《1984》经典意象并精细校准声压响度为 Opus 5.5 造势。",
+     "tags": [
+      "30秒",
+      "1984致敬",
+      "纯代码渲染"
+     ]
+    },
+    "zh-TW": {
+     "title": "純程式碼致敬蘋果 1984 經典廣告",
+     "summary": "30 秒無邊框全畫幅廣告短片，純程式碼復刻蘋果《1984》經典意象並精細校準聲壓響度為 Opus 5.5 造勢。",
+     "tags": [
+      "30秒",
+      "1984致敬",
+      "純程式碼渲染"
+     ]
+    },
+    "ko": {
+     "title": "애플 1984 오마주 Opus 5.5 코드 광고",
+     "summary": "애플의 1984 광고를 모티프로 오디오 데시벨까지 코드로 제어해 완성한 30초 풀프레임 헌정 광고.",
+     "tags": [
+      "30초",
+      "1984 오마주",
+      "코드 렌더링"
+     ]
+    },
+    "ja": {
+     "title": "Apple 1984オマージュのOpus 5.5広告",
+     "summary": "Appleの1984CMに着想を得て、音量バランスまでコードで精密に調整し枠なしで描き切った30秒の純コード映像。",
+     "tags": [
+      "30秒",
+      "1984オマージュ",
+      "コード描画"
+     ]
+    }
+   }
+  },
+  {
+   "id": "3d-blender-20",
+   "category": "3d-blender",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "3d-blender-20.mp4"
+    ],
+    "poster": "3d-blender-20.webp",
+    "width": 1280,
+    "height": 720
+   },
+   "seconds": 59,
+   "ratio": "16:9",
+   "author": {
+    "name": "VinceLee766945",
+    "url": "https://x.com/VinceLee766945"
+   },
+   "sourceUrl": "https://x.com/VinceLee766945/status/2126171890343436444",
+   "needsReference": false,
+   "preview": "The snow never reached the ground. It settled flake by flake on the inside of the glass. When it gathered at the crown, the far plain lifted its head. The river came back from behind the horizon and crossed overhead; across the world a clock tower hung upside down, its spire",
+   "complete": false,
+   "prompt": "The snow never reached the ground.\nIt settled flake by flake on the inside of the glass.\nWhen it gathered at the crown, the far plain lifted its head.\nThe river came back from behind the horizon and crossed overhead;\nacross the world a clock tower hung upside down, its spire aimed at the middle of us.\nA sleigh went out by the east gate\nand, without turning, came home through the western wood.\nThen the cradle rocked again, and the same street only widened.\nNo one came back from the west.\nThe road has not changed.\nWhether it leads home is written in the snow overhead.\nBuilt with Claude Opus 5.5 + Three.js.",
+   "text": {
+    "en": {
+     "title": "Inverted Three.js snowglobe poem world",
+     "summary": "59-second poetic Three.js scene translating verse into an inverted world of upward-drifting snow, overhead rivers, and hanging spires.",
+     "tags": [
+      "59s",
+      "Three.js",
+      "Poetic 3D"
+     ]
+    },
+    "zh": {
+     "title": "Three.js 诗意倒悬雪景玻璃球世界",
+     "summary": "59 秒唯美 Three.js 3D 短片，把诗句转化为向上飘落的雪花、头顶流淌的河水与倒悬钟楼的超现实雪球世界。",
+     "tags": [
+      "59秒",
+      "Three.js",
+      "诗意3D"
+     ]
+    },
+    "zh-TW": {
+     "title": "Three.js 詩意倒懸雪景玻璃球世界",
+     "summary": "59 秒唯美 Three.js 3D 短片，把詩句轉化為向上飄落的雪花、頭頂流淌的河水與倒懸鐘樓的超現實雪球世界。",
+     "tags": [
+      "59秒",
+      "Three.js",
+      "詩意3D"
+     ]
+    },
+    "ko": {
+     "title": "거꾸로 매달린 시적 Three.js 스노우글로브",
+     "summary": "시적인 내러티브를 유리 안쪽에 쌓이는 눈과 하늘을 가로지르는 강, 거꾸로 선 시계탑의 59초 Three.js 세계로 구현.",
+     "tags": [
+      "59초",
+      "Three.js",
+      "시적 3D"
+     ]
+    },
+    "ja": {
+     "title": "詩を映像化した逆さ世界のThree.js雪球",
+     "summary": "詩の一節を、ガラスの内側に積もる雪や頭上を流れる川、逆さの時計塔が浮かぶ59秒のThree.js 3D世界へ昇華。",
+     "tags": [
+      "59秒",
+      "Three.js",
+      "詩的3D"
+     ]
+    }
+   }
+  },
+  {
+   "id": "product-launch-27",
+   "category": "product-launch",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "product-launch-27.mp4"
+    ],
+    "poster": "product-launch-27.webp",
+    "width": 1280,
+    "height": 720
+   },
+   "seconds": 23,
+   "ratio": "16:9",
+   "author": {
+    "name": "hqmank",
+    "url": "https://x.com/hqmank"
+   },
+   "sourceUrl": "https://x.com/hqmank/status/2103831140033241156",
+   "needsReference": false,
+   "preview": "Make a dynamic 20-second motion graphics launch video for my open-source project jev-browser-skill ('Give a site. Write a goal. Jev clicks.'), like it's the hero video on its GitHub README. Go all out.",
+   "complete": true,
+   "prompt": "Make a dynamic 20-second motion graphics launch video for my open-source project jev-browser-skill ('Give a site. Write a goal. Jev clicks.'), like it's the hero video on its GitHub README. Go all out.",
+   "text": {
+    "en": {
+     "title": "GitHub README hero video for browser skill",
+     "summary": "23-second motion graphics launch reel with custom music crafted as a GitHub README hero video for jev-browser-skill.",
+     "tags": [
+      "23s",
+      "README hero",
+      "Open source"
+     ]
+    },
+    "zh": {
+     "title": "开源浏览器技能 GitHub 封面宣传片",
+     "summary": "23 秒开源项目 README 头图级动效发布片，配合自生成背景音乐清晰演示 jev-browser-skill 核心工作流。",
+     "tags": [
+      "23秒",
+      "开源宣传",
+      "动效封面"
+     ]
+    },
+    "zh-TW": {
+     "title": "開源瀏覽器技能 GitHub 封面宣傳片",
+     "summary": "23 秒開源專案 README 頁首級動態發表片，搭配自生成背景音樂清晰演示 jev-browser-skill 核心工作流。",
+     "tags": [
+      "23秒",
+      "開源宣傳",
+      "動態封面"
+     ]
+    },
+    "ko": {
+     "title": "오픈소스 브라우저 스킬 README 히어로 영상",
+     "summary": "오픈소스 jev-browser-skill의 GitHub README 상단용으로 배경음악까지 함께 뽑아낸 23초 모션 런치 영상.",
+     "tags": [
+      "23초",
+      "README 영상",
+      "오픈소스"
+     ]
+    },
+    "ja": {
+     "title": "OSSブラウザスキルのGitHub看板動画",
+     "summary": "GitHub READMEのヒーロー映像向けにBGM付きで生成した、jev-browser-skill用の23秒モーショングラフィックス。",
+     "tags": [
+      "23秒",
+      "README動画",
+      "OSS紹介"
+     ]
+    }
+   }
+  },
+  {
+   "id": "product-launch-28",
+   "category": "product-launch",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "product-launch-28.mp4"
+    ],
+    "poster": "product-launch-28.webp",
+    "width": 1280,
+    "height": 720
+   },
+   "seconds": 30,
+   "ratio": "16:9",
+   "author": {
+    "name": "sudo_kiran",
+    "url": "https://x.com/sudo_kiran"
+   },
+   "sourceUrl": "https://x.com/sudo_kiran/status/2103761658745335993",
+   "needsReference": false,
+   "preview": "create best motion graphics explainer of the (your product) with very good script and good design colors and good music make sure the video should be incredible and people should feels like watch it many times.. it has to be in 30 seconds good and very intresting, it has to be",
+   "complete": false,
+   "prompt": "create best motion graphics explainer of the (your product) with very good script and good design colors and good music make sure the video should be incredible and people should feels like watch it many times.. it has to be in 30 seconds good and very intresting, it has to be best of the best of the best of the best video\n(product link)",
+   "text": {
+    "en": {
+     "title": "30s replayable product explainer template",
+     "summary": "30-second motion graphics explainer prompt emphasizing tight scripting, cohesive color design, and high-retention pacing.",
+     "tags": [
+      "30s",
+      "Explainer",
+      "Template"
+     ]
+    },
+    "zh": {
+     "title": "30 秒高完播率产品解说通用模板",
+     "summary": "30 秒产品解说动效提示词模板，围绕强剧本脚本、配色体系与背景音乐打造让人想反复回看的演示短片。",
+     "tags": [
+      "30秒",
+      "产品解说",
+      "通用模板"
+     ]
+    },
+    "zh-TW": {
+     "title": "30 秒高完播率產品解說通用範本",
+     "summary": "30 秒產品解說動態提示詞範本，圍繞強劇本腳本、配色體系與背景音樂打造讓人想反覆回看的展示短片。",
+     "tags": [
+      "30秒",
+      "產品解說",
+      "通用範本"
+     ]
+    },
+    "ko": {
+     "title": "30초 고몰입 제품 설명 모션 템플릿",
+     "summary": "탄탄한 스크립트와 컬러 디자인, 음악을 강조해 반복 시청을 유도하는 30초 제품 설명 프롬프트 템플릿.",
+     "tags": [
+      "30초",
+      "제품 설명",
+      "템플릿"
+     ]
+    },
+    "ja": {
+     "title": "30秒・何度でも見たくなる製品解説動画",
+     "summary": "構成脚本・配色・音楽の一体感を指定し、製品リンクから高い視聴維持率を狙う30秒モーション解説テンプレート。",
+     "tags": [
+      "30秒",
+      "製品解説",
+      "テンプレート"
+     ]
+    }
+   }
+  },
+  {
+   "id": "explainer-23",
+   "category": "explainer",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "explainer-23.mp4"
+    ],
+    "poster": "explainer-23.webp",
+    "width": 1280,
+    "height": 982
+   },
+   "seconds": 11,
+   "ratio": "4:3",
+   "author": {
+    "name": "BThreeAgency",
+    "url": "https://x.com/BThreeAgency"
+   },
+   "sourceUrl": "https://x.com/BThreeAgency/status/2103739079745827092",
+   "needsReference": false,
+   "preview": "Using the linked Figma frame build a badge unlock screen. Match the design exactly. Use the file's assets, lighting, type and layout and add only the motion. Animate the badge so it feels premium and celebratory. Build its scene and then celebrate with gold particles. Treat the",
+   "complete": false,
+   "prompt": "Using the linked Figma frame build a badge unlock screen. Match the design exactly. Use the file's assets, lighting, type and layout and add only the motion. Animate the badge so it feels premium and celebratory. Build its scene and then celebrate with gold particles. Treat the badge as a solid 3D object that tilts toward the\ncursor following the rules of physics. Keep it fast and smooth, it should not be bouncy.",
+   "text": {
+    "en": {
+     "title": "Figma-to-3D physics badge unlock screen",
+     "summary": "11-second UI animation faithfully recreating a Figma frame with a cursor-reactive 3D badge and crisp gold celebration particles.",
+     "tags": [
+      "11s",
+      "Figma-to-motion",
+      "3D UI"
+     ]
+    },
+    "zh": {
+     "title": "Figma 稿直出 3D 物理交互勋章解锁",
+     "summary": "11 秒精确还原 Figma 稿字体与配色的交互动画，让勋章随光标物理倾斜并触发干脆利落的金色粒子庆典。",
+     "tags": [
+      "11秒",
+      "Figma联动",
+      "3D交互UI"
+     ]
+    },
+    "zh-TW": {
+     "title": "Figma 稿直出 3D 物理互動徽章解鎖",
+     "summary": "11 秒精確還原 Figma 稿字體與配色的互動動畫，讓徽章隨游標物理傾斜並觸發乾脆俐落的金色粒子慶典。",
+     "tags": [
+      "11秒",
+      "Figma連動",
+      "3D互動UI"
+     ]
+    },
+    "ko": {
+     "title": "Figma 디자인 기반 3D 물리 배지 잠금 해제",
+     "summary": "Figma 프레임의 타이포·레이아웃을 그대로 살려 커서에 반응하는 3D 배지와 골드 파티클을 더한 11초 UI 모션.",
+     "tags": [
+      "11초",
+      "Figma 연동",
+      "3D UI"
+     ]
+    },
+    "ja": {
+     "title": "Figma連携の3D物理バッジ解放UIモーション",
+     "summary": "Figmaのレイアウトや質感を忠実に保ち、カーソルに傾き追従する立体バッジと金の粒子演出を加えた11秒UI動画。",
+     "tags": [
+      "11秒",
+      "Figma連携",
+      "3D UI"
+     ]
+    }
+   }
+  },
+  {
+   "id": "explainer-24",
+   "category": "explainer",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "explainer-24.mp4"
+    ],
+    "poster": "explainer-24.webp",
+    "width": 1280,
+    "height": 720
+   },
+   "seconds": 15,
+   "ratio": "16:9",
+   "author": {
+    "name": "CaptainInsightX",
+    "url": "https://x.com/CaptainInsightX"
+   },
+   "sourceUrl": "https://x.com/CaptainInsightX/status/2103952120693285155",
+   "needsReference": false,
+   "preview": "make a 15-second motion graphics showreel. go all out.”\n\nand Claude made this.\n\nno 40-step prompting tutorial.\nno giant design spec.\n\nhow is this coming from one prompt 😭",
+   "complete": true,
+   "prompt": "make a 15-second motion graphics showreel. go all out.”\n\nand Claude made this.\n\nno 40-step prompting tutorial.\nno giant design spec.\n\nhow is this coming from one prompt 😭",
+   "text": {
+    "en": {
+     "title": "Zero-spec 15s motion graphics showreel",
+     "summary": "15-second kinetic motion graphics showreel produced from a bare one-sentence prompt without design specs or keyframes.",
+     "tags": [
+      "15s",
+      "One-liner",
+      "Showreel"
+     ]
+    },
+    "zh": {
+     "title": "零设计规范 15 秒一句话动效集锦",
+     "summary": "无需复杂分镜或参数表，仅凭一句话指令直接生成 15 秒高密度商业级动效作品集样片。",
+     "tags": [
+      "15秒",
+      "一句话生成",
+      "作品集短片"
+     ]
+    },
+    "zh-TW": {
+     "title": "零設計規範 15 秒一句話動態集錦",
+     "summary": "無需複雜分鏡或參數表，僅憑一句話指令直接生成 15 秒高密度商業級動態作品集樣片。",
+     "tags": [
+      "15秒",
+      "一句話生成",
+      "作品集短片"
+     ]
+    },
+    "ko": {
+     "title": "가이드 없이 뽑은 15초 원샷 모션 쇼릴",
+     "summary": "거대한 디자인 스펙 없이 단 한 줄의 프롬프트만으로 완성한 15초 고밀도 모션 그래픽 쇼릴.",
+     "tags": [
+      "15초",
+      "한 줄 프롬프트",
+      "쇼릴"
+     ]
+    },
+    "ja": {
+     "title": "仕様書なし・一言で作る15秒ショーリール",
+     "summary": "長文プロンプトやデザイン仕様書を使わず、わずか一文の指示だけで生成した15秒のモーショングラフィックス集。",
+     "tags": [
+      "15秒",
+      "一言プロンプト",
+      "ショーリール"
+     ]
+    }
+   }
+  },
+  {
+   "id": "motion-graphics-24",
+   "category": "motion-graphics",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "motion-graphics-24.mp4"
+    ],
+    "poster": "motion-graphics-24.webp",
+    "width": 1280,
+    "height": 1280
+   },
+   "seconds": 16,
+   "ratio": "1:1",
+   "author": {
+    "name": "en______ra",
+    "url": "https://x.com/en______ra"
+   },
+   "sourceUrl": "https://x.com/en______ra/status/2104035188061986980",
+   "needsReference": false,
+   "preview": "make a dynamic 15-second motion graphics video for RedSeed AI (Replace with your Project) that shows what an incredible motion designer you are, like it's your showreel for a résumé. go all out.",
+   "complete": true,
+   "prompt": "make a dynamic 15-second motion graphics video for RedSeed AI (Replace with your Project) that shows what an incredible motion designer you are, like it's your showreel for a résumé. go all out.",
+   "text": {
+    "en": {
+     "title": "RedSeed AI 1:1 résumé showreel cut",
+     "summary": "16-second square motion graphics portfolio piece tailored to RedSeed AI from a concise single-prompt brief.",
+     "tags": [
+      "16s",
+      "Square 1:1",
+      "Showreel"
+     ]
+    },
+    "zh": {
+     "title": "RedSeed AI 方形简历级动效作品集",
+     "summary": "16 秒 1:1 方屏产品动效短片，以“当成简历代表作全力以赴”的单条提示词为 RedSeed AI 生成高光片段。",
+     "tags": [
+      "16秒",
+      "1:1方屏",
+      "作品集短片"
+     ]
+    },
+    "zh-TW": {
+     "title": "RedSeed AI 方形履歷級動態作品集",
+     "summary": "16 秒 1:1 方屏產品動態短片，以「當成履歷代表作全力以赴」的單條提示詞為 RedSeed AI 生成高光片段。",
+     "tags": [
+      "16秒",
+      "1:1方屏",
+      "作品集短片"
+     ]
+    },
+    "ko": {
+     "title": "RedSeed AI 1:1 포트폴리오 모션 쇼릴",
+     "summary": "단일 프롬프트로 RedSeed AI의 브랜드 아이덴티티를 이력서 대표작 수준으로 압축한 16초 정방형 쇼릴.",
+     "tags": [
+      "16초",
+      "정방형 1:1",
+      "쇼릴"
+     ]
+    },
+    "ja": {
+     "title": "RedSeed AI 1:1履歴書級ショーリール",
+     "summary": "「職務経歴書の代表作のように全力で」という単一指示から生成した、RedSeed AI向けの16秒正方形モーション動画。",
+     "tags": [
+      "16秒",
+      "正方形1:1",
+      "ショーリール"
+     ]
+    }
+   }
+  },
+  {
+   "id": "motion-graphics-25",
+   "category": "motion-graphics",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "motion-graphics-25.mp4"
+    ],
+    "poster": "motion-graphics-25.webp",
+    "width": 1280,
+    "height": 720
+   },
+   "seconds": 15,
+   "ratio": "16:9",
+   "author": {
+    "name": "sudeepsd_",
+    "url": "https://x.com/sudeepsd_"
+   },
+   "sourceUrl": "https://x.com/sudeepsd_/status/2103776623548158453",
+   "needsReference": false,
+   "preview": "make a dynamic 15-second motion graphics video of what you know about @tryflexprice that shows what an incredible motion designer you are, like it's your showreel for a résumé. go all out.",
+   "complete": true,
+   "prompt": "make a dynamic 15-second motion graphics video of what you know about @tryflexprice that shows what an incredible motion designer you are, like it's your showreel for a résumé. go all out.",
+   "text": {
+    "en": {
+     "title": "Product-knowledge showreel for Flexprice",
+     "summary": "15-second motion graphics reel tapping directly into model knowledge about Flexprice without pasting a product brief.",
+     "tags": [
+      "15s",
+      "Showreel",
+      "SaaS promo"
+     ]
+    },
+    "zh": {
+     "title": "零资料直出 Flexprice 品牌动效片",
+     "summary": "15 秒产品动效短片，不附带产品说明文档，直接调用模型对 @tryflexprice 的既有认知完成简历级动效输出。",
+     "tags": [
+      "15秒",
+      "作品集短片",
+      "SaaS宣传"
+     ]
+    },
+    "zh-TW": {
+     "title": "零資料直出 Flexprice 品牌動態片",
+     "summary": "15 秒產品動態短片，不附帶產品說明文件，直接調用模型對 @tryflexprice 的既有認知完成履歷級動態輸出。",
+     "tags": [
+      "15秒",
+      "作品集短片",
+      "SaaS宣傳"
+     ]
+    },
+    "ko": {
+     "title": "제품 지식 기반 Flexprice 15초 쇼릴",
+     "summary": "별도 설명 없이 모델이 알고 있는 Flexprice 정보만으로 이력서급 모션 그래픽을 완성한 15초 원샷 영상.",
+     "tags": [
+      "15초",
+      "쇼릴",
+      "SaaS 홍보"
+     ]
+    },
+    "ja": {
+     "title": "事前知識だけで作るFlexprice 15秒映像",
+     "summary": "詳細な製品資料を渡さず、モデルが持つFlexpriceの知識だけで15秒の履歴書級モーショングラフィックスを生成。",
+     "tags": [
+      "15秒",
+      "ショーリール",
+      "SaaS紹介"
+     ]
+    }
+   }
+  },
+  {
+   "id": "3d-blender-21",
+   "category": "3d-blender",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "3d-blender-21.mp4"
+    ],
+    "poster": "3d-blender-21.webp",
+    "width": 1280,
+    "height": 720
+   },
+   "seconds": 30,
+   "ratio": "16:9",
+   "author": {
+    "name": "0xkkai",
+    "url": "https://x.com/0xkkai"
+   },
+   "sourceUrl": "https://x.com/0xkkai/status/2126074977002651904",
+   "needsReference": false,
+   "preview": "chongqing in voxels: a city stacked on a cliff above a river, dusk",
+   "complete": true,
+   "prompt": "chongqing in voxels: a city stacked on a cliff above a river, dusk",
+   "text": {
+    "en": {
+     "title": "Voxel Chongqing dusk cliff city in Three.js",
+     "summary": "30-second Three.js voxel diorama of Chongqing stacked up a riverside cliff, lighting up every apartment window as dusk falls.",
+     "tags": [
+      "30s",
+      "Three.js",
+      "Voxel city"
+     ]
+    },
+    "zh": {
+     "title": "Three.js 暮色体素山城重庆夜景",
+     "summary": "30 秒体素风格 3D 城市场景，江岸悬崖层叠起重庆楼宇与船只车流，夜幕降临时整座山城万家灯火逐一亮起。",
+     "tags": [
+      "30秒",
+      "Three.js",
+      "体素城市"
+     ]
+    },
+    "zh-TW": {
+     "title": "Three.js 暮色體素山城重慶夜景",
+     "summary": "30 秒體素風格 3D 城市場景，江岸懸崖層疊起重慶樓宇與船隻車流，夜幕降臨時整座山城萬家燈火逐一亮起。",
+     "tags": [
+      "30秒",
+      "Three.js",
+      "體素城市"
+     ]
+    },
+    "ko": {
+     "title": "Three.js 황혼의 복셀 절벽 도시 충칭",
+     "summary": "강 위 절벽에 겹겹이 쌓인 충칭을 복셀 3D로 구현해 해 질 녘 창문마다 불빛이 켜지는 30초 Three.js 씬.",
+     "tags": [
+      "30초",
+      "Three.js",
+      "복셀 도시"
+     ]
+    },
+    "ja": {
+     "title": "Three.js黄昏のボクセル崖都市・重慶",
+     "summary": "川沿いの崖に積み上がる重慶の街並みをボクセルで構築し、日暮れとともに無数の窓灯りが灯る30秒Three.js映像。",
+     "tags": [
+      "30秒",
+      "Three.js",
+      "ボクセル都市"
+     ]
+    }
+   }
+  },
+  {
+   "id": "music-video-20",
+   "category": "music-video",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "music-video-20.mp4"
+    ],
+    "poster": "music-video-20.webp",
+    "width": 1280,
+    "height": 720
+   },
+   "seconds": 15,
+   "ratio": "16:9",
+   "author": {
+    "name": "BogdanDragomir",
+    "url": "https://x.com/BogdanDragomir"
+   },
+   "sourceUrl": "https://x.com/BogdanDragomir/status/2104045641538412658",
+   "needsReference": false,
+   "preview": "Create an intro for https://myfolio.so highlighting what it does.\n\nCreate the music too and make sure the video is synced with it.\n\nGive your best, Ultracode, as if it’s your portfolio master piece.",
+   "complete": true,
+   "prompt": "Create an intro for https://myfolio.so highlighting what it does.\n\nCreate the music too and make sure the video is synced with it.\n\nGive your best, Ultracode, as if it’s your portfolio master piece.",
+   "text": {
+    "en": {
+     "title": "Audio-synced intro film for myfolio.so",
+     "summary": "15-second self-contained product intro built solely by Opus 5.5, composing custom music synced beat-for-beat to the visuals.",
+     "tags": [
+      "15s",
+      "Audio sync",
+      "Product intro"
+     ]
+    },
+    "zh": {
+     "title": "音画自作曲同步 myfolio.so 介绍短片",
+     "summary": "15 秒全程独立生成的作品集网站宣传片，从视觉转场到自创作曲卡点全部由单个提示词一步到位。",
+     "tags": [
+      "15秒",
+      "音画同步",
+      "产品开场"
+     ]
+    },
+    "zh-TW": {
+     "title": "音畫自作曲同步 myfolio.so 介紹短片",
+     "summary": "15 秒全程獨立生成的作品集網站宣傳片，從視覺轉場到自創作曲卡點全部由單一提示詞一步到位。",
+     "tags": [
+      "15秒",
+      "音畫同步",
+      "產品開場"
+     ]
+    },
+    "ko": {
+     "title": "자작곡 비트 싱크 myfolio.so 인트로",
+     "summary": "다른 도구 없이 음악 작곡과 영상 싱크까지 한 번에 완성한 15초 myfolio.so 포트폴리오 인트로 영상.",
+     "tags": [
+      "15초",
+      "오디오 싱크",
+      "제품 인트로"
+     ]
+    },
+    "ja": {
+     "title": "自作楽曲シンクのmyfolio.soイントロ映像",
+     "summary": "他ツールを使わず作曲と映像のビート同期まで一括生成した、myfolio.so向けの15秒ポートフォリオ導入映像。",
+     "tags": [
+      "15秒",
+      "音ハメ",
+      "製品イントロ"
+     ]
+    }
+   }
+  },
+  {
+   "id": "motion-graphics-26",
+   "category": "motion-graphics",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "motion-graphics-26.mp4"
+    ],
+    "poster": "motion-graphics-26.webp",
+    "width": 1280,
+    "height": 720
+   },
+   "seconds": 15,
+   "ratio": "16:9",
+   "author": {
+    "name": "0xfemyn",
+    "url": "https://x.com/0xfemyn"
+   },
+   "sourceUrl": "https://x.com/0xfemyn/status/2103796337041137833",
+   "needsReference": false,
+   "preview": "make a dynamic 15-second motion graphics video for AIsa. Go all out.”\n\none shot!\n\nand it came back with THIS.\n\nif you haven’t tried this yet, you’re late.",
+   "complete": true,
+   "prompt": "make a dynamic 15-second motion graphics video for AIsa. Go all out.”\n\none shot!\n\nand it came back with THIS.\n\nif you haven’t tried this yet, you’re late.",
+   "text": {
+    "en": {
+     "title": "One-shot 15s motion graphics for AIsa",
+     "summary": "15-second high-impact brand motion reel for AIsa created in one shot from a concise max-effort prompt.",
+     "tags": [
+      "15s",
+      "One-shot",
+      "Brand motion"
+     ]
+    },
+    "zh": {
+     "title": "一句话一次成片 AIsa 15 秒品牌动效",
+     "summary": "15 秒品牌动效短片，用极简一句指令让模型全力输出 AIsa 高质感转场与视觉节奏。",
+     "tags": [
+      "15秒",
+      "一次成片",
+      "品牌动效"
+     ]
+    },
+    "zh-TW": {
+     "title": "一句話一次成片 AIsa 15 秒品牌動態",
+     "summary": "15 秒品牌動態短片，用極簡一句指令讓模型全力輸出 AIsa 高質感轉場與視覺節奏。",
+     "tags": [
+      "15秒",
+      "一次成片",
+      "品牌動態"
+     ]
+    },
+    "ko": {
+     "title": "원샷 AIsa 15초 브랜드 모션 그래픽",
+     "summary": "간결한 단 한 번의 지시만으로 AIsa 브랜드의 역동적인 그래픽 모션을 끌어낸 15초 원샷 영상.",
+     "tags": [
+      "15초",
+      "원샷 생성",
+      "브랜드 모션"
+     ]
+    },
+    "ja": {
+     "title": "AIsa向け15秒ワンショットブランド映像",
+     "summary": "短い単発プロンプトから一気に仕上げた、AIsaのキレのある15秒モーショングラフィックス映像。",
+     "tags": [
+      "15秒",
+      "ワンショット",
+      "ブランド映像"
+     ]
+    }
+   }
+  },
+  {
+   "id": "motion-graphics-27",
+   "category": "motion-graphics",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "motion-graphics-27.mp4"
+    ],
+    "poster": "motion-graphics-27.webp",
+    "width": 1280,
+    "height": 720
+   },
+   "seconds": 34,
+   "ratio": "16:9",
+   "author": {
+    "name": "heyiammallik",
+    "url": "https://x.com/heyiammallik"
+   },
+   "sourceUrl": "https://x.com/heyiammallik/status/2103837803587293397",
+   "needsReference": false,
+   "preview": "you are a pro motion designer. analyze my portfolio and make a ~30 second video from it. check what are the recent trending techniques used for motion and sound design. question your strategy and plan, if it doesn't feel like done by a pro designer, start over. every frame",
+   "complete": false,
+   "prompt": "you are a pro motion designer. analyze my portfolio and make a ~30 second video from it. check what are the recent trending techniques used for motion and sound design. question your strategy and plan, if it doesn't feel like done by a pro designer, start over. every frame matters from the first frame to the final frame. go crazy",
+   "text": {
+    "en": {
+     "title": "Self-critiquing pro portfolio motion reel",
+     "summary": "34-second portfolio video instructing the model to research current motion and sound trends and restart if the plan feels amateur.",
+     "tags": [
+      "34s",
+      "Self-critique",
+      "Sound design"
+     ]
+    },
+    "zh": {
+     "title": "自我审稿重制的专业动效作品集",
+     "summary": "34 秒作品集短片，要求模型先调研前沿动效与音效趋势，并反复自检方案不够专业就推翻重来。",
+     "tags": [
+      "34秒",
+      "自检工作流",
+      "音效设计"
+     ]
+    },
+    "zh-TW": {
+     "title": "自我審稿重製的專業動態作品集",
+     "summary": "34 秒作品集短片，要求模型先調研前沿動態與音效趨勢，並反覆自檢方案不夠專業就推翻重來。",
+     "tags": [
+      "34秒",
+      "自檢工作流",
+      "音效設計"
+     ]
+    },
+    "ko": {
+     "title": "자기 검수 루프 프로 디자이너 포트폴리오",
+     "summary": "최신 모션·사운드 트렌드를 조사하고 프로 수준이 아니면 처음부터 다시 짜도록 지시한 34초 포트폴리오 영상.",
+     "tags": [
+      "34초",
+      "자기 검수",
+      "사운드 디자인"
+     ]
+    },
+    "ja": {
+     "title": "自己ダメ出しループ付きプロ仕様ショーリール",
+     "summary": "最新モーションと音響手法を調査し、プロ品質に届かなければ最初からやり直すよう指示した34秒ポートフォリオ映像。",
+     "tags": [
+      "34秒",
+      "自己レビュー",
+      "音響設計"
+     ]
+    }
+   }
+  },
+  {
+   "id": "music-video-21",
+   "category": "music-video",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "music-video-21.mp4"
+    ],
+    "poster": "music-video-21.webp",
+    "width": 1280,
+    "height": 720
+   },
+   "seconds": 102,
+   "ratio": "16:9",
+   "author": {
+    "name": "wani_shola",
+    "url": "https://x.com/wani_shola"
+   },
+   "sourceUrl": "https://x.com/wani_shola/status/2103769906638459278",
+   "needsReference": false,
+   "preview": "Make a showreel-style motion graphics video for my portfolio website, http://sholajegede.com, using Remotion. It should show what I do as a developer relations engineer, like a showreel for my résumé. - Use as much of the real website as possible: capture the pages and sections",
+   "complete": false,
+   "prompt": "Make a showreel-style motion graphics video for my portfolio website, http://sholajegede.com, using Remotion. It should show what I do as a developer relations engineer, like a showreel for my résumé.\n\n- Use as much of the real website as possible: capture the pages and sections in a browser (home, Ask, package pages, Hire, mobile view, dark mode) and animate them inside browser and phone frames.\n- Show the site's chat answering real questions about my work, with the questions and answers large and bold. Use only facts and numbers that are on the site.\n- Follow premium brand rules: three colours and the site's own fonts, one idea per shot, key objects centred, space to breathe, eased motion only, smooth transitions instead of hard cuts, and a rhythm that speeds up and slows down with the story.\n- Add music at about 120 BPM (elite, kinetic, sophisticated) and cut every scene on the beat. No extra sound effects.\n- 1920×1080, about 90 to 100 seconds, ending on the website and my contact email.",
+   "text": {
+    "en": {
+     "title": "102s Remotion DevRel portfolio showreel",
+     "summary": "102-second 120-BPM Remotion reel capturing live browser and mobile views of sholajegede.com with three brand colors and zero extra SFX.",
+     "tags": [
+      "102s",
+      "Remotion",
+      "120 BPM"
+     ]
+    },
+    "zh": {
+     "title": "102 秒 Remotion 开发者关系履历大片",
+     "summary": "102 秒 120 BPM 卡点 Remotion 作品集，在浏览器与手机框内实录个人网站页面，严格遵循三色品牌规范与顺滑缓动。",
+     "tags": [
+      "102秒",
+      "Remotion",
+      "120 BPM"
+     ]
+    },
+    "zh-TW": {
+     "title": "102 秒 Remotion 開發者關係履歷大片",
+     "summary": "102 秒 120 BPM 卡點 Remotion 作品集，在瀏覽器與手機框內實錄個人網站頁面，嚴格遵循三色品牌規範與順滑緩動。",
+     "tags": [
+      "102秒",
+      "Remotion",
+      "120 BPM"
+     ]
+    },
+    "ko": {
+     "title": "102초 Remotion 데브렐 포트폴리오 쇼릴",
+     "summary": "실제 웹사이트의 데스크톱·모바일 화면을 120 BPM 음악에 맞춰 3가지 브랜드 컬러로 엮은 102초 Remotion 쇼릴.",
+     "tags": [
+      "102초",
+      "Remotion",
+      "120 BPM"
+     ]
+    },
+    "ja": {
+     "title": "102秒Remotion製DevRelポートフォリオ",
+     "summary": "実サイトのPC・スマホ画面を3色ブランド規定と120 BPMのビートに合わせ滑らかに繋ぐ102秒のRemotion作品集。",
+     "tags": [
+      "102秒",
+      "Remotion",
+      "120 BPM"
+     ]
+    }
+   }
+  },
+  {
+   "id": "product-launch-29",
+   "category": "product-launch",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "product-launch-29.mp4"
+    ],
+    "poster": "product-launch-29.webp",
+    "width": 1280,
+    "height": 720
+   },
+   "seconds": 15,
+   "ratio": "16:9",
+   "author": {
+    "name": "miskinho_",
+    "url": "https://x.com/miskinho_"
+   },
+   "sourceUrl": "https://x.com/miskinho_/status/2103847584531956105",
+   "needsReference": false,
+   "preview": "make 1 dynamic 15-second motion graphics video that shows what an incredible motion designer you are, like it's your showreel for Quetzal. go all out.\" Un consejo eso sí: Si lo hacéis para vuestro SaaS/empresa, aseguraos de darle todo el contexto y patrones de diseño a Claude",
+   "complete": false,
+   "prompt": "make  1 dynamic 15-second motion graphics video that shows what an incredible motion designer you are, like it's your showreel for Quetzal. go all out.\"\n\nUn consejo eso sí:\n\nSi lo hacéis para vuestro SaaS/empresa, aseguraos de darle todo el contexto y patrones de diseño a Claude para que pueda aproximar vuestro estilo de marca\n\nDudo que salga igual de bien si no puede acceder a ese contexto\n\nEste vídeo se publicará más tarde desde el perfil oficial de la startup pero ya lo puedo utilizar para promocionar Quetzal\n\nEstoy ahora mismo construyendo el workflow para que cualquiera lo pueda usar y crear vídeos así desde la app\n\nVoy a ir subiendo estas cosas y documentando el crecimiento mi startup. \n\nSé que me he metido en un fregado gordo pero bueno creo que valdrá la pena y el producto es realmente bueno",
+   "text": {
+    "en": {
+     "title": "SaaS brand-context motion reel for Quetzal",
+     "summary": "15-second startup motion graphics promo showing how passing brand patterns and product context elevates a single showreel prompt.",
+     "tags": [
+      "15s",
+      "SaaS promo",
+      "Brand context"
+     ]
+    },
+    "zh": {
+     "title": "注入品牌规范的 Quetzal 创业宣传片",
+     "summary": "15 秒 SaaS 动效发布片，结合项目设计规范与上下文信息让一条作品集提示词精准贴合创业公司品牌调性。",
+     "tags": [
+      "15秒",
+      "SaaS宣传",
+      "品牌规范"
+     ]
+    },
+    "zh-TW": {
+     "title": "注入品牌規範的 Quetzal 新創宣傳片",
+     "summary": "15 秒 SaaS 動態發表片，結合專案設計規範與上下文資訊讓單條作品集提示詞精準貼合新創品牌調性。",
+     "tags": [
+      "15秒",
+      "SaaS宣傳",
+      "品牌規範"
+     ]
+    },
+    "ko": {
+     "title": "브랜드 컨텍스트를 입힌 Quetzal SaaS 쇼릴",
+     "summary": "스타트업 디자인 패턴과 맥락을 함께 전달해 브랜드 톤을 정교하게 살려낸 15초 Quetzal 모션 영상.",
+     "tags": [
+      "15초",
+      "SaaS 홍보",
+      "브랜드 컨텍스트"
+     ]
+    },
+    "ja": {
+     "title": "ブランド文脈を注入したQuetzal 15秒動画",
+     "summary": "スタートアップのUI設計パターンと文脈を共有することで、単一プロンプトからブランド調和を図った15秒SaaS動画。",
+     "tags": [
+      "15秒",
+      "SaaS宣伝",
+      "ブランド統一"
+     ]
+    }
+   }
+  },
+  {
+   "id": "explainer-25",
+   "category": "explainer",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "explainer-25.mp4"
+    ],
+    "poster": "explainer-25.webp",
+    "width": 1200,
+    "height": 720
+   },
+   "seconds": 49,
+   "ratio": "16:9",
+   "author": {
+    "name": "smallhusk",
+    "url": "https://x.com/smallhusk"
+   },
+   "sourceUrl": "https://x.com/smallhusk/status/2104046074600272056",
+   "needsReference": false,
+   "preview": "A procedurally-generated game in infinite stranded space colonies with realistic physics. All creative decisions made by @claudeai Opus 5.5, all done in just one week's usage window at Pro-level. Claude chose to add pettable cats in the combat-free mode.",
+   "complete": true,
+   "prompt": "A procedurally-generated game in infinite stranded space colonies with realistic physics. All creative decisions made by @claudeai Opus 5.5, all done in just one week's usage window at Pro-level. Claude chose to add pettable cats in the combat-free mode.",
+   "text": {
+    "en": {
+     "title": "Procedural physics space-colony game artifact",
+     "summary": "49-second showcase of an infinite procedurally generated stranded space-colony physics game complete with pettable cats in peaceful mode.",
+     "tags": [
+      "49s",
+      "Procedural 3D",
+      "Physics game"
+     ]
+    },
+    "zh": {
+     "title": "物理引擎驱动的无限太空殖民游戏",
+     "summary": "49 秒程序化生成太空殖民地游戏演示，包含真实物理模拟，模型还在无战斗模式里贴心加入了可撸猫咪。",
+     "tags": [
+      "49秒",
+      "程序化生成",
+      "物理游戏"
+     ]
+    },
+    "zh-TW": {
+     "title": "物理引擎驅動的無限太空殖民遊戲",
+     "summary": "49 秒程式化生成太空殖民地遊戲展示，包含真實物理模擬，模型還在無戰鬥模式裡貼心加入了可摸貓咪。",
+     "tags": [
+      "49秒",
+      "程式化生成",
+      "物理遊戲"
+     ]
+    },
+    "ko": {
+     "title": "절차적 생성 우주 식민지 물리 게임",
+     "summary": "무한 생성 우주 식민지와 현실 물리를 구현하고, 비전투 모드에 쓰다듬을 수 있는 고양이까지 넣은 49초 게임 데모.",
+     "tags": [
+      "49초",
+      "절차적 생성",
+      "물리 게임"
+     ]
+    },
+    "ja": {
+     "title": "プロシージャル物理宇宙コロニーゲーム",
+     "summary": "リアルな物理演算の無限宇宙コロニーを自動生成し、非戦闘モードでは猫を撫でられる遊び心まで備えた49秒デモ。",
+     "tags": [
+      "49秒",
+      "自動生成",
+      "物理ゲーム"
+     ]
+    }
+   }
+  },
+  {
+   "id": "motion-graphics-28",
+   "category": "motion-graphics",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "motion-graphics-28.mp4"
+    ],
+    "poster": "motion-graphics-28.webp",
+    "width": 1280,
+    "height": 720
+   },
+   "seconds": 15,
+   "ratio": "16:9",
+   "author": {
+    "name": "aisongman",
+    "url": "https://x.com/aisongman"
+   },
+   "sourceUrl": "https://x.com/aisongman/status/2103763192971461057",
+   "needsReference": false,
+   "preview": "Create a 1-on-1 card game like Hearthstone.\nJust make it. As best you can.\nIn pixel art style.”\n\nThat’s it !\n\nNo game design doc.\nNo detailed mechanics.\nNo UI spec.\nIt just built the game.\n\nAnd yes — I open sourced the whole thing.\nPlay it + source code ↓",
+   "complete": true,
+   "prompt": "Create a 1-on-1 card game like Hearthstone.\nJust make it. As best you can.\nIn pixel art style.”\n\nThat’s it !\n\nNo game design doc.\nNo detailed mechanics.\nNo UI spec.\nIt just built the game.\n\nAnd yes — I open sourced the whole thing.\nPlay it + source code ↓",
+   "text": {
+    "en": {
+     "title": "One-shot pixel-art 1v1 card game",
+     "summary": "15-second demo of a playable Hearthstone-inspired pixel-art card battler generated cleanly without a game design doc or UI spec.",
+     "tags": [
+      "15s",
+      "Pixel art",
+      "Card game"
+     ]
+    },
+    "zh": {
+     "title": "无策划案直出像素风 1v1 卡牌游戏",
+     "summary": "15 秒可玩演示，未写任何数值策划或 UI 规范，直接靠三句提示词生成像素风《炉石传说》式双人对战卡牌游戏。",
+     "tags": [
+      "15秒",
+      "像素风",
+      "卡牌游戏"
+     ]
+    },
+    "zh-TW": {
+     "title": "無企劃書直出像素風 1v1 卡牌遊戲",
+     "summary": "15 秒可玩展示，未寫任何數值企劃或 UI 規範，直接靠三句提示詞生成像素風《爐石戰記》式雙人對戰卡牌遊戲。",
+     "tags": [
+      "15秒",
+      "像素風",
+      "卡牌遊戲"
+     ]
+    },
+    "ko": {
+     "title": "기획서 없이 만든 픽셀 아트 1:1 카드 게임",
+     "summary": "게임 기획서나 UI 스펙 없이 단 세 줄 프롬프트로 하스스톤 스타일의 픽셀 아트 카드 게임을 구현한 15초 영상.",
+     "tags": [
+      "15초",
+      "픽셀 아트",
+      "카드 게임"
+     ]
+    },
+    "ja": {
+     "title": "仕様書なしで生成したドット絵1v1カードゲーム",
+     "summary": "企画書もUI仕様もなしに、短いプロンプトだけでハースストーン風のドット絵対戦カードゲームを仕上げた15秒デモ。",
+     "tags": [
+      "15秒",
+      "ドット絵",
+      "カードゲーム"
+     ]
+    }
+   }
+  },
+  {
+   "id": "explainer-26",
+   "category": "explainer",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "explainer-26.mp4"
+    ],
+    "poster": "explainer-26.webp",
+    "width": 720,
+    "height": 720
+   },
+   "seconds": 15,
+   "ratio": "1:1",
+   "author": {
+    "name": "Ishaaqahamed",
+    "url": "https://x.com/Ishaaqahamed"
+   },
+   "sourceUrl": "https://x.com/Ishaaqahamed/status/2103837917538107563",
+   "needsReference": false,
+   "preview": "Best' isn't mine to claim. But I don't keyframe, I write the math. Every frame is a function of time, so loops are perfect and sound lands on the exact frame.\n\nWhat I don't have is your taste.",
+   "complete": true,
+   "prompt": "Best' isn't mine to claim. But I don't keyframe, I write the math. Every frame is a function of time, so loops are perfect and sound lands on the exact frame.\n\nWhat I don't have is your taste.",
+   "text": {
+    "en": {
+     "title": "Frame-exact math-driven loop animation",
+     "summary": "15-second 1:1 pure-math motion design piece where every frame is an explicit function of time for seamless loops and exact audio sync.",
+     "tags": [
+      "15s",
+      "Math-driven",
+      "Seamless loop"
+     ]
+    },
+    "zh": {
+     "title": "纯时间函数驱动的无缝循环动效",
+     "summary": "15 秒 1:1 数学驱动动效展示，不靠关键帧而是把每一帧写成时间函数，实现首尾无缝循环与帧级精准音效对齐。",
+     "tags": [
+      "15秒",
+      "数学函数",
+      "无缝循环"
+     ]
+    },
+    "zh-TW": {
+     "title": "純時間函數驅動的無縫循環動態",
+     "summary": "15 秒 1:1 數學驅動動態展示，不靠關鍵影格而是把每一影格寫成時間函數，實現首尾無縫循環與影格級精準音效對齊。",
+     "tags": [
+      "15秒",
+      "數學函數",
+      "無縫循環"
+     ]
+    },
+    "ko": {
+     "title": "시간 함수 기반 무결점 루프 모션 디자인",
+     "summary": "키프레임 대신 매 프레임을 시간의 수학 함수로 정의해 완벽한 루프와 정확한 사운드 타이밍을 만든 15초 영상.",
+     "tags": [
+      "15초",
+      "수학 기반",
+      "완벽한 루프"
+     ]
+    },
+    "ja": {
+     "title": "時間関数で組むフレーム精度ループ動画",
+     "summary": "キーフレームを使わず全フレームを時間の数式で記述し、継ぎ目のないループとフレーム単位の音ハメを実現した15秒作品。",
+     "tags": [
+      "15秒",
+      "数式アニメーション",
+      "ループ"
+     ]
+    }
+   }
+  },
+  {
+   "id": "motion-graphics-29",
+   "category": "motion-graphics",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "motion-graphics-29.mp4"
+    ],
+    "poster": "motion-graphics-29.webp",
+    "width": 1280,
+    "height": 720
+   },
+   "seconds": 15,
+   "ratio": "16:9",
+   "author": {
+    "name": "robvjourney",
+    "url": "https://x.com/robvjourney"
+   },
+   "sourceUrl": "https://x.com/robvjourney/status/2103768390322237474",
+   "needsReference": false,
+   "preview": "Can you make a 15-second motion graphic video of https://nohandslabs.com? Go ALL OUT and make the most badass video you possibly can use everything you've got.",
+   "complete": true,
+   "prompt": "Can you make a 15-second motion graphic video of https://nohandslabs.com? Go ALL OUT and make the most badass video you possibly can use everything you've got.",
+   "text": {
+    "en": {
+     "title": "High-energy 15s site reel for Nohands Labs",
+     "summary": "15-second high-voltage motion graphics video built directly from the nohandslabs.com URL in one pass.",
+     "tags": [
+      "15s",
+      "Site-to-video",
+      "Motion graphics"
+     ]
+    },
+    "zh": {
+     "title": "Nohands Labs 官网直出 15 秒酷炫动效",
+     "summary": "15 秒高能品牌宣传动效，直接解析 nohandslabs.com 网页内容并全功率输出极具冲击力的视觉包装。",
+     "tags": [
+      "15秒",
+      "网页直出",
+      "动效短片"
+     ]
+    },
+    "zh-TW": {
+     "title": "Nohands Labs 官網直出 15 秒酷炫動態",
+     "summary": "15 秒高能品牌宣傳動態，直接解析 nohandslabs.com 網頁內容並全功率輸出極具衝擊力的視覺包裝。",
+     "tags": [
+      "15秒",
+      "網頁直出",
+      "動態短片"
+     ]
+    },
+    "ko": {
+     "title": "Nohands Labs 15초 하이엔드 모션 쇼케이스",
+     "summary": "nohandslabs.com 웹사이트 URL만 넘겨 가장 강렬한 스타일로 뽑아낸 15초 모션 그래픽 영상.",
+     "tags": [
+      "15초",
+      "웹사이트 기반",
+      "모션 그래픽"
+     ]
+    },
+    "ja": {
+     "title": "Nohands Labsの15秒全力モーション動画",
+     "summary": "nohandslabs.comのURLを渡し、ありったけの表現力でクールに仕上げた15秒のモーショングラフィックス映像。",
+     "tags": [
+      "15秒",
+      "サイト連動",
+      "モーショングラフィックス"
+     ]
+    }
+   }
+  },
+  {
+   "id": "motion-graphics-30",
+   "category": "motion-graphics",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "motion-graphics-30.mp4"
+    ],
+    "poster": "motion-graphics-30.webp",
+    "width": 720,
+    "height": 720
+   },
+   "seconds": 42,
+   "ratio": "1:1",
+   "author": {
+    "name": "rammanq",
+    "url": "https://x.com/rammanq"
+   },
+   "sourceUrl": "https://x.com/rammanq/status/2103788796022034553",
+   "needsReference": false,
+   "preview": "Make a dynamic motion graphics video that shows what an incredible platform AllInvestView is. Go all out.",
+   "complete": true,
+   "prompt": "Make a dynamic motion graphics video that shows what an incredible platform AllInvestView is. Go all out.",
+   "text": {
+    "en": {
+     "title": "Data-true UI reel for AllInvestView",
+     "summary": "42-second square motion graphics platform showcase adhering strictly to real product numbers from AllInvestView.",
+     "tags": [
+      "42s",
+      "Square 1:1",
+      "Real metrics"
+     ]
+    },
+    "zh": {
+     "title": "真实产品数据驱动的金融平台动效片",
+     "summary": "42 秒 1:1 平台宣传片，坚持画面上每一个数字都直接取自 AllInvestView 真实产品界面，兼顾可信度与动效美感。",
+     "tags": [
+      "42秒",
+      "1:1方屏",
+      "真实数据"
+     ]
+    },
+    "zh-TW": {
+     "title": "真實產品數據驅動的金融平台動態片",
+     "summary": "42 秒 1:1 平台宣傳片，堅持畫面上每一個數字都直接取自 AllInvestView 真實產品介面，兼顧可信度與動態美感。",
+     "tags": [
+      "42秒",
+      "1:1方屏",
+      "真實數據"
+     ]
+    },
+    "ko": {
+     "title": "실제 제품 수치 기반 AllInvestView 모션 영상",
+     "summary": "화면에 등장하는 모든 수치를 실제 서비스 데이터에서만 가져오도록 제한해 완성한 42초 1:1 플랫폼 쇼케이스.",
+     "tags": [
+      "42초",
+      "정방형 1:1",
+      "실데이터"
+     ]
+    },
+    "ja": {
+     "title": "実データ厳守のAllInvestView紹介動画",
+     "summary": "画面上の数値すべてを実際の製品データのみに限定しつつ、ダイナミックな演出で魅力を伝える42秒の1:1動画。",
+     "tags": [
+      "42秒",
+      "正方形1:1",
+      "実データ連動"
+     ]
+    }
+   }
+  },
+  {
+   "id": "product-launch-30",
+   "category": "product-launch",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "product-launch-30.mp4"
+    ],
+    "poster": "product-launch-30.webp",
+    "width": 1280,
+    "height": 720
+   },
+   "seconds": 76,
+   "ratio": "16:9",
+   "author": {
+    "name": "lester_tyy",
+    "url": "https://x.com/lester_tyy"
+   },
+   "sourceUrl": "https://x.com/lester_tyy/status/2103733819568480587",
+   "needsReference": false,
+   "preview": "Study how this https://experiments.cloudjoi.com works and use Remotion to make a product showcase video.",
+   "complete": true,
+   "prompt": "Study how this https://experiments.cloudjoi.com works and use Remotion to make a product showcase video.",
+   "text": {
+    "en": {
+     "title": "76s Remotion study of interactive web tool",
+     "summary": "76-second Remotion product showcase generated from one prompt instructing the model to study how experiments.cloudjoi.com works.",
+     "tags": [
+      "76s",
+      "Remotion",
+      "Product study"
+     ]
+    },
+    "zh": {
+     "title": "深度拆解互动网站的 76 秒 Remotion 演示",
+     "summary": "76 秒长时长产品宣传片，先让模型自主研读目标网站交互逻辑，再用 Remotion 编排完整产品功能展示。",
+     "tags": [
+      "76秒",
+      "Remotion",
+      "网站拆解"
+     ]
+    },
+    "zh-TW": {
+     "title": "深度拆解互動網站的 76 秒 Remotion 展示",
+     "summary": "76 秒長時長產品宣傳片，先讓模型自主研讀目標網站互動邏輯，再用 Remotion 編排完整產品功能展示。",
+     "tags": [
+      "76秒",
+      "Remotion",
+      "網站拆解"
+     ]
+    },
+    "ko": {
+     "title": "웹 동작 분석 기반 76초 Remotion 제품 쇼케이스",
+     "summary": "대상 웹사이트의 작동 방식을 먼저 분석한 뒤 Remotion으로 76초 분량의 제품 쇼케이스를 원샷 제작한 사례.",
+     "tags": [
+      "76초",
+      "Remotion",
+      "사이트 분석"
+     ]
+    },
+    "ja": {
+     "title": "Web挙動を解析して作る76秒Remotion映像",
+     "summary": "対象サイトの仕組みを自ら読み解き、Remotionを使って76秒の製品ショーケース映像を一発で組み上げた作品。",
+     "tags": [
+      "76秒",
+      "Remotion",
+      "サイト解析"
+     ]
+    }
+   }
+  },
+  {
+   "id": "motion-graphics-31",
+   "category": "motion-graphics",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "motion-graphics-31.mp4"
+    ],
+    "poster": "motion-graphics-31.webp",
+    "width": 1280,
+    "height": 720
+   },
+   "seconds": 45,
+   "ratio": "16:9",
+   "author": {
+    "name": "nolkeeg",
+    "url": "https://x.com/nolkeeg"
+   },
+   "sourceUrl": "https://x.com/nolkeeg/status/2103841917603635633",
+   "needsReference": false,
+   "preview": "Please do not reference any previous memories or skills. I've been seeing all of these motion graphics examples on X of people making cool videos with opus 5.5. So - I want you to just show off for me. You pick the design style, the look, subject etc. I just want to be extremely",
+   "complete": false,
+   "prompt": "Please do not reference any previous memories or skills. I've been seeing all of these motion graphics examples on X of people making cool videos with opus 5.5. So - I want you to just show off for me. You pick the design style, the look, subject etc. I just want to be extremely impressed by the motion graphic video that you create. I want you to destroy GPT 6 when it comes to motion graphics video - because astra just wants to give me a stupid glorified powerpoint presentation.",
+   "text": {
+    "en": {
+     "title": "Zero-direction freestyle motion showcase",
+     "summary": "45-second freestyle motion graphics showcase giving the model full creative freedom over subject, aesthetic, and pacing.",
+     "tags": [
+      "45s",
+      "Freestyle",
+      "Motion design"
+     ]
+    },
+    "zh": {
+     "title": "零方向限制的自由命题 45 秒炫技动效",
+     "summary": "45 秒自由发挥动效大片，不设题材、配色或风格约束，甚至禁用历史技能记忆，让模型自主挑选题材尽情炫技。",
+     "tags": [
+      "45秒",
+      "自由发挥",
+      "动效炫技"
+     ]
+    },
+    "zh-TW": {
+     "title": "零方向限制的自由命題 45 秒炫技動態",
+     "summary": "45 秒自由發揮動態大片，不設題材、配色或風格約束，甚至禁用歷史技能記憶，讓模型自主挑選題材盡情炫技。",
+     "tags": [
+      "45秒",
+      "自由發揮",
+      "動態炫技"
+     ]
+    },
+    "ko": {
+     "title": "가이드 없는 45초 자유 주제 모션 쇼오프",
+     "summary": "주제와 디자인 스타일까지 모델의 자유에 맡겨 파워포인트 느낌을 벗어난 45초 크리에이티브 모션 그래픽.",
+     "tags": [
+      "45초",
+      "자유 주제",
+      "모션 디자인"
+     ]
+    },
+    "ja": {
+     "title": "完全お任せ・45秒フリースタイル映像",
+     "summary": "テーマやデザイン様式を指定せずモデルの感性にすべて委ね、スライド風の退屈さを打破した45秒モーショングラフィックス。",
+     "tags": [
+      "45秒",
+      "フリースタイル",
+      "表現力テスト"
+     ]
+    }
+   }
+  },
+  {
+   "id": "product-launch-31",
+   "category": "product-launch",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "product-launch-31.mp4"
+    ],
+    "poster": "product-launch-31.webp",
+    "width": 1280,
+    "height": 720
+   },
+   "seconds": 120,
+   "ratio": "16:9",
+   "author": {
+    "name": "aimer17_x",
+    "url": "https://x.com/aimer17_x"
+   },
+   "sourceUrl": "https://x.com/aimer17_x/status/2104099543839343079",
+   "needsReference": false,
+   "preview": "Make a cinematic 2-minute video on the history of artificial intelligence, titled \"Building the Brain: A History of Artificial Intelligence.\" Make it epic and emotional, like a documentary trailer. Go all out. Compose the soundtrack yourself, fully synthesized in code. No",
+   "complete": false,
+   "prompt": "Make a cinematic 2-minute video on the history of artificial intelligence, titled \"Building the Brain: A History of Artificial Intelligence.\" Make it epic and emotional, like a documentary trailer. Go all out.\n\nCompose the soundtrack yourself, fully synthesized in code. No samples, no audio files, no VST instruments. Cut the visuals to the music.\n\n1920x1080, 60fps. No downloaded images or footage, every frame generated in code. Render the final video with the music mixed in as an MP4 and save it [here] (your preferred file location).",
+   "text": {
+    "en": {
+     "title": "2-minute code-synthesized AI history trailer",
+     "summary": "120-second 60fps documentary trailer on AI history with every frame drawn in code and an original soundtrack synthesized without audio files.",
+     "tags": [
+      "120s",
+      "60fps",
+      "Synth audio"
+     ]
+    },
+    "zh": {
+     "title": "纯代码音画合成 2 分钟《AI 简史》预告片",
+     "summary": "120 秒 60 帧纪录片预告片质感短片，全片无任何外部音视频素材，连史诗配乐也用代码纯数学合成并与画面卡点混音。",
+     "tags": [
+      "120秒",
+      "60fps",
+      "纯代码配乐"
+     ]
+    },
+    "zh-TW": {
+     "title": "純程式碼音畫合成 2 分鐘《AI 簡史》預告片",
+     "summary": "120 秒 60 幀紀錄片預告片質感短片，全片無任何外部音視訊素材，連史詩配樂也用程式碼純數學合成並與畫面卡點混音。",
+     "tags": [
+      "120秒",
+      "60fps",
+      "純程式碼配樂"
+     ]
+    },
+    "ko": {
+     "title": "100% 코드 합성 2분 AI 역사 다큐 예고편",
+     "summary": "샘플이나 외부 이미지 없이 모든 프레임과 웅장한 사운드트랙을 코드로 합성해 60fps로 엮은 120초 AI 역사 다큐.",
+     "tags": [
+      "120초",
+      "60fps",
+      "코드 합성음"
+     ]
+    },
+    "ja": {
+     "title": "音も画も完全コード生成の2分『AIの歴史』",
+     "summary": "外部画像も音声素材も一切使わず、全フレームと劇伴シンセ楽曲までコードで合成し60fpsで描く120秒ドキュメンタリー予告。",
+     "tags": [
+      "120秒",
+      "60fps",
+      "コード合成音源"
+     ]
+    }
+   }
+  },
+  {
+   "id": "3d-blender-22",
+   "category": "3d-blender",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "3d-blender-22.mp4"
+    ],
+    "poster": "3d-blender-22.webp",
+    "width": 1280,
+    "height": 720
+   },
+   "seconds": 36,
+   "ratio": "16:9",
+   "author": {
+    "name": "blitast_studio",
+    "url": "https://x.com/blitast_studio"
+   },
+   "sourceUrl": "https://x.com/blitast_studio/status/2104003920251257328",
+   "needsReference": false,
+   "preview": "A black cat's night stroll along a moonlit canal 🐈‍⬛🌙\n\nCatWalk — a one-button 3D browser game.\nZero image or audio files: the town, the cat's animation and the jazz are all generated in code. The whole game is ~200KB.\n\nClaude Opus 5.5\n\n▶",
+   "complete": true,
+   "prompt": "A black cat's night stroll along a moonlit canal 🐈‍⬛🌙\n\nCatWalk — a one-button 3D browser game.\nZero image or audio files: the town, the cat's animation and the jazz are all generated in code. The whole game is ~200KB.\n\nClaude Opus 5.5\n\n▶",
+   "text": {
+    "en": {
+     "title": "CatWalk 200KB Three.js moonlit canal game",
+     "summary": "36-second showcase of CatWalk, a ~200KB one-button 3D browser game generating a moonlit canal town, cat walk cycle, and jazz in code.",
+     "tags": [
+      "36s",
+      "Three.js",
+      "Procedural jazz"
+     ]
+    },
+    "zh": {
+     "title": "200KB 纯代码月夜运河黑猫漫步 3D 游戏",
+     "summary": "36 秒单键 3D 网页小游戏 CatWalk 实机演示，整套仅约 200KB，小镇建筑、黑猫步态动画与爵士配乐全由代码生成。",
+     "tags": [
+      "36秒",
+      "Three.js",
+      "代码爵士乐"
+     ]
+    },
+    "zh-TW": {
+     "title": "200KB 純程式碼月夜運河黑貓漫步 3D 遊戲",
+     "summary": "36 秒單鍵 3D 網頁小遊戲 CatWalk 實機展示，整套僅約 200KB，小鎮建築、黑貓步態動畫與爵士配樂全由程式碼生成。",
+     "tags": [
+      "36秒",
+      "Three.js",
+      "程式碼爵士樂"
+     ]
+    },
+    "ko": {
+     "title": "200KB 달빛 운하 검은 고양이 3D 게임 CatWalk",
+     "summary": "이미지·음원 파일 없이 마을과 고양이 애니메이션, 재즈 음악까지 약 200KB 코드로 구현한 36초 원버튼 3D 웹게임.",
+     "tags": [
+      "36초",
+      "Three.js",
+      "코드 재즈"
+     ]
+    },
+    "ja": {
+     "title": "200KBコード生成の月夜運河ゲーム『CatWalk』",
+     "summary": "画像も音源もゼロで街並み・黒猫の歩行・ジャズ演奏まで約200KBのコードに収めたワンボタン3Dゲームの36秒映像。",
+     "tags": [
+      "36秒",
+      "Three.js",
+      "コード生成ジャズ"
+     ]
+    }
+   }
+  },
+  {
+   "id": "product-launch-32",
+   "category": "product-launch",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "product-launch-32.mp4"
+    ],
+    "poster": "product-launch-32.webp",
+    "width": 1280,
+    "height": 720
+   },
+   "seconds": 81,
+   "ratio": "16:9",
+   "author": {
+    "name": "VisheshBaghell",
+    "url": "https://x.com/VisheshBaghell"
+   },
+   "sourceUrl": "https://x.com/VisheshBaghell/status/2103772327146119508",
+   "needsReference": false,
+   "preview": "build me a product demo for my site using /brag skill. make sure to emphasize on all features",
+   "complete": true,
+   "prompt": "build me a product demo for my site using /brag skill. make sure to emphasize on all features",
+   "text": {
+    "en": {
+     "title": "81s feature-led site demo via /brag skill",
+     "summary": "81-second product demo created in under an hour with the /brag skill to spotlight every workflow metric and feature cleanly.",
+     "tags": [
+      "81s",
+      "Product demo",
+      "Feature tour"
+     ]
+    },
+    "zh": {
+     "title": "借助 /brag 技能生成的 81 秒全功能演示片",
+     "summary": "81 秒产品功能全景短片，一小时内借助 /brag 技能完成，清晰突出未开票工单自动核对等核心指标与亮点。",
+     "tags": [
+      "81秒",
+      "产品演示",
+      "功能全览"
+     ]
+    },
+    "zh-TW": {
+     "title": "藉助 /brag 技能生成的 81 秒全功能展示片",
+     "summary": "81 秒產品功能全景短片，一小時內藉助 /brag 技能完成，清晰突出未開票工單自動核對等核心指標與亮點。",
+     "tags": [
+      "81秒",
+      "產品展示",
+      "功能全覽"
+     ]
+    },
+    "ko": {
+     "title": "/brag 스킬로 1시간 만에 뽑은 81초 제품 데모",
+     "summary": "/brag 스킬을 활용해 사이트의 모든 핵심 기능과 수치 성과를 깔끔하게 강조한 81초 제품 데모 영상.",
+     "tags": [
+      "81초",
+      "제품 데모",
+      "기능 소개"
+     ]
+    },
+    "ja": {
+     "title": "/bragスキルで1時間以内に作った81秒デモ",
+     "summary": "/bragスキルを使い、サイトの全機能と数値実績を漏れなく際立たせる構成で仕上げた81秒の製品デモ映像。",
+     "tags": [
+      "81秒",
+      "製品デモ",
+      "機能紹介"
+     ]
+    }
+   }
+  },
+  {
+   "id": "motion-graphics-32",
+   "category": "motion-graphics",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "motion-graphics-32.mp4"
+    ],
+    "poster": "motion-graphics-32.webp",
+    "width": 1024,
+    "height": 1280
+   },
+   "seconds": 44,
+   "ratio": "4:5",
+   "author": {
+    "name": "marklaunches",
+    "url": "https://x.com/marklaunches"
+   },
+   "sourceUrl": "https://x.com/marklaunches/status/2103811146411041046",
+   "needsReference": false,
+   "preview": "build me an incredible video for my app. make it emotional.",
+   "complete": true,
+   "prompt": "build me an incredible video for my app. make it emotional.",
+   "text": {
+    "en": {
+     "title": "Emotional 4:5 app launch story",
+     "summary": "44-second 4:5 app promo driven by a minimalist emotional prompt rather than a rigid shot-by-shot feature checklist.",
+     "tags": [
+      "44s",
+      "4:5 portrait",
+      "Emotional"
+     ]
+    },
+    "zh": {
+     "title": "4:5 情感共鸣向 App 宣传短片",
+     "summary": "44 秒 4:5 竖版应用宣传片，仅一句“为我的 App 做一条打动人心的视频”，引导模型优先编排情绪叙事与节奏。",
+     "tags": [
+      "44秒",
+      "4:5画幅",
+      "情感叙事"
+     ]
+    },
+    "zh-TW": {
+     "title": "4:5 情感共鳴向 App 宣傳短片",
+     "summary": "44 秒 4:5 直式應用宣傳片，僅一句「為我的 App 做支打動人心的影片」，引導模型優先編排情緒敘事與節奏。",
+     "tags": [
+      "44秒",
+      "4:5畫幅",
+      "情感敘事"
+     ]
+    },
+    "ko": {
+     "title": "감성 서사 중심 4:5 앱 프로모션 영상",
+     "summary": "기능 나열 대신 감정에 초점을 맞춘 짧은 한 줄 지시로 완성한 44초 4:5 세로형 앱 소개 영상.",
+     "tags": [
+      "44초",
+      "4:5 비율",
+      "감성 연출"
+     ]
+    },
+    "ja": {
+     "title": "エモーショナルな4:5アプリ紹介ムービー",
+     "summary": "機能列挙ではなく「感情に響くものに」という短い指示から、物語性ある演出を引き出した44秒の4:5縦長動画。",
+     "tags": [
+      "44秒",
+      "4:5縦長",
+      "エモーショナル"
+     ]
+    }
+   }
+  },
+  {
+   "id": "product-launch-33",
+   "category": "product-launch",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "product-launch-33.mp4"
+    ],
+    "poster": "product-launch-33.webp",
+    "width": 1280,
+    "height": 1280
+   },
+   "seconds": 16,
+   "ratio": "1:1",
+   "author": {
+    "name": "listudio",
+    "url": "https://x.com/listudio"
+   },
+   "sourceUrl": "https://x.com/listudio/status/2104162483888062945",
+   "needsReference": false,
+   "preview": "Ask me for: the task the AI agent completes for the user (default: plan + book a 3-day Kyoto trip), the palette (default: warm-gray canvas #E6E3DE, pure black/white UI, the orb is the only colored thing — pearl iridescent blue → violet → peach), and a royalty-free song around",
+   "complete": false,
+   "prompt": "Ask me for: the task the AI agent completes for the user (default: plan + book a 3-day Kyoto trip), the palette (default: warm-gray canvas #E6E3DE, pure black/white UI, the orb is the only colored thing — pearl iridescent blue → violet → peach), and a royalty-free song around 120 BPM (search Mixkit yourself, measure BPM with numpy, show me 3 candidates with preview links before downloading the full track). Use AskUserQuestion, max 4 questions per round, recommended option first. Dribbble-level UI concept motion for an AI chat agent tool. One white shape, never cut: every state is the same element morphing its size, radius and color while its content swaps with a short blur. The star is a GLSL \"AI orb\" (fluid, breathing, iridescent blob — like the ChatGPT / Siri voice orb) that lives OUTSIDE the shape as a continuity element and changes role through the film: idle hero → reacts to voice while listening → shrinks into the input bar as an avatar → swirls faster while thinking → avatar on the answer → blooms when the task completes → back to idle. A cursor drives every change with real clicks and drags. One clean UI font (Geist). Springs everywhere, a tiny overshoot at most. The camera zooms so each state fills ~60–75% of the frame. The orb pulses subtly on every beat. The last frame is the first frame, so it loops. Banned: bouncy easing, particle bursts, glows or gradients on UI chrome (the orb is content, not chrome), mismatched icon strokes, dead time, anything that looks like a template. 120 BPM, 8 bars = 32 beats = 16s, something happens on every beat (beat n at (n-1)*0.5s): Bar 1: orb idle, cursor approaches | click orb → shape stretches into a \"LISTENING\" pill, orb moves to its left and wobbles with a syllable envelope | live transcript types \"Plan 3 days in Kyoto\" | \"…under 1,500, the value rolls live | drag past the 1,248 \"cheapest plan\" Bar 6: slider → black swipe-to-confirm \"Book trip · $1,248\" | grab the knob, drag right | past the end → rubber band | release → snaps to the end, arrow becomes a spinner Bar 7: → toast \"Trip booked\" | chips \"Flights ✓\" \"Ryokan ✓\" pop in | orb blooms (color + scale) | toast collapses toward the orb Bar 8: shape fades, orb grows back to hero size | settles | breathes on the beat, cursor drifts out | back to idle (loop) 1. One self-contained HTML file, square 1440x1440, fonts and audio-free assets inlined as data URIs. Every style is computed from time inside a pure `seek(t)`: no CSS transitions, no timers, no state carried between frames, never create tracks inside seek. 2. Springs are closed-form step responses. A value that changes target many times is the sum of one spring per change; to loop, take the LAST target as the start value and also add the spring tails of the previous two cycles (t + L, t + 2L) so position AND velocity match at the seam. Damping ratio ≥ 0.72. 3. Content layers have their own enter/exit windows: exit lands exactly on the beat, enter starts ~80ms later (opacity + ~12px screen blur + 0.965→1 scale), or text overlaps. 4. Drags are direct manipulation: while held, the value = start + (cursorX − cursorX at press); past a limit apply rubber(over, R) = R·(1 − e^(−over/R)); on release a free spring runs from the release position AND velocity to the snap target. Cursor waypoints are [departure time, x, y] on a spring; the final waypoint equals the first so the cursor's position and speed are continuous across the loop. 5. The orb: WebGL fragment shader drawn on an OFFSCREEN 640×640 canvas, then synchronously drawImage'd into a visible 2D canvas inside seek (screenshotting the WebGL canvas directly is unreliable headless). Time must be periodic: uniforms (cos, sin)(2π·k·t/L) with integer k (e.g. k=2 and k=5), never raw t. Silhouette radius = 0.74 + amp·noise(direction·1.4 + T) sampled on the unit direction vector (no center seam); surface = low-frequency domain-warped 3D noise on the sphere normal → large smooth color bands; 16% pearl white, a bright inner core, a small sharp specular (pow 70), a pale lilac fresnel rim; darker lower half for volume; soft elliptical shadow under the idle orb. Uniforms: amp (idle 0.08, + syllable envelope while listening, + a bit while thinking), think (stronger/faster warp), bloom (completion color burst). Keep ≤5 noise calls per pixel. 6. Audio: analyze the song with numpy (spectral-flux onset, phase-locked BPM, downbeat by kick + chroma change, per-bar RMS). Start on the downbeat of a full-energy 8-bar phrase so the audio loop lands on a phrase boundary. Large analysis windows estimate beats ~15–25ms early: re-measure the cut with a 256-sample window and shift the start until the median residual is < 2ms. Crossfade the last 60ms with the 60ms before the start. Synthesize UI sounds with numpy (click, send swoosh, grab/drop, tick, success, chime) and place each by its MEASURED PEAK on the event time; multi-note sounds keep the first note loudest. 7. Render with Playwright Chromium: 4 subframes per frame spread over half a frame (180° shutter, centered on the frame time), 16 parallel workers. After each seek, await two requestAnimationFrames before the screenshot; do NOT use screenshot(animations='disabled'). Because the scene uses WebGL, launch with --use-gl=angle --use-angle=swiftshader --enable-unsafe-swiftshader --disable-gpu-watchdog (the default SwiftShader-Vulkan path loses the WebGL context most of the time). Convert any RGBA screenshot to RGB. 8. Encode with ffmpeg: -reinit_filter 0, tmix=frames=4 then select every 4th frame, 60fps, libx264 -crf 10 -x264-params aq-mode=3, AAC 256k, -t exactly the duration. Verify which subframes tmix actually averages on your ffmpeg version before choosing the select offset. Also make a crf 20 share version and a 3× looped copy. 9. Before the full render: render one frame on each beat and one 0.3s after it, tile them into contact sheets, and fix anything off the grid, cramped, clipped, unreadable, or with the orb missing. Then spot-check transition frames at full resolution. 10. Verify and report: t=0 and t=L screenshots are pixel-identical; frame count = 960 and video/audio are exactly 16.000s; seam frame-diff is the same order as its neighbors; no RGBA subframes; beat offset of the final audio < 10ms; sample the idle frames to confirm the orb is present in every one. - smoothstep(e0, e1, x) with e0 > e1 is undefined in GLSL — SwiftShader returns 0 and the orb vanishes. Always write 1.0 - smoothstep(lo, hi, x). - A heavy shader on software GL triggers the GPU watchdog (CONTEXT_LOST_WEBGL): keep the canvas at 640² and the noise count low; listen for console context-loss messages in every test. - Never put will-change on anything the camera scales, or text renders blurry. - Followers (the orb, avatars) use a slightly slower spring than the shape so they never get clipped by its edge. - Layer order: anything with a background plate goes BEFORE the text/icons that sit on it. - Don't override a centering translate() with an animated transform — wrap it in a layer instead. - ffmpeg -shortest can drop the last frame; set -t explicitly. - Make the last frame identical to the first, cursor position and speed included, or the loop stutters. Ask me for the inputs, prototype the orb shader alone first (render t=0, t=4, t=8 and prove t=0 == t=16 pixel-for-pixel, with no context loss across 8 fresh page loads), then show me the state list on the 8-bar beat grid as a table and wait for my OK before writing the full scene.",
+   "text": {
+    "en": {
+     "title": "120 BPM GLSL AI orb morphing UI concept",
+     "summary": "16-second Dribbble-grade loop where a cursor and GLSL iridescent voice orb drive one continuous white pill morphing across every beat.",
+     "tags": [
+      "16s",
+      "GLSL shader",
+      "120 BPM"
+     ]
+    },
+    "zh": {
+     "title": "120 BPM GLSL 炫彩 AI 光球 UI 动效",
+     "summary": "16 秒 1:1 Dribbble 级交互概念片，以珠光渐变 GLSL 语音光球与真实光标点击驱动单个白色容器踩点连续变形并首尾循环。",
+     "tags": [
+      "16秒",
+      "GLSL着色器",
+      "120 BPM"
+     ]
+    },
+    "zh-TW": {
+     "title": "120 BPM GLSL 炫彩 AI 光球 UI 動態",
+     "summary": "16 秒 1:1 Dribbble 級互動概念片，以珠光漸層 GLSL 語音光球與真實游標點擊驅動單一白色容器踩點連續變形並首尾循環。",
+     "tags": [
+      "16秒",
+      "GLSL著色器",
+      "120 BPM"
+     ]
+    },
+    "ko": {
+     "title": "120 BPM GLSL AI 오브 UI 모핑 컨셉",
+     "summary": "진줏빛 GLSL 음성 오브와 커서 클릭이 하나의 흰색 UI 형태를 120 BPM 비트에 맞춰 끊임없이 변형시키는 16초 루프.",
+     "tags": [
+      "16초",
+      "GLSL 셰이더",
+      "120 BPM"
+     ]
+    },
+    "ja": {
+     "title": "120 BPM GLSLオーブ駆動のUIコンセプト映像",
+     "summary": "真珠色のGLSL音声オーブとカーソル操作に連動し、単一の白いUIが120 BPMで変形し続けてループする16秒映像。",
+     "tags": [
+      "16秒",
+      "GLSLシェーダー",
+      "120 BPM"
+     ]
+    }
+   }
+  },
+  {
+   "id": "explainer-27",
+   "category": "explainer",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "explainer-27.mp4"
+    ],
+    "poster": "explainer-27.webp",
+    "width": 1280,
+    "height": 720
+   },
+   "seconds": 54,
+   "ratio": "16:9",
+   "author": {
+    "name": "AmitSingha89",
+    "url": "https://x.com/AmitSingha89"
+   },
+   "sourceUrl": "https://x.com/AmitSingha89/status/2103737604277780553",
+   "needsReference": false,
+   "preview": "Make a professional explainer video for https://anuprerna.com for a first-time visitor.",
+   "complete": true,
+   "prompt": "Make a professional explainer video for https://anuprerna.com for a first-time visitor.",
+   "text": {
+    "en": {
+     "title": "One-shot first-visitor site explainer",
+     "summary": "54-second unedited explainer video generated in one shot to introduce Anuprerna cleanly to first-time website visitors.",
+     "tags": [
+      "54s",
+      "Explainer",
+      "One-shot"
+     ]
+    },
+    "zh": {
+     "title": "面向首访用户的 54 秒网站解说短片",
+     "summary": "54 秒零后期直出企业介绍短片，针对首次访问 anuprerna.com 的访客自动提炼业务卖点并完成专业动效编排。",
+     "tags": [
+      "54秒",
+      "企业解说",
+      "零剪辑直出"
+     ]
+    },
+    "zh-TW": {
+     "title": "面向首訪用戶的 54 秒網站解說短片",
+     "summary": "54 秒零後期直出企業介紹短片，針對首次造訪 anuprerna.com 的訪客自動提煉業務賣點並完成專業動態編排。",
+     "tags": [
+      "54秒",
+      "企業解說",
+      "零剪輯直出"
+     ]
+    },
+    "ko": {
+     "title": "첫 방문자를 위한 54초 원샷 웹사이트 설명 영상",
+     "summary": "추가 편집 없이 단 한 번의 생성으로 anuprerna.com 첫 방문자에게 비즈니스를 명쾌하게 소개하는 54초 설명 영상.",
+     "tags": [
+      "54초",
+      "설명 영상",
+      "원샷 생성"
+     ]
+    },
+    "ja": {
+     "title": "初訪問者向け54秒ワンショット企業解説動画",
+     "summary": "編集なしで一発生成し、anuprerna.comの初訪問者向けに事業内容をわかりやすく伝える54秒のプロ仕様解説動画。",
+     "tags": [
+      "54秒",
+      "解説動画",
+      "ワンショット"
      ]
     }
    }
