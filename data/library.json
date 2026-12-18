@@ -16,7 +16,7 @@
    "3d-blender",
    "video-editing"
   ],
-  "updatedAt": "2026-12-09",
+  "updatedAt": "2026-12-19",
   "cover": "/imgs/prompts/claude-opus-5-5-video-prompts.jpg"
  },
  "featured": [
@@ -10900,6 +10900,207 @@
       "타워디펜스",
       "단일HTML",
       "웹게임"
+     ]
+    }
+   }
+  },
+  {
+   "id": "motion-graphics-46",
+   "category": "motion-graphics",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "motion-graphics-46.mp4"
+    ],
+    "poster": "motion-graphics-46.webp",
+    "width": 1280,
+    "height": 720
+   },
+   "seconds": 74,
+   "ratio": "16:9",
+   "author": {
+    "name": "MengTo",
+    "url": "https://x.com/MengTo"
+   },
+   "sourceUrl": "https://x.com/MengTo/status/2129965741890003133",
+   "needsReference": false,
+   "preview": "Find a weather API on Monid for Singapore and put it on my living-room TV.",
+   "complete": true,
+   "prompt": "Find a weather API on Monid for Singapore and put it on my living-room TV.",
+   "text": {
+    "en": {
+     "title": "Singapore Weather Dashboard for Living-Room TV",
+     "summary": "Finds a Singapore weather API on Monid and builds an animated full-screen weather display tailored for a living-room TV.",
+     "tags": [
+      "Weather UI",
+      "TV Display",
+      "API Integration",
+      "Motion Graphics"
+     ]
+    },
+    "zh": {
+     "title": "新加坡天气客厅电视动效看板",
+     "summary": "在 Monid 查找新加坡天气 API，并将其打造成适配客厅电视大屏的动态天气展示界面。",
+     "tags": [
+      "天气界面",
+      "电视大屏",
+      "API调用",
+      "动态图形"
+     ]
+    },
+    "zh-TW": {
+     "title": "新加坡天氣客廳電視動效看板",
+     "summary": "在 Monid 尋找新加坡天氣 API，並打造成適配客廳電視大螢幕的動態天氣展示介面。",
+     "tags": [
+      "天氣介面",
+      "電視大螢幕",
+      "API串接",
+      "動態圖像"
+     ]
+    },
+    "ko": {
+     "title": "거실 TV용 싱가포르 날씨 대시보드",
+     "summary": "Monid에서 싱가포르 날씨 API를 찾아 거실 TV 화면에 최적화된 모션 날씨 디스플레이를 구현합니다.",
+     "tags": [
+      "날씨 UI",
+      "TV 화면",
+      "API 연동",
+      "모션 그래픽"
+     ]
+    }
+   }
+  },
+  {
+   "id": "motion-graphics-48",
+   "category": "motion-graphics",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "motion-graphics-48.mp4"
+    ],
+    "poster": "motion-graphics-48.webp",
+    "width": 1280,
+    "height": 720
+   },
+   "seconds": 116,
+   "ratio": "16:9",
+   "author": {
+    "name": "gengdaJ",
+    "url": "https://x.com/gengdaJ"
+   },
+   "sourceUrl": "https://x.com/gengdaJ/status/2131611509314752754",
+   "needsReference": false,
+   "preview": "你帮我重新剪辑一下我的monid那个视频，调用screen studio，发挥世界上最顶级剪辑师的审美，以及整个运镜，以及外部素材的抓取，以及必需素材的制作。你可以向所有世界上最顶级的自媒体学习。",
+   "complete": true,
+   "prompt": "你帮我重新剪辑一下我的monid那个视频，调用screen studio，发挥世界上最顶级剪辑师的审美，以及整个运镜，以及外部素材的抓取，以及必需素材的制作。你可以向所有世界上最顶级的自媒体学习。",
+   "text": {
+    "en": {
+     "title": "Pro Creator Video Re-Edit with Screen Studio",
+     "summary": "Re-edits a product demo video via Screen Studio with top-tier pacing, dynamic camera zooms, external asset sourcing, and custom visuals.",
+     "tags": [
+      "Video Editing",
+      "Screen Studio",
+      "Camera Motion",
+      "Creator Style"
+     ]
+    },
+    "zh": {
+     "title": "Screen Studio 顶级自媒体风重剪",
+     "summary": "调用 Screen Studio 按顶级剪辑审美重新剪辑视频，统筹运镜节奏、外部素材抓取与定制视觉制作。",
+     "tags": [
+      "视频剪辑",
+      "Screen Studio",
+      "运镜设计",
+      "自媒体风格"
+     ]
+    },
+    "zh-TW": {
+     "title": "Screen Studio 頂級自媒體風重剪",
+     "summary": "呼叫 Screen Studio 依頂級剪輯審美重新剪輯影片，統籌運鏡節奏、外部素材擷取與客製視覺製作。",
+     "tags": [
+      "影片剪輯",
+      "Screen Studio",
+      "運鏡設計",
+      "自媒體風格"
+     ]
+    },
+    "ko": {
+     "title": "Screen Studio 프로 크리에이터 재편집",
+     "summary": "Screen Studio를 활용해 최고 수준의 편집 미감과 카메라 워킹, 외부 소스 수집 및 맞춤 에셋 제작으로 영상을 재편집합니다.",
+     "tags": [
+      "영상 편집",
+      "Screen Studio",
+      "카메라 워킹",
+      "크리에이터"
+     ]
+    }
+   }
+  },
+  {
+   "id": "motion-graphics-53",
+   "category": "motion-graphics",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "motion-graphics-53.mp4"
+    ],
+    "poster": "motion-graphics-53.webp",
+    "width": 1280,
+    "height": 720
+   },
+   "seconds": 39,
+   "ratio": "16:9",
+   "author": {
+    "name": "rewind02",
+    "url": "https://x.com/rewind02"
+   },
+   "sourceUrl": "https://x.com/rewind02/status/2128818942177120469",
+   "needsReference": false,
+   "preview": "plan a route: farm > river and viaduct > hills > seaside town, one loop of track",
+   "complete": true,
+   "prompt": "plan a route: farm > river and viaduct > hills > seaside town, one loop of track",
+   "text": {
+    "en": {
+     "title": "Scenic Miniature Railway Loop Route",
+     "summary": "Plans and animates a continuous looping railway track winding through a farm, river viaduct, rolling hills, and a seaside town.",
+     "tags": [
+      "Railway Loop",
+      "3D Scene",
+      "Route Design",
+      "Miniature"
+     ]
+    },
+    "zh": {
+     "title": "田园至海滨环形铁道动效路线",
+     "summary": "规划并生成一条串联农场、河流高架桥、丘陵与海滨小镇的闭合环形铁道动态场景。",
+     "tags": [
+      "环形铁道",
+      "3D场景",
+      "路线规划",
+      "微缩景观"
+     ]
+    },
+    "zh-TW": {
+     "title": "田園至海濱環形鐵道動效路線",
+     "summary": "規劃並生成一條串聯農場、河流高架橋、丘陵與海濱小鎮的閉合環形鐵道動態場景。",
+     "tags": [
+      "環形鐵道",
+      "3D場景",
+      "路線規劃",
+      "微縮景觀"
+     ]
+    },
+    "ko": {
+     "title": "농장·해변 순환 철도 루프 시퀀스",
+     "summary": "농장, 강과 고가교, 언덕, 바닷가 마을을 하나의 순환 선로로 잇는 입체 철도 애니메이션 경로를 구성합니다.",
+     "tags": [
+      "순환 철도",
+      "3D 씬",
+      "경로 설계",
+      "미니어처"
      ]
     }
    }

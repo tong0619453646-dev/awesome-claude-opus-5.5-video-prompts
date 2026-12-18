@@ -3,7 +3,7 @@
 <a href="https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-claude-opus-5.5-video-prompts"><img src="assets/banner.jpg" alt="Awesome Claude Opus 5.5 影片提示詞" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-161_cases-111111)](README_zh-TW.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-164_cases-111111)](README_zh-TW.md#menu)
 [![Try Claude Opus 5.5 on APIKO](https://img.shields.io/badge/Try_Claude_Opus_5.5-on_APIKO-4F46E5)](https://apiko.app/zh-tw/models/claude-opus-5-5?utm_source=github&utm_medium=badge&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=model_try)
 [![Claude Opus 5.5 API docs](https://img.shields.io/badge/Claude_Opus_5.5-API_docs-111111)](https://apiko.app/zh-tw/docs/api-manual/text-series/claude?utm_source=github&utm_medium=badge&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=docs)
 
@@ -19,7 +19,7 @@
 <a id="introduction"></a>
 ## 🌟 簡介
 
-**Claude Opus 5.5 影片提示詞：161 條用程式碼做影片的提示詞與做法，從單一 HTML 到 Remotion、Blender。**
+**Claude Opus 5.5 影片提示詞：164 條用程式碼做影片的提示詞與做法，從單一 HTML 到 Remotion、Blender。**
 
 Claude Opus 5.5 影片提示詞讓模型寫程式碼，影片由程式碼在你的電腦上算圖而成。可以直接複製提示詞，也可以看創作者怎麼做。 所有成品影片都能在 GitHub 頁面上直接播放。
 
@@ -77,7 +77,7 @@ Claude 輸出的是程式碼而不是影片：你執行程式碼，算圖器擷�
 <a id="menu"></a>
 ## 📑 目錄
 
-- [✨ 動態圖像](#motion-graphics) (33)
+- [✨ 動態圖像](#motion-graphics) (36)
   - [一句話做 15 秒動態設計作品集](#motion-graphics-01)
   - [逐項點名技法的作品集需求](#motion-graphics-02)
   - [一個圖形連變十幾種 UI 狀態](#motion-graphics-03)
@@ -111,6 +111,9 @@ Claude 輸出的是程式碼而不是影片：你執行程式碼，算圖器擷�
   - [4:5 情感共鳴向 App 宣傳短片](#motion-graphics-32)
   - [紫色天空下的發光外星地貌](#motion-graphics-41)
   - [單檔 HTML 十波次塔防網頁遊戲](#motion-graphics-44)
+  - [新加坡天氣客廳電視動效看板](#motion-graphics-46)
+  - [Screen Studio 頂級自媒體風重剪](#motion-graphics-48)
+  - [田園至海濱環形鐵道動效路線](#motion-graphics-53)
 - [🚀 產品發表](#product-launch) (33)
   - [一句話生成推論新創的發表影片](#product-launch-01)
   - [HyperFrames 三步驟做宣傳片](#product-launch-02)
@@ -252,7 +255,7 @@ Claude 輸出的是程式碼而不是影片：你執行程式碼，算圖器擷�
 <a id="motion-graphics"></a>
 ## ✨ 動態圖像
 
-> 作品集、UI 變形與發表片，用 HTML、Canvas 與著色器逐格畫出來。 · 33 則
+> 作品集、UI 變形與發表片，用 HTML、Canvas 與著色器逐格畫出來。 · 36 則
 
 <a id="motion-graphics-01"></a>
 ### 1. 一句話做 15 秒動態設計作品集
@@ -968,13 +971,58 @@ Make it look and feel polished: visual style is your choice, with animation and 
 Return only the complete HTML file.
 ```
 
+<a id="motion-graphics-46"></a>
+### 34. 新加坡天氣客廳電視動效看板
+
+作者 [@MengTo](https://x.com/MengTo) · 74 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=motion-graphics-46#motion-graphics-46)** · [原帖](https://x.com/MengTo/status/2129965741890003133)
+
+在 Monid 尋找新加坡天氣 API，並打造成適配客廳電視大螢幕的動態天氣展示介面。
+
+<a href="https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=motion-graphics-46#motion-graphics-46"><img src="https://media.apiko.app/prompts/claude-opus-5-5-video-prompts/motion-graphics-46.webp" width="560" alt="新加坡天氣客廳電視動效看板 – Claude Opus 5.5"></a>
+
+**提示詞:**
+
+```text
+Find a weather API on Monid for Singapore and put it on my living-room TV.
+```
+
+<a id="motion-graphics-48"></a>
+### 35. Screen Studio 頂級自媒體風重剪
+
+作者 [@gengdaJ](https://x.com/gengdaJ) · 116 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=motion-graphics-48#motion-graphics-48)** · [原帖](https://x.com/gengdaJ/status/2131611509314752754)
+
+呼叫 Screen Studio 依頂級剪輯審美重新剪輯影片，統籌運鏡節奏、外部素材擷取與客製視覺製作。
+
+<a href="https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=motion-graphics-48#motion-graphics-48"><img src="https://media.apiko.app/prompts/claude-opus-5-5-video-prompts/motion-graphics-48.webp" width="560" alt="Screen Studio 頂級自媒體風重剪 – Claude Opus 5.5"></a>
+
+**提示詞:**
+
+```text
+你帮我重新剪辑一下我的monid那个视频，调用screen studio，发挥世界上最顶级剪辑师的审美，以及整个运镜，以及外部素材的抓取，以及必需素材的制作。你可以向所有世界上最顶级的自媒体学习。
+```
+
+<a id="motion-graphics-53"></a>
+### 36. 田園至海濱環形鐵道動效路線
+
+作者 [@rewind02](https://x.com/rewind02) · 39 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=motion-graphics-53#motion-graphics-53)** · [原帖](https://x.com/rewind02/status/2128818942177120469)
+
+規劃並生成一條串聯農場、河流高架橋、丘陵與海濱小鎮的閉合環形鐵道動態場景。
+
+<a href="https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=motion-graphics-53#motion-graphics-53"><img src="https://media.apiko.app/prompts/claude-opus-5-5-video-prompts/motion-graphics-53.webp" width="560" alt="田園至海濱環形鐵道動效路線 – Claude Opus 5.5"></a>
+
+**提示詞:**
+
+```text
+plan a route: farm > river and viaduct > hills > seaside town, one loop of track
+```
+
 <a id="product-launch"></a>
 ## 🚀 產品發表
 
 > App 與產品的宣傳片、預告片，多半用 Remotion 或 HyperFrames 製作。 · 33 則
 
 <a id="product-launch-01"></a>
-### 34. 一句話生成推論新創的發表影片
+### 37. 一句話生成推論新創的發表影片
 
 作者 [@deedydas](https://x.com/deedydas) · 26 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=product-launch-01#product-launch-01)** · [原帖](https://x.com/deedydas/status/2102787937482252537)
 
@@ -989,7 +1037,7 @@ make a modern slick and punchy video for a modern startup that works on inferenc
 ```
 
 <a id="product-launch-02"></a>
-### 35. HyperFrames 三步驟做宣傳片
+### 38. HyperFrames 三步驟做宣傳片
 
 作者 [@thayto_dev](https://x.com/thayto_dev) · 15 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=product-launch-02#product-launch-02)** · [原帖](https://x.com/thayto_dev/status/2104200591278739735)
 
@@ -1004,7 +1052,7 @@ make a dynamic 15-second motion graphics video that shows what an incredible mot
 ```
 
 <a id="product-launch-03"></a>
-### 36. 可重複使用的 30 秒業務解說範本
+### 39. 可重複使用的 30 秒業務解說範本
 
 作者 [@alex_prompter](https://x.com/alex_prompter) · 35 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=product-launch-03#product-launch-03)** · [原帖](https://x.com/alex_prompter/status/2103499977632997524)
 
@@ -1019,7 +1067,7 @@ Adopt the role of an expert motion designer. Build a 30-second animated explaine
 ```
 
 <a id="product-launch-04"></a>
-### 37. 阿拉伯語直式程式家教 App 宣傳片
+### 40. 阿拉伯語直式程式家教 App 宣傳片
 
 作者 [@YarHmm](https://x.com/YarHmm) · 56 秒 · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=product-launch-04#product-launch-04)** · [原帖](https://x.com/YarHmm/status/2103505435802341449)
 
@@ -1032,7 +1080,7 @@ https://github.com/user-attachments/assets/ea43a1ca-aa74-4686-b704-5217af2e46fa
 作者用 Opus 5.5 的中高檔位聊了約一個半小時，用掉約五小時額度視窗的四分之一。預覽用 Remotion，配音用 Gemini 的語音合成模型，成品約 56 秒、1080x1920 直式。可改寫的起手句：「用 Remotion 幫我的 App 做一支 55 秒的直式宣傳片，1080x1920，配音腳本可以替換。」
 
 <a id="product-launch-05"></a>
-### 38. 從官網直接生成的 Kotlin 宣傳片
+### 41. 從官網直接生成的 Kotlin 宣傳片
 
 作者 [@JetBrains](https://x.com/jetbrains) · 35 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=product-launch-05#product-launch-05)** · [原帖](https://x.com/jetbrains/status/2102459650125754812)
 
@@ -1045,7 +1093,7 @@ https://github.com/user-attachments/assets/4384deb5-1edc-4ac4-872c-f446cbc2f0b9
 JetBrains 的工程師把 HyperFrames 技能交給 Claude Opus 5.5，再指向 kotlinlang.org，模型自行擷取素材，做出約 35 秒、2560x1440 的宣傳片。這則來自 JetBrains 官方帳號，適合當成展示，而非評測。可改寫的起手句：「用 HyperFrames 技能，為這個網址的產品做一支 35 秒宣傳片，文案與畫面取自網站。」
 
 <a id="product-launch-06"></a>
-### 39. 為自己設計的導軌外殼做宣傳動畫
+### 42. 為自己設計的導軌外殼做宣傳動畫
 
 作者 [@VectorCrossProd](https://x.com/VectorCrossProd) · 10 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=product-launch-06#product-launch-06)** · [原帖](https://x.com/VectorCrossProd/status/2104093497561436573)
 
@@ -1058,7 +1106,7 @@ https://github.com/user-attachments/assets/8a7f67f6-f39c-4d14-9868-fc5ac3b860d6
 作者先讓 Claude Code 為一塊現成的 PCB 設計可 3D 列印的外殼並輸出 STL，再請它替同一個零件做宣傳動畫。外殼、STL 與這段 10 秒、1920x1080 的影片都來自提示詞。可改寫的起手句：「再為這個外殼做一段 10 秒宣傳動畫，1920x1080，呈現它如何包住電路板。」
 
 <a id="product-launch-07"></a>
-### 40. Remotion 做 Notion 預告片
+### 43. Remotion 做 Notion 預告片
 
 作者 [@wustep](https://x.com/wustep) · 32 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=product-launch-07#product-launch-07)** · [原帖](https://x.com/wustep/status/2104610435571884086)
 
@@ -1071,7 +1119,7 @@ https://github.com/user-attachments/assets/16b5489f-039a-490f-9419-d1fbf53ae8a8
 一位 Notion 員工利用週末，以 Claude Opus 5.5（xhigh 檔位）搭配 Remotion 為新功能做預告片。作者表示改了 33 版才過關，用掉大量 API 額度，並公開了製作流程文件。成品約 32 秒、1920x1080。可改寫的起手句：「用 Remotion 為這個功能做一支 30 秒預告片，我會逐版審閱。」
 
 <a id="product-launch-08"></a>
-### 41. 20 分鐘做出的 App 發表影片
+### 44. 20 分鐘做出的 App 發表影片
 
 作者 [@Miguel07Code](https://x.com/Miguel07Code) · 58 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=product-launch-08#product-launch-08)** · [原帖](https://x.com/Miguel07Code/status/2102441708395041170)
 
@@ -1084,7 +1132,7 @@ https://github.com/user-attachments/assets/b7bff036-6b23-4ce6-8f8a-5cb2b04035d7
 作者表示 Claude Opus 5.5 用 HyperFrames 框架在 20 分鐘內一次做完 Shotbase 應用的發表影片，成品約 58 秒、1920x1080。這裡不收錄原始提示詞。可改寫的起手句：「用 HyperFrames 為我的 App 做一支 55 秒發表影片，功能清單與標語如下。」
 
 <a id="product-launch-09"></a>
-### 42. 兩則提示詞做出 Cosmos 宣傳片
+### 45. 兩則提示詞做出 Cosmos 宣傳片
 
 作者 [@kaolti](https://x.com/kaolti) · 40 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=product-launch-09#product-launch-09)** · [原帖](https://x.com/kaolti/status/2103481296018092204)
 
@@ -1097,7 +1145,7 @@ https://github.com/user-attachments/assets/c70459c7-be6a-44be-86a4-6e2e237eef9b
 作者在 HyperFrames 裡只用兩則提示詞、不附參考圖就做出這支宣傳片，約 40 秒、1920x1080。提示詞在原串文中，這裡不轉載。可改寫的起手句：「在 HyperFrames 裡為一款靈感板 App 做 40 秒宣傳片，先出概念與腳本，再做動畫。」
 
 <a id="product-launch-10"></a>
-### 43. 用動畫講清楚 UX 設計決策
+### 46. 用動畫講清楚 UX 設計決策
 
 作者 [@moguzbulbul](https://x.com/moguzbulbul) · 42 秒 · 4:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=product-launch-10#product-launch-10)** · [原帖](https://x.com/moguzbulbul/status/2104206095313215591)
 
@@ -1110,7 +1158,7 @@ https://github.com/user-attachments/assets/1a29ce3c-bf9d-4122-8e10-8c1af0d63734
 作者為了在面試中講清楚 UX 決策，請 Opus 5.5 做成動畫案例，並問大家想不想要他用的技能。成品約 42 秒、1600x1200。可改寫的起手句：「把這個 UX 案例做成 4:3 動畫：問題、三個設計決策的前後對照，以及結果。」
 
 <a id="product-launch-11"></a>
-### 44. 40 秒 Distilbook 作品集風產品宣傳片
+### 47. 40 秒 Distilbook 作品集風產品宣傳片
 
 作者 [@ajith_io](https://x.com/ajith_io) · 40 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=product-launch-11#product-launch-11)** · [原帖](https://x.com/ajith_io/status/2103469807375208546)
 
@@ -1125,7 +1173,7 @@ Research Distilbook.Make a dynamic 40-second motion graphics video on Distilbook
 ```
 
 <a id="product-launch-12"></a>
-### 45. 抓官網素材做 X 風格 SaaS 發表片
+### 48. 抓官網素材做 X 風格 SaaS 發表片
 
 作者 [@moritzkremb](https://x.com/moritzkremb) · 46 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=product-launch-12#product-launch-12)** · [原帖](https://x.com/moritzkremb/status/2103066071838466494)
 
@@ -1140,7 +1188,7 @@ I want you to create a highly professional SaaS product launch video. Go and fin
 ```
 
 <a id="product-launch-13"></a>
-### 46. 慢速聚合成型的 TypingMind Logo 揭示片
+### 49. 慢速聚合成型的 TypingMind Logo 揭示片
 
 作者 [@tdinh_me](https://x.com/tdinh_me) · 21 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=product-launch-13#product-launch-13)** · [原帖](https://x.com/tdinh_me/status/2103704250329301409)
 
@@ -1155,7 +1203,7 @@ Create an impressive motion design video of a slow-reveal transition that assemb
 ```
 
 <a id="product-launch-14"></a>
-### 47. 直接讀程式碼庫做的 Wrapscribe 發表片
+### 50. 直接讀程式碼庫做的 Wrapscribe 發表片
 
 作者 [@shribuilds](https://x.com/shribuilds) · 41 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=product-launch-14#product-launch-14)** · [原帖](https://x.com/shribuilds/status/2102827288190689364)
 
@@ -1170,7 +1218,7 @@ Make a modern slick and punchy video for wrapscribe, check the wholebase to lear
 ```
 
 <a id="product-launch-15"></a>
-### 48. Kody 30 秒宣傳片：自主調查並傳 Dropbox
+### 51. Kody 30 秒宣傳片：自主調查並傳 Dropbox
 
 作者 [@kentcdodds](https://x.com/kentcdodds) · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=product-launch-15#product-launch-15)** · [原帖](https://x.com/kentcdodds/status/2103638102333858193)
 
@@ -1187,7 +1235,7 @@ Start with research. You make all decisions. Feel free to make multiple videos. 
 ```
 
 <a id="product-launch-16"></a>
-### 49. 帶配樂的 Lightspark 直式社群宣傳片
+### 52. 帶配樂的 Lightspark 直式社群宣傳片
 
 作者 [@davidmarcus](https://x.com/davidmarcus) · 23 秒 · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=product-launch-16#product-launch-16)** · [原帖](https://x.com/davidmarcus/status/2103275618045686217)
 
@@ -1202,7 +1250,7 @@ make a punchy and modern short video for social that promotes @lightspark capabi
 ```
 
 <a id="product-launch-17"></a>
-### 50. 附官網連結的 Presentify 27 秒發表片
+### 53. 附官網連結的 Presentify 27 秒發表片
 
 作者 [@rampatra_](https://x.com/rampatra_) · 27 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=product-launch-17#product-launch-17)** · [原帖](https://x.com/rampatra_/status/2104134969622728835)
 
@@ -1219,7 +1267,7 @@ It should be a launch video for http://presentifyapp.com, app store link -
 ```
 
 <a id="product-launch-18"></a>
-### 51. XML 結構化範本：單圖形 120 BPM 連續變形
+### 54. XML 結構化範本：單圖形 120 BPM 連續變形
 
 作者 [@verbove](https://x.com/verbove) · 20 秒 · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=product-launch-18#product-launch-18)** · [原帖](https://x.com/verbove/status/2103483957266268381)
 
@@ -1298,7 +1346,7 @@ Export all aspect ratios in parallel
 ```
 
 <a id="product-launch-19"></a>
-### 52. 從 Git 分支取素材做 Lovelee 小豬情書預告
+### 55. 從 Git 分支取素材做 Lovelee 小豬情書預告
 
 作者 [@jackfriks](https://x.com/jackfriks) · 20 秒 · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=product-launch-19#product-launch-19)** · [原帖](https://x.com/jackfriks/status/2103132260589338762)
 
@@ -1313,7 +1361,7 @@ can you help me use the pig assets on new branch of lovelee to make a 9:16 short
 ```
 
 <a id="product-launch-20"></a>
-### 53. 從可愛角色一路形變到「地出」的意識流短片
+### 56. 從可愛角色一路形變到「地出」的意識流短片
 
 作者 [@leo_xiaolei](https://x.com/leo_xiaolei) · 28 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=product-launch-20#product-launch-20)** · [原帖](https://x.com/leo_xiaolei/status/2102724347446305104)
 
@@ -1640,7 +1688,7 @@ requestAnimationFrame
 ```
 
 <a id="product-launch-21"></a>
-### 54. 用個人 Logo 與 X 橫幅做 15 秒帳號宣傳片
+### 57. 用個人 Logo 與 X 橫幅做 15 秒帳號宣傳片
 
 作者 [@fire_ozgur](https://x.com/fire_ozgur) · 15 秒 · 4:5 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=product-launch-21#product-launch-21)** · [原帖](https://x.com/fire_ozgur/status/2103459971174130104)
 
@@ -1655,7 +1703,7 @@ Ne kadar iyi bir grafik tasarımcısı olduğunu bilmek istiyorum. Bana bunu kan
 ```
 
 <a id="product-launch-22"></a>
-### 55. MotionSites AI 里程碑宣傳片（月訪百萬）
+### 58. MotionSites AI 里程碑宣傳片（月訪百萬）
 
 作者 [@viktoroddy](https://x.com/viktoroddy) · 54 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=product-launch-22#product-launch-22)** · [原帖](https://x.com/viktoroddy/status/2103802280617402509)
 
@@ -1670,7 +1718,7 @@ Create a launch video for MotionSites AI, just hit 1 million monthly visitors af
 ```
 
 <a id="product-launch-23"></a>
-### 56. 60 幀無縫形變 2D 產品發表片
+### 59. 60 幀無縫形變 2D 產品發表片
 
 作者 [@twoclipping](https://x.com/twoclipping) · 15 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=product-launch-23#product-launch-23)** · [原帖](https://x.com/twoclipping/status/2104022075782332440)
 
@@ -1693,7 +1741,7 @@ Beats 0-6, ask: close on the glowing composer (about 3x zoom, a slow push). The 
 ```
 
 <a id="product-launch-24"></a>
-### 57. 一句話直出 4K 產品宣傳片 Stuff
+### 60. 一句話直出 4K 產品宣傳片 Stuff
 
 作者 [@austnstuff](https://x.com/austnstuff) · 15 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=product-launch-24#product-launch-24)** · [原帖](https://x.com/austnstuff/status/2104020914413441103)
 
@@ -1712,7 +1760,7 @@ this is one of those moments where the world will never be the same
 ```
 
 <a id="product-launch-25"></a>
-### 58. 檔案膠片與 3D 徽章混剪品牌短片
+### 61. 檔案膠片與 3D 徽章混剪品牌短片
 
 作者 [@notdwd](https://x.com/notdwd) · 55 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=product-launch-25#product-launch-25)** · [原帖](https://x.com/notdwd/status/2103995183255998633)
 
@@ -1732,7 +1780,7 @@ Banned: stock footage, dashboards, chat UIs, feature tours, cards without real p
 ```
 
 <a id="product-launch-26"></a>
-### 59. 20 秒快節奏品牌產品功能發表片
+### 62. 20 秒快節奏品牌產品功能發表片
 
 作者 [@RatheeJaisal](https://x.com/RatheeJaisal) · 20 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=product-launch-26#product-launch-26)** · [原帖](https://x.com/RatheeJaisal/status/2103774864742154698)
 
@@ -1747,7 +1795,7 @@ build me a beautiful launch video 20 seconds or under that shows all our key fea
 ```
 
 <a id="product-launch-27"></a>
-### 60. 開源瀏覽器技能 GitHub 封面宣傳片
+### 63. 開源瀏覽器技能 GitHub 封面宣傳片
 
 作者 [@hqmank](https://x.com/hqmank) · 23 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=product-launch-27#product-launch-27)** · [原帖](https://x.com/hqmank/status/2103831140033241156)
 
@@ -1762,7 +1810,7 @@ Make a dynamic 20-second motion graphics launch video for my open-source project
 ```
 
 <a id="product-launch-28"></a>
-### 61. 30 秒高完播率產品解說通用範本
+### 64. 30 秒高完播率產品解說通用範本
 
 作者 [@sudo_kiran](https://x.com/sudo_kiran) · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=product-launch-28#product-launch-28)** · [原帖](https://x.com/sudo_kiran/status/2103761658745335993)
 
@@ -1778,7 +1826,7 @@ create best motion graphics explainer of the (your product) with very good scrip
 ```
 
 <a id="product-launch-29"></a>
-### 62. 注入品牌規範的 Quetzal 新創宣傳片
+### 65. 注入品牌規範的 Quetzal 新創宣傳片
 
 作者 [@miskinho_](https://x.com/miskinho_) · 15 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=product-launch-29#product-launch-29)** · [原帖](https://x.com/miskinho_/status/2103847584531956105)
 
@@ -1807,7 +1855,7 @@ Sé que me he metido en un fregado gordo pero bueno creo que valdrá la pena y e
 ```
 
 <a id="product-launch-30"></a>
-### 63. 深度拆解互動網站的 76 秒 Remotion 展示
+### 66. 深度拆解互動網站的 76 秒 Remotion 展示
 
 作者 [@lester_tyy](https://x.com/lester_tyy) · 76 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=product-launch-30#product-launch-30)** · [原帖](https://x.com/lester_tyy/status/2103733819568480587)
 
@@ -1822,7 +1870,7 @@ Study how this https://experiments.cloudjoi.com works and use Remotion to make a
 ```
 
 <a id="product-launch-31"></a>
-### 64. 純程式碼音畫合成 2 分鐘《AI 簡史》預告片
+### 67. 純程式碼音畫合成 2 分鐘《AI 簡史》預告片
 
 作者 [@aimer17_x](https://x.com/aimer17_x) · 120 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=product-launch-31#product-launch-31)** · [原帖](https://x.com/aimer17_x/status/2104099543839343079)
 
@@ -1841,7 +1889,7 @@ Compose the soundtrack yourself, fully synthesized in code. No samples, no audio
 ```
 
 <a id="product-launch-32"></a>
-### 65. 藉助 /brag 技能生成的 81 秒全功能展示片
+### 68. 藉助 /brag 技能生成的 81 秒全功能展示片
 
 作者 [@VisheshBaghell](https://x.com/VisheshBaghell) · 81 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=product-launch-32#product-launch-32)** · [原帖](https://x.com/VisheshBaghell/status/2103772327146119508)
 
@@ -1856,7 +1904,7 @@ build me a product demo for my site using /brag skill. make sure to emphasize on
 ```
 
 <a id="product-launch-33"></a>
-### 66. 120 BPM GLSL 炫彩 AI 光球 UI 動態
+### 69. 120 BPM GLSL 炫彩 AI 光球 UI 動態
 
 作者 [@listudio](https://x.com/listudio) · 16 秒 · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=product-launch-33#product-launch-33)** · [原帖](https://x.com/listudio/status/2104162483888062945)
 
@@ -1876,7 +1924,7 @@ Ask me for: the task the AI agent completes for the user (default: plan + book a
 > 從 30 秒的食譜到 12 分鐘的講座，各種課程與科普解說。 · 25 則
 
 <a id="explainer-01"></a>
-### 67. Manim 導數課，edge-tts 配音
+### 70. Manim 導數課，edge-tts 配音
 
 作者 [@LinearUncle](https://x.com/LinearUncle) · 457 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=explainer-01#explainer-01)** · [原帖](https://x.com/LinearUncle/status/2103128559174971663)
 
@@ -1891,7 +1939,7 @@ https://github.com/user-attachments/assets/06ee4703-b1d8-4b89-9806-6ccfcc04e775
 ```
 
 <a id="explainer-02"></a>
-### 68. 12 分鐘講透 Transformer
+### 71. 12 分鐘講透 Transformer
 
 作者 [@dotey](https://x.com/dotey) · 732 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=explainer-02#explainer-02)** · [原帖](https://x.com/dotey/status/2103683057689522564)
 
@@ -1913,7 +1961,7 @@ https://github.com/user-attachments/assets/313fdcf3-12cc-4970-b641-6582f3e24cc1
 ```
 
 <a id="explainer-03"></a>
-### 69. 逐格算圖的中華文明史詩編年片
+### 72. 逐格算圖的中華文明史詩編年片
 
 作者 [@dotey](https://x.com/dotey) · 217 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=explainer-03#explainer-03)** · [原帖](https://x.com/dotey/status/2103964025683927166)
 
@@ -1933,7 +1981,7 @@ https://github.com/user-attachments/assets/9beec9a4-7735-4d36-9639-0bd007dfe4f0
 ```
 
 <a id="explainer-04"></a>
-### 70. 用九種截然不同的畫風講遞迴
+### 73. 用九種截然不同的畫風講遞迴
 
 作者 [@emollick](https://x.com/emollick) · 75 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=explainer-04#explainer-04)** · [原帖](https://x.com/emollick/status/2103688362960019567)
 
@@ -1948,7 +1996,7 @@ A video explaining recursion, where every explanation about recursion has a radi
 ```
 
 <a id="explainer-05"></a>
-### 71. 一張照片生成內格羅尼食譜動畫
+### 74. 一張照片生成內格羅尼食譜動畫
 
 作者 [@Ror_Fly](https://x.com/Ror_Fly) · 30 秒 · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=explainer-05#explainer-05)** · [原帖](https://x.com/Ror_Fly/status/2102853258582880547)
 
@@ -1963,7 +2011,7 @@ We're going to try a little test. Do you think you could render a recipe motion 
 ```
 
 <a id="explainer-06"></a>
-### 72. 可拆解的 Raptor 3 火箭引擎
+### 75. 可拆解的 Raptor 3 火箭引擎
 
 作者 [@konstantinsaifo](https://x.com/konstantinsaifo) · 35 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=explainer-06#explainer-06)** · [原帖](https://x.com/konstantinsaifo/status/2104094723887501736)
 
@@ -1976,7 +2024,7 @@ https://github.com/user-attachments/assets/6f9b3002-f4d6-4e27-8d99-e205813de824
 作者請 Claude Opus 5.5 做一個可互動的猛禽 3 引擎模型來解釋原理：能剖開、跟著兩種推進劑穿過渦輪泵、調推力看震波菱形移動。影片是這個頁面的螢幕錄影，約 35 秒。可改寫的起手句：「請做一個能拆開的瀏覽器互動模型，來說明這台機器的運作原理。」
 
 <a id="explainer-07"></a>
-### 73. 剪紙風雙生子悖論，1395 格 Canvas
+### 76. 剪紙風雙生子悖論，1395 格 Canvas
 
 作者 [@masahirochaen](https://x.com/masahirochaen) · 47 秒 · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=explainer-07#explainer-07)** · [原帖](https://x.com/masahirochaen/status/2102722719502704941)
 
@@ -1989,7 +2037,7 @@ https://github.com/user-attachments/assets/f79740bb-eb2c-4372-9b7d-fd24a53ca882
 提示詞只有一個熱門案例的連結加簡短說明。Claude Code 搭配 Opus 5.5 用 Canvas 畫出 1395 格剪紙風畫面，以 JavaScript 產生音樂與音效，再轉成 MP4；算圖約兩分鐘，成品 46 秒、1080x1080。可改寫的起手句：「用 45 秒說明狹義相對論，剪紙風，每一格都用 Canvas 繪製，聲音也由程式產生。」
 
 <a id="explainer-08"></a>
-### 74. 3Blue1Brown 風格的自編碼器解說
+### 77. 3Blue1Brown 風格的自編碼器解說
 
 作者 [@ng169onX](https://x.com/ng169onX) · 335 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=explainer-08#explainer-08)** · [原帖](https://x.com/ng169onX/status/2103183904563998809)
 
@@ -2002,7 +2050,7 @@ https://github.com/user-attachments/assets/028010a1-7874-44ad-a3a2-e88605d180c4
 作者只給了一則簡短提示詞，表示得到約 5.5 分鐘的影片：Manim 動畫、出自真實在 MNIST 上訓練的數字、以本機語音模型複製的旁白，以及原創配樂。該貼文觸及很低，公開細節有限。可改寫的起手句：「用 Manim 做一支 3Blue1Brown 風格的論文解說，含真實訓練的範例與旁白。」
 
 <a id="explainer-09"></a>
-### 75. 全用程式碼做的 3 分鐘 AI 簡史
+### 78. 全用程式碼做的 3 分鐘 AI 簡史
 
 作者 [@kimmonismus](https://x.com/kimmonismus) · 180 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=explainer-09#explainer-09)** · [原帖](https://x.com/kimmonismus/status/2102844654169575547)
 
@@ -2015,7 +2063,7 @@ https://github.com/user-attachments/assets/644e1b2a-c2b0-45d1-8782-67055943c599
 整部片由 Claude Code 以 Remotion 寫成：約 7400 行 React 與 TypeScript，每張圖都用 SVG 與 Canvas 畫，旁白用開源語音，配樂用 Python 合成。作者說約花一小時、用掉 7% 的週額度，成品 3 分鐘、1920x1080。可改寫的起手句：「用 Remotion 做一支 3 分鐘的 AI 簡史，不用素材庫與圖像生成，全部用程式碼繪製。」
 
 <a id="explainer-10"></a>
-### 76. 代理人通宵打磨的黑洞透鏡實驗室
+### 79. 代理人通宵打磨的黑洞透鏡實驗室
 
 作者 [@Voxyz_ai](https://x.com/Voxyz_ai) · 22 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=explainer-10#explainer-10)** · [原帖](https://x.com/Voxyz_ai/status/2103117246860345550)
 
@@ -2028,7 +2076,7 @@ https://github.com/user-attachments/assets/da053832-0663-4fa0-be0c-2ca1cd5bbf7a
 一則提示詞產出互動式黑洞頁面的初版，之後的工作流程跑三輪，每輪兩位審查者依 P0 到 P2 排列問題，另一位負責修正。整個過程約五個半小時，影片是 22 秒的 4K 錄影。可改寫的起手句：「先做成互動頁面，再跑三輪審查：兩位審查者列出分級問題，第三位修掉所有 P0。」
 
 <a id="explainer-13"></a>
-### 77. 口播改直式：圓形子母畫面配同步線稿 B-roll
+### 80. 口播改直式：圓形子母畫面配同步線稿 B-roll
 
 作者 [@AxtonLiu](https://x.com/AxtonLiu) · 84 秒 · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=explainer-13#explainer-13)** · [原帖](https://x.com/AxtonLiu/status/2102827887732932956)
 
@@ -2047,7 +2095,7 @@ https://github.com/user-attachments/assets/da053832-0663-4fa0-be0c-2ca1cd5bbf7a
 ```
 
 <a id="explainer-14"></a>
-### 78. 圖解大型語言模型輸入與輸出脈絡視窗拼接
+### 81. 圖解大型語言模型輸入與輸出脈絡視窗拼接
 
 作者 [@joaoli13](https://x.com/joaoli13) · 101 秒 · 5:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=explainer-14#explainer-14)** · [原帖](https://x.com/joaoli13/status/2102805376466891137)
 
@@ -2066,7 +2114,7 @@ gere a animação no formato MP4 para download
 ```
 
 <a id="explainer-15"></a>
-### 79. 從終端機切換到片場動作戲的功能解說
+### 82. 從終端機切換到片場動作戲的功能解說
 
 作者 [@daniel_mac8](https://x.com/daniel_mac8) · 29 秒 · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=explainer-15#explainer-15)** · [原帖](https://x.com/daniel_mac8/status/2103824976713306214)
 
@@ -2086,7 +2134,7 @@ What I had in mind was start with Claude Code in the terminal from the first att
 ```
 
 <a id="explainer-16"></a>
-### 80. Magnific 配 Seedance：警察喝咖啡遇小偷短片
+### 83. Magnific 配 Seedance：警察喝咖啡遇小偷短片
 
 作者 [@magnific](https://x.com/magnific) · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=explainer-16#explainer-16)** · [原帖](https://x.com/magnific/status/2102742654308245802)
 
@@ -2107,7 +2155,7 @@ You decide how the story unfolds, including the camera angles, shot lengths, pac
 ```
 
 <a id="explainer-17"></a>
-### 81. 穿越色環中心講透 8 種配色和諧
+### 84. 穿越色環中心講透 8 種配色和諧
 
 作者 [@koldo2k](https://x.com/koldo2k) · 22 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=explainer-17#explainer-17)** · [原帖](https://x.com/koldo2k/status/2104114329322704965)
 
@@ -2122,7 +2170,7 @@ Explain the color wheel in a dynamic ~20-second motion graphics video, same ener
 ```
 
 <a id="explainer-18"></a>
-### 82. 30 秒白俄羅斯調酒配方動態圖解
+### 85. 30 秒白俄羅斯調酒配方動態圖解
 
 作者 [@Sarut0biSasuke](https://x.com/Sarut0biSasuke) · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=explainer-18#explainer-18)** · [原帖](https://x.com/Sarut0biSasuke/status/2103418429248069973)
 
@@ -2137,7 +2185,7 @@ Render a recipe motion graphic animation using JavaScript or HTML (whatever you 
 ```
 
 <a id="explainer-19"></a>
-### 83. 西班牙語三連問做出 SEO 對比 GEO 科普
+### 86. 西班牙語三連問做出 SEO 對比 GEO 科普
 
 作者 [@oscarmartin](https://x.com/oscarmartin) · 33 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=explainer-19#explainer-19)** · [原帖](https://x.com/oscarmartin/status/2102731669853573582)
 
@@ -2154,7 +2202,7 @@ Render a recipe motion graphic animation using JavaScript or HTML (whatever you 
 ```
 
 <a id="explainer-20"></a>
-### 84. 手繪白板風解說 Lemo-Opuscar 影片技能包
+### 87. 手繪白板風解說 Lemo-Opuscar 影片技能包
 
 作者 [@lemomo_ai](https://x.com/lemomo_ai) · 71 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=explainer-20#explainer-20)** · [原帖](https://x.com/lemomo_ai/status/2104070024575242622)
 
@@ -2169,7 +2217,7 @@ Create a tutorial video explaining how to create videos using Lemo-Opuscar skill
 ```
 
 <a id="explainer-21"></a>
-### 85. 光子的旅程：60 秒全自主科普與自檢工作流程
+### 88. 光子的旅程：60 秒全自主科普與自檢工作流程
 
 作者 [@AstroTheWizard](https://x.com/AstroTheWizard) · 60 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=explainer-21#explainer-21)** · [原帖](https://x.com/AstroTheWizard/status/2103629247751618782)
 
@@ -2201,7 +2249,7 @@ Quality is paramount. Build verification loops: render stills of every scene and
 ```
 
 <a id="explainer-22"></a>
-### 86. 用 35-50 個 HyperFrames 全螢幕動畫填滿口播空檔
+### 89. 用 35-50 個 HyperFrames 全螢幕動畫填滿口播空檔
 
 作者 [@theviclaw](https://x.com/theviclaw) · 16 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=explainer-22#explainer-22)** · [原帖](https://x.com/theviclaw/status/2103896101120356793)
 
@@ -2218,7 +2266,7 @@ Style. Pick an aesthetic that's genuinely interesting and very, very cool, built
 ```
 
 <a id="explainer-23"></a>
-### 87. Figma 稿直出 3D 物理互動徽章解鎖
+### 90. Figma 稿直出 3D 物理互動徽章解鎖
 
 作者 [@BThreeAgency](https://x.com/BThreeAgency) · 11 秒 · 4:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=explainer-23#explainer-23)** · [原帖](https://x.com/BThreeAgency/status/2103739079745827092)
 
@@ -2234,7 +2282,7 @@ cursor following the rules of physics. Keep it fast and smooth, it should not be
 ```
 
 <a id="explainer-24"></a>
-### 88. 零設計規範 15 秒一句話動態集錦
+### 91. 零設計規範 15 秒一句話動態集錦
 
 作者 [@CaptainInsightX](https://x.com/CaptainInsightX) · 15 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=explainer-24#explainer-24)** · [原帖](https://x.com/CaptainInsightX/status/2103952120693285155)
 
@@ -2256,7 +2304,7 @@ how is this coming from one prompt 😭
 ```
 
 <a id="explainer-25"></a>
-### 89. 物理引擎驅動的無限太空殖民遊戲
+### 92. 物理引擎驅動的無限太空殖民遊戲
 
 作者 [@smallhusk](https://x.com/smallhusk) · 49 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=explainer-25#explainer-25)** · [原帖](https://x.com/smallhusk/status/2104046074600272056)
 
@@ -2271,7 +2319,7 @@ A procedurally-generated game in infinite stranded space colonies with realistic
 ```
 
 <a id="explainer-26"></a>
-### 90. 純時間函數驅動的無縫循環動態
+### 93. 純時間函數驅動的無縫循環動態
 
 作者 [@Ishaaqahamed](https://x.com/Ishaaqahamed) · 15 秒 · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=explainer-26#explainer-26)** · [原帖](https://x.com/Ishaaqahamed/status/2103837917538107563)
 
@@ -2288,7 +2336,7 @@ What I don't have is your taste.
 ```
 
 <a id="explainer-27"></a>
-### 91. 面向首訪用戶的 54 秒網站解說短片
+### 94. 面向首訪用戶的 54 秒網站解說短片
 
 作者 [@AmitSingha89](https://x.com/AmitSingha89) · 54 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=explainer-27#explainer-27)** · [原帖](https://x.com/AmitSingha89/status/2103737604277780553)
 
@@ -2308,7 +2356,7 @@ Make a professional explainer video for https://anuprerna.com for a first-time v
 > Claude 規劃鏡頭，並透過 MCP 或腳本呼叫圖像與影片工具。 · 4 則
 
 <a id="storyboard-to-video-01"></a>
-### 92. 穿越復古拼貼世界的無限縮放
+### 95. 穿越復古拼貼世界的無限縮放
 
 作者 [@koldo2k](https://x.com/koldo2k) · 20 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=storyboard-to-video-01#storyboard-to-video-01)** · [原帖](https://x.com/koldo2k/status/2103129343253778767)
 
@@ -2349,7 +2397,7 @@ Show me screenshots before each expensive step.
 ```
 
 <a id="storyboard-to-video-02"></a>
-### 93. 10 分鐘用 Krea MCP 拍出的短片
+### 96. 10 分鐘用 Krea MCP 拍出的短片
 
 作者 [@angrypenguinPNG](https://x.com/angrypenguinPNG) · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=storyboard-to-video-02#storyboard-to-video-02)** · [原帖](https://x.com/angrypenguinPNG/status/2102829318875537683)
 
@@ -2362,7 +2410,7 @@ https://github.com/user-attachments/assets/a95a6bb8-3940-4533-a5bf-af2226380d13
 作者把 Krea MCP 接給 Claude，表示 Opus 5.5 約十分鐘一次做完這支 30 秒、1280x720 的短片，生成費用寫在貼文裡。可改寫的起手句：「用已連接的 MCP 寫一個 30 秒短片腳本，生成鏡頭並剪成片，先把方案給我看。」
 
 <a id="storyboard-to-video-03"></a>
-### 94. 日語直式評測短片：圖解、配音、開場
+### 97. 日語直式評測短片：圖解、配音、開場
 
 作者 [@masahirochaen](https://x.com/masahirochaen) · 57 秒 · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=storyboard-to-video-03#storyboard-to-video-03)** · [原帖](https://x.com/masahirochaen/status/2103872865770836012)
 
@@ -2375,7 +2423,7 @@ https://github.com/user-attachments/assets/6a30d473-9d1c-44fb-9c00-b47a0ef18f56
 創作者用 Claude Opus 5.5 做圖解動畫，用 Gemini 3.8 Flash TTS 複製自己的聲音，開場的臉與聲音來自 Seedance 2.5。成品 57 秒、1080x1920。可改寫的起手句：「把這份腳本做成 9:16 的簡潔圖解動畫，開頭留出主持人片段的位置，時間軸方便對上配音。」
 
 <a id="storyboard-to-video-04"></a>
-### 95. 兩小時八關攻城遊戲與 60 秒預告
+### 98. 兩小時八關攻城遊戲與 60 秒預告
 
 作者 [@KanaWorks_AI](https://x.com/KanaWorks_AI) · 60 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=storyboard-to-video-04#storyboard-to-video-04)** · [原帖](https://x.com/KanaWorks_AI/status/2102684116525437206)
 
@@ -2393,7 +2441,7 @@ https://github.com/user-attachments/assets/7d1a0114-a5da-4dc9-91d1-95ba0e9af13d
 > 長時間自主執行與踩拍成片，有的讓代理人各畫一章。 · 18 則
 
 <a id="music-video-01"></a>
-### 96. 《Claude Pop》MV：12 小時自主執行
+### 99. 《Claude Pop》MV：12 小時自主執行
 
 作者 [@donaldjewkes](https://x.com/donaldjewkes) · 142 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=music-video-01#music-video-01)** · [原帖](https://x.com/donaldjewkes/status/2102801274173587569)
 
@@ -2415,7 +2463,7 @@ make no mistakes.
 ```
 
 <a id="music-video-02"></a>
-### 97. 90 年代風 OpenGL 展示作品
+### 100. 90 年代風 OpenGL 展示作品
 
 作者 [@gandamu_ml](https://x.com/gandamu_ml) · 383 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=music-video-02#music-video-02)** · [原帖](https://x.com/gandamu_ml/status/2102919394775220530)
 
@@ -2432,7 +2480,7 @@ I would like you to create a kickass, impressive 1990s style demoscene demo usin
 ```
 
 <a id="music-video-03"></a>
-### 98. p5.brush 手繪、多代理並行的 MV
+### 101. p5.brush 手繪、多代理並行的 MV
 
 作者 [@other__reality](https://x.com/other__reality) · 157 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=music-video-03#music-video-03)** · [原帖](https://x.com/other__reality/status/2102514581684052169)
 
@@ -2445,7 +2493,7 @@ https://github.com/user-attachments/assets/19ac1237-6adb-4482-ac44-5e96bab89bfd
 Claude 先寫出給並行子代理的動畫指南與分鏡，把整支 MV 拆成九章、各一個檔案，以 p5.js 與 p5.brush 繪製，再用無頭 Chrome 逐格算圖並交給 FFmpeg。全部動畫約 45 分鐘；歌曲來自他處，並非作者自己的。成品約 157 秒、1920x1080。可改寫的起手句：「先寫分鏡與動畫指南，再讓並行代理各畫一章，用 p5.brush 繪製，無頭 Chrome 加 FFmpeg 算圖。」
 
 <a id="music-video-04"></a>
-### 99. 同一份需求換成 Midjourney 與情緒板
+### 102. 同一份需求換成 Midjourney 與情緒板
 
 作者 [@anabology](https://x.com/anabology) · 307 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=music-video-04#music-video-04)** · [原帖](https://x.com/anabology/status/2103534482930491441)
 
@@ -2458,7 +2506,7 @@ https://github.com/user-attachments/assets/f0162d5f-c9cc-40f0-ae40-f4cd1c5a7176
 作者把一份已流行的需求、Midjourney 權限與一塊情緒板交給 Opus 5.5，讓它跑了一整晚，表示 12 小時後成片。片長約 306 秒、1920x1080，是本資料庫中觀看數最高的一則。可改寫的起手句：「照這份需求做，用 Midjourney 決定畫面風格，並對齊我附上的情緒板。」
 
 <a id="music-video-05"></a>
-### 100. 《一筆之間》：代理人群做的直式 MV
+### 103. 《一筆之間》：代理人群做的直式 MV
 
 作者 [@bradmillscan](https://x.com/bradmillscan) · 203 秒 · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=music-video-05#music-video-05)** · [原帖](https://x.com/bradmillscan/status/2103108967194833310)
 
@@ -2471,7 +2519,7 @@ https://github.com/user-attachments/assets/94e93850-505e-475c-b6d8-9d8a1f04dc3d
 作者請 Opus 5.5 讀自己整理的比特幣與貨幣史筆記，用語音工具生成歌曲，再由一群代理人做分鏡並寫程式，得到約 75 個鏡頭、3 分 23 秒的直式影片。第一輪改了兩次，其中一次重寫了角色骨架。可改寫的起手句：「讀這些筆記，寫歌曲需求，做 70 個鏡頭的分鏡，用程式做成 9:16 並踩拍剪接。」
 
 <a id="music-video-06"></a>
-### 101. 用 p5.brush 畫的中秋拼貼動畫
+### 104. 用 p5.brush 畫的中秋拼貼動畫
 
 作者 [@ring_hyacinth](https://x.com/ring_hyacinth) · 40 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=music-video-06#music-video-06)** · [原帖](https://x.com/ring_hyacinth/status/2102986085328716066)
 
@@ -2484,7 +2532,7 @@ https://github.com/user-attachments/assets/57dcf36e-2875-4533-83e5-f3329420c4d2
 腳本與音樂由作者提供；Opus 5.5 以 JavaScript 逐格畫出動畫，手繪質感來自 p5.js 加 p5.brush，底圖由圖像模型生成，音效由 Node.js 程式合成。成品約 40 秒、1920x1080。可改寫的起手句：「把這份腳本做成紙張拼貼風動畫，用 p5.brush 逐格繪製，音效用程式合成。」
 
 <a id="music-video-07"></a>
-### 102. 求職作品集一句話提示（成品 32 秒）
+### 105. 求職作品集一句話提示（成品 32 秒）
 
 作者 [@shneural](https://x.com/shneural) · 32 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=music-video-07#music-video-07)** · [原帖](https://x.com/shneural/status/2103151003272962130)
 
@@ -2499,7 +2547,7 @@ make a dynamic 15-second motion graphics video that shows what an incredible mot
 ```
 
 <a id="music-video-08"></a>
-### 103. 120 BPM 街頭海報風動態品牌片頭
+### 106. 120 BPM 街頭海報風動態品牌片頭
 
 作者 [@techhalla](https://x.com/techhalla) · 20 秒 · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=music-video-08#music-video-08)** · [原帖](https://x.com/techhalla/status/2103411244468498547)
 
@@ -2561,7 +2609,7 @@ Generic AI clichés (brains, robots, neural nets, sparkles), soft gradients, bou
 ```
 
 <a id="music-video-09"></a>
-### 104. 15 秒日語動態字體音樂短片
+### 107. 15 秒日語動態字體音樂短片
 
 作者 [@itnavi2022](https://x.com/itnavi2022) · 15 秒 · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=music-video-09#music-video-09)** · [原帖](https://x.com/itnavi2022/status/2103416250743574988)
 
@@ -2576,7 +2624,7 @@ Generic AI clichés (brains, robots, neural nets, sparkles), soft gradients, bou
 ```
 
 <a id="music-video-10"></a>
-### 105. 20 頁手寫素描本：Three.js 翻頁配程式合成鋼琴
+### 108. 20 頁手寫素描本：Three.js 翻頁配程式合成鋼琴
 
 作者 [@kloss_xyz](https://x.com/kloss_xyz) · 158 秒 · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=music-video-10#music-video-10)** · [原帖](https://x.com/kloss_xyz/status/2104021881229869394)
 
@@ -2602,7 +2650,7 @@ When the book is finished, render the video yourself. Seed everything so the boo
 ```
 
 <a id="music-video-12"></a>
-### 106. 90 秒橫式作品集，配原創純鋼琴配樂
+### 109. 90 秒橫式作品集，配原創純鋼琴配樂
 
 作者 [@kloss_xyz](https://x.com/kloss_xyz) · 90 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=music-video-12#music-video-12)** · [原帖](https://x.com/kloss_xyz/status/2103557735086428547)
 
@@ -2617,7 +2665,7 @@ make a dynamic 16:9 aspect ratio 90-second motion graphics video that shows exac
 ```
 
 <a id="music-video-15"></a>
-### 107. NumPy 測拍點 + 審稿停頓的黑白 UI 變形範本
+### 110. NumPy 測拍點 + 審稿停頓的黑白 UI 變形範本
 
 作者 [@diamai_](https://x.com/diamai_) · 30 秒 · 4:5 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=music-video-15#music-video-15)** · [原帖](https://x.com/diamai_/status/2104191375809954126)
 
@@ -2649,7 +2697,7 @@ For the final render, drive the page with Playwright, take 4 subframes per frame
 ```
 
 <a id="music-video-16"></a>
-### 108. 《夜曲》：高地夜行列車駛過石砌高架橋
+### 111. 《夜曲》：高地夜行列車駛過石砌高架橋
 
 作者 [@N1njaCodex](https://x.com/N1njaCodex) · 25 秒 · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=music-video-16#music-video-16)** · [原帖](https://x.com/N1njaCodex/status/2102598487170822281)
 
@@ -2688,7 +2736,7 @@ Balance visual richness with smooth performance using instancing, geometry batch
 ```
 
 <a id="music-video-17"></a>
-### 109. 40 秒 Remotion 萌寵版大型語言模型原理解說
+### 112. 40 秒 Remotion 萌寵版大型語言模型原理解說
 
 作者 [@eyishazyer](https://x.com/eyishazyer) · 40 秒 · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=music-video-17#music-video-17)** · [原帖](https://x.com/eyishazyer/status/2103454597641891922)
 
@@ -2792,7 +2840,7 @@ Build a cute, fast, visually engaging 40-second video that explains LLMs clearly
 ```
 
 <a id="music-video-18"></a>
-### 110. K-pop 節奏混搭 AI 熱梗的 20 秒故事 MV
+### 113. K-pop 節奏混搭 AI 熱梗的 20 秒故事 MV
 
 作者 [@anjmaxx](https://x.com/anjmaxx) · 20 秒 · 4:5 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=music-video-18#music-video-18)** · [原帖](https://x.com/anjmaxx/status/2103173729656459455)
 
@@ -2822,7 +2870,7 @@ You can also use search abilities and find other references to pull from for mot
 ```
 
 <a id="music-video-19"></a>
-### 111. 《奧本海默》靈感配樂 Distilbook 動態片
+### 114. 《奧本海默》靈感配樂 Distilbook 動態片
 
 作者 [@ajith_io](https://x.com/ajith_io) · 40 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=music-video-19#music-video-19)** · [原帖](https://x.com/ajith_io/status/2103800569584562538)
 
@@ -2837,7 +2885,7 @@ Make a dynamic 40-second motion graphics video on Distilbook that shows what an 
 ```
 
 <a id="music-video-20"></a>
-### 112. 音畫自作曲同步 myfolio.so 介紹短片
+### 115. 音畫自作曲同步 myfolio.so 介紹短片
 
 作者 [@BogdanDragomir](https://x.com/BogdanDragomir) · 15 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=music-video-20#music-video-20)** · [原帖](https://x.com/BogdanDragomir/status/2104045641538412658)
 
@@ -2856,7 +2904,7 @@ Give your best, Ultracode, as if it’s your portfolio master piece.
 ```
 
 <a id="music-video-21"></a>
-### 113. 102 秒 Remotion 開發者關係履歷大片
+### 116. 102 秒 Remotion 開發者關係履歷大片
 
 作者 [@wani_shola](https://x.com/wani_shola) · 102 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=music-video-21#music-video-21)** · [原帖](https://x.com/wani_shola/status/2103769906638459278)
 
@@ -2882,7 +2930,7 @@ Make a showreel-style motion graphics video for my portfolio website, http://sho
 > 用程式碼寫成的故事與場景，從沙畫動畫到光線步進著色器。 · 17 則
 
 <a id="short-film-01"></a>
-### 114. 兩分鐘沙畫講美國 250 年
+### 117. 兩分鐘沙畫講美國 250 年
 
 作者 [@Michaelzsguo](https://x.com/Michaelzsguo) · 120 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=short-film-01#short-film-01)** · [原帖](https://x.com/Michaelzsguo/status/2102592355165782312)
 
@@ -2897,7 +2945,7 @@ Make a 2-minute sand animation that tells the story of 250 years of U.S. history
 ```
 
 <a id="short-film-02"></a>
-### 115. 自製 GPU 光線步進的鵜鶘騎車影片
+### 118. 自製 GPU 光線步進的鵜鶘騎車影片
 
 作者 [@AxtonLiu](https://x.com/AxtonLiu) · 38 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=short-film-02#short-film-02)** · [原帖](https://x.com/AxtonLiu/status/2103119648271290566)
 
@@ -2912,7 +2960,7 @@ https://github.com/user-attachments/assets/97793470-430e-4132-840e-fa590babcded
 ```
 
 <a id="short-film-03"></a>
-### 116. 滕王閣中秋夜，單一 WebGL2 著色器
+### 119. 滕王閣中秋夜，單一 WebGL2 著色器
 
 作者 [@DemitiyaGeekzen](https://x.com/DemitiyaGeekzen) · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=short-film-03#short-film-03)** · [原帖](https://x.com/DemitiyaGeekzen/status/2103517910274818523)
 
@@ -2927,7 +2975,7 @@ https://github.com/user-attachments/assets/f066e58e-c1a1-455d-a24e-436e72145c5d
 ```
 
 <a id="short-film-04"></a>
-### 117. 用 Three.js 重現《紅豬》夕陽空戰
+### 120. 用 Three.js 重現《紅豬》夕陽空戰
 
 作者 [@NFT_Chen](https://x.com/NFT_Chen) · 14 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=short-film-04#short-film-04)** · [原帖](https://x.com/NFT_Chen/status/2103401780117938683)
 
@@ -2942,7 +2990,7 @@ https://github.com/user-attachments/assets/7159116d-018b-43d7-8975-8adf4c4fc0e8
 ```
 
 <a id="short-film-05"></a>
-### 118. 奧斯特利茨 1805：全程式碼 5 分鐘片
+### 121. 奧斯特利茨 1805：全程式碼 5 分鐘片
 
 作者 [@WinterArc2125](https://x.com/WinterArc2125) · 301 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=short-film-05#short-film-05)** · [原帖](https://x.com/WinterArc2125/status/2103116235009347650)
 
@@ -2955,7 +3003,7 @@ https://github.com/user-attachments/assets/1c0e28d6-23a9-473c-9e5d-4f4b14624b8e
 作者請 Opus 5.5 自己寫引擎、士兵、配樂與旁白，做出 5 分鐘影片：山丘用衛星高程資料，日出位置依當天實際計算。準備約 90 分鐘，算圖約 4 小時，程式碼已公開。可改寫的起手句：「用程式碼做一支這場戰役的 5 分鐘影片：真實地形、正確的太陽位置、原創配樂與旁白。」
 
 <a id="short-film-06"></a>
-### 119. 低多邊形 3D 版《嶗山道士》
+### 122. 低多邊形 3D 版《嶗山道士》
 
 作者 [@wshuyi](https://x.com/wshuyi) · 359 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=short-film-06#short-film-06)** · [原帖](https://x.com/wshuyi/status/2103308292613345504)
 
@@ -2968,7 +3016,7 @@ https://github.com/user-attachments/assets/e385a9b4-ab11-46d2-acfd-e08ee0a62990
 作者用 Claude Code 搭配 Opus 5.5，只提供自己的聲音複製，不寫分鏡、也不用現成影片技能，想測試模型能否端到端把故事「拍」出來。成品是約六分鐘的 3D 敘事，1920x1080。可改寫的起手句：「把這篇短篇故事做成低多邊形 3D 影片，配上我的旁白，鏡頭自己規劃。」
 
 <a id="short-film-07"></a>
-### 120. 160x90 像素角色彩虹軌道閃避隕石
+### 123. 160x90 像素角色彩虹軌道閃避隕石
 
 作者 [@riku720720](https://x.com/riku720720) · 19 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=short-film-07#short-film-07)** · [原帖](https://x.com/riku720720/status/2102515055116063144)
 
@@ -3051,7 +3099,7 @@ Vanilla JavaScript と Canvas 2D を使い、オレンジ色のピクセルキ�
 ```
 
 <a id="short-film-08"></a>
-### 121. 最多 15 個代理協作做 2D 有聲故事短片
+### 124. 最多 15 個代理協作做 2D 有聲故事短片
 
 作者 [@ALSK_ai](https://x.com/ALSK_ai) · 60 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=short-film-08#short-film-08)** · [原帖](https://x.com/ALSK_ai/status/2103135536634630632)
 
@@ -3070,7 +3118,7 @@ Vanilla JavaScript と Canvas 2D を使い、オレンジ色のピクセルキ�
 ```
 
 <a id="short-film-09"></a>
-### 122. 為「關於 AI 的電影」做一段片頭字幕
+### 125. 為「關於 AI 的電影」做一段片頭字幕
 
 作者 [@goodside](https://x.com/goodside) · 75 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=short-film-09#short-film-09)** · [原帖](https://x.com/goodside/status/2102937913726235004)
 
@@ -3085,7 +3133,7 @@ Imagine there exists a really good movie about you. Animate the opening credits 
 ```
 
 <a id="short-film-10"></a>
-### 123. 一人做反轉短劇：控成本選題加剪映陪練
+### 126. 一人做反轉短劇：控成本選題加剪映陪練
 
 作者 [@AI_DVD6](https://x.com/AI_DVD6) · 107 秒 · 3:2 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=short-film-10#short-film-10)** · [原帖](https://x.com/AI_DVD6/status/2103444180861178199)
 
@@ -3466,7 +3514,7 @@ Shot 03：待处理
 ```
 
 <a id="short-film-11"></a>
-### 124. 《歡迎來到布達佩斯大飯店》風火車窗外四季更迭
+### 127. 《歡迎來到布達佩斯大飯店》風火車窗外四季更迭
 
 作者 [@itsolelehmann](https://x.com/itsolelehmann) · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=short-film-11#short-film-11)** · [原帖](https://x.com/itsolelehmann/status/2103124033365762215)
 
@@ -3481,7 +3529,7 @@ Shot 03：待处理
 ```
 
 <a id="short-film-12"></a>
-### 125. 一分鐘內講完印尼 81 年歷史
+### 128. 一分鐘內講完印尼 81 年歷史
 
 作者 [@hanifproduktif](https://x.com/hanifproduktif) · 59 秒 · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=short-film-12#short-film-12)** · [原帖](https://x.com/hanifproduktif/status/2102695622042411419)
 
@@ -3496,7 +3544,7 @@ Create an animation that quickly recaps the 81 years of Indonesian history. The 
 ```
 
 <a id="short-film-13"></a>
-### 126. 純 JS/CSS/HTML 細緻場景長動畫挑戰
+### 129. 純 JS/CSS/HTML 細緻場景長動畫挑戰
 
 作者 [@edwinhayward](https://x.com/edwinhayward) · 61 秒 · 1:2 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=short-film-13#short-film-13)** · [原帖](https://x.com/edwinhayward/status/2102569255657259036)
 
@@ -3511,7 +3559,7 @@ Build a gorgeous animation using only pure JS, CSS, HTML. It should be an entert
 ```
 
 <a id="short-film-15"></a>
-### 127. 28 秒粉彩撕紙拼貼風夜景短片
+### 130. 28 秒粉彩撕紙拼貼風夜景短片
 
 作者 [@BitcoinMnemo](https://x.com/BitcoinMnemo) · 28 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=short-film-15#short-film-15)** · [原帖](https://x.com/BitcoinMnemo/status/2102790323483365795)
 
@@ -3526,7 +3574,7 @@ Create a pure JavaScript canvas animation (no images or assets). 28-second whims
 ```
 
 <a id="short-film-16"></a>
-### 128. 直式剪紙皮影戲：什麼讓一個地方像家
+### 131. 直式剪紙皮影戲：什麼讓一個地方像家
 
 作者 [@x4b47x](https://x.com/x4b47x) · 57 秒 · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=short-film-16#short-film-16)** · [原帖](https://x.com/x4b47x/status/2103019799614034026)
 
@@ -3541,7 +3589,7 @@ Create a pure javascript animation. 30-60s, vertical 9:16, paper cut-out shadow 
 ```
 
 <a id="short-film-17"></a>
-### 129. 無對白 JS 短片：只有小女孩問 AI「你喜歡什麼」
+### 132. 無對白 JS 短片：只有小女孩問 AI「你喜歡什麼」
 
 作者 [@aiclass_g2](https://x.com/aiclass_g2) · 40 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=short-film-17#short-film-17)** · [原帖](https://x.com/aiclass_g2/status/2102532031708377471)
 
@@ -3556,7 +3604,7 @@ Create a pure javascript animation. 30-60s, vertical 9:16, paper cut-out shadow 
 ```
 
 <a id="short-film-18"></a>
-### 130. 45 秒無對白短片：靠音效講一半故事
+### 133. 45 秒無對白短片：靠音效講一半故事
 
 作者 [@KamStudioLabs](https://x.com/KamStudioLabs) · 46 秒 · 21:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=short-film-18#short-film-18)** · [原帖](https://x.com/KamStudioLabs/status/2102908742518100086)
 
@@ -3576,7 +3624,7 @@ Make a 45-second silent short film with no dialogue, where sound tells half the 
 > 以 Blender Python 或 MCP 搭建的場景，以及用 JavaScript 寫的模擬。 · 17 則
 
 <a id="3d-blender-01"></a>
-### 131. 1906 年地震前一天的舊金山市場街
+### 134. 1906 年地震前一天的舊金山市場街
 
 作者 [@alexalbert__](https://x.com/alexalbert__) · 8 秒 · 4:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=3d-blender-01#3d-blender-01)** · [原帖](https://x.com/alexalbert__/status/2102466523164274839)
 
@@ -3595,7 +3643,7 @@ Provide a 10 second video up the street.
 ```
 
 <a id="3d-blender-02"></a>
-### 132. 同題程序化 Blender 對比測試
+### 135. 同題程序化 Blender 對比測試
 
 作者 [@Stefan_3D_AI](https://x.com/Stefan_3D_AI) · 46 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=3d-blender-02#3d-blender-02)** · [原帖](https://x.com/Stefan_3D_AI/status/2102471841046786153)
 
@@ -3608,7 +3656,7 @@ https://github.com/user-attachments/assets/52f1dedf-18d3-4dc3-8ba6-3539154e35bc
 作者給兩個模型同一則提示詞：全部程序化建模、算圖 10 秒鏡頭，並錄製建模縮時。Opus 5.5 花了 35 分鐘，輸出的 token 比對手多很多。片長 46 秒、1920x1080。可改寫的起手句：「只用 Blender Python 程序化搭一個場景，算圖 10 秒鏡頭，並錄下搭建過程的縮時。」
 
 <a id="3d-blender-04"></a>
-### 133. GPU 流體模擬營火，自我審查約 40 次
+### 136. GPU 流體模擬營火，自我審查約 40 次
 
 作者 [@NathanWilbanks_](https://x.com/NathanWilbanks_) · 38 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=3d-blender-04#3d-blender-04)** · [原帖](https://x.com/NathanWilbanks_/status/2103881538592981110)
 
@@ -3621,7 +3669,7 @@ https://github.com/user-attachments/assets/a3613517-128c-46eb-8cc2-4139b731e710
 作者要求只用 JavaScript 做出最逼真的火。Claude 寫了 GPU 流體模擬，火焰顏色依黑體輻射，離線算圖，並讓視覺模型像特效總監一樣審查約 40 次，聲音由火焰亮度驅動。成果是一個 HTML 檔做出的 38 秒 1080p 短片。可改寫的起手句：「用 JavaScript 做最逼真的營火，算一格畫面，像特效總監一樣挑毛病、修好，再重複。」
 
 <a id="3d-blender-06"></a>
-### 134. 15 分鐘做好的風車：建模、綁定、動畫
+### 137. 15 分鐘做好的風車：建模、綁定、動畫
 
 作者 [@Higgsfield](https://x.com/higgsfield_ai) · 21 秒 · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=3d-blender-06#3d-blender-06)** · [原帖](https://x.com/higgsfield_ai/status/2102453658889953717)
 
@@ -3634,7 +3682,7 @@ https://github.com/user-attachments/assets/76e7d3fa-0892-4d73-8007-f710bccaa3f9
 廠商表示 Claude Opus 5.5 透過 MCP 連線在 Blender 裡 15 分鐘完成風車的建模、綁定、貼圖與動畫。成品 21 秒、1080x1920 直式，貼文中也連到較長的教學。可改寫的起手句：「透過 MCP 在 Blender 裡建一座風車，綁定葉片、貼圖，並做出轉動動畫。」
 
 <a id="3d-blender-08"></a>
-### 135. 《雨站》：Python + FFmpeg 手寫 2.5D 動畫合成
+### 138. 《雨站》：Python + FFmpeg 手寫 2.5D 動畫合成
 
 作者 [@zhu185178](https://x.com/zhu185178) · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=3d-blender-08#3d-blender-08)** · [原帖](https://x.com/zhu185178/status/2103757767727255661)
 
@@ -3666,7 +3714,7 @@ https://github.com/user-attachments/assets/76e7d3fa-0892-4d73-8007-f710bccaa3f9
 ```
 
 <a id="3d-blender-10"></a>
-### 136. 《功夫熊貓》風吉祥物修煉成長蒙太奇
+### 139. 《功夫熊貓》風吉祥物修煉成長蒙太奇
 
 作者 [@ishuagra02](https://x.com/ishuagra02) · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=3d-blender-10#3d-blender-10)** · [原帖](https://x.com/ishuagra02/status/2102788832273801700)
 
@@ -3681,7 +3729,7 @@ Create a 30 second animation entirely in code featuring a growth montage, inspir
 ```
 
 <a id="3d-blender-11"></a>
-### 137. 全粒子發光點繪出的聖莫尼卡海灘晝夜變化
+### 140. 全粒子發光點繪出的聖莫尼卡海灘晝夜變化
 
 作者 [@ishuagra02](https://x.com/ishuagra02) · 60 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=3d-blender-11#3d-blender-11)** · [原帖](https://x.com/ishuagra02/status/2102920408743678129)
 
@@ -3696,7 +3744,7 @@ Create a stylistic 3D environment of a busy Santa Monica beach that adapts to th
 ```
 
 <a id="3d-blender-13"></a>
-### 138. 以單檔 Three.js 復刻遊戲主選單 3D 背景
+### 141. 以單檔 Three.js 復刻遊戲主選單 3D 背景
 
 作者 [@majidmanzarpour](https://x.com/majidmanzarpour) · 16 秒 · 3:2 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=3d-blender-13#3d-blender-13)** · [原帖](https://x.com/majidmanzarpour/status/2102544198335373576)
 
@@ -3711,7 +3759,7 @@ recreate this perfectly, fully procedural, animated, main menu background in thr
 ```
 
 <a id="3d-blender-14"></a>
-### 139. 單檔 Three.js 打造可互動中世紀城堡
+### 142. 單檔 Three.js 打造可互動中世紀城堡
 
 作者 [@vib3coded](https://x.com/vib3coded) · 36 秒 · 21:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=3d-blender-14#3d-blender-14)** · [原帖](https://x.com/vib3coded/status/2103257873203462412)
 
@@ -3752,7 +3800,7 @@ Return the completed standalone HTML file.
 ```
 
 <a id="3d-blender-15"></a>
-### 140. 單檔 Three.js 體素風足球過人射門
+### 143. 單檔 Three.js 體素風足球過人射門
 
 作者 [@AGI_FromWalmart](https://x.com/AGI_FromWalmart) · 19 秒 · 21:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=3d-blender-15#3d-blender-15)** · [原帖](https://x.com/AGI_FromWalmart/status/2102739444256383089)
 
@@ -3767,7 +3815,7 @@ Create a single HTML file with Three.js (CDN) for a simple voxel-style soccer an
 ```
 
 <a id="3d-blender-16"></a>
-### 141. Blender 建興登堡號模型並模擬失事全過程
+### 144. Blender 建興登堡號模型並模擬失事全過程
 
 作者 [@aimanhasnoname](https://x.com/aimanhasnoname) · 90 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=3d-blender-16#3d-blender-16)** · [原帖](https://x.com/aimanhasnoname/status/2102547809140355250)
 
@@ -3782,7 +3830,7 @@ make me a model of the Hundenberg on blender make me a realistic video of the ac
 ```
 
 <a id="3d-blender-17"></a>
-### 142. 零素材純 Python 暴風雨燈塔夜景
+### 145. 零素材純 Python 暴風雨燈塔夜景
 
 作者 [@PawelJLisowski](https://x.com/PawelJLisowski) · 10 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=3d-blender-17#3d-blender-17)** · [原帖](https://x.com/PawelJLisowski/status/2122977741993660867)
 
@@ -3801,7 +3849,7 @@ Can you guess which is which?
 ```
 
 <a id="3d-blender-18"></a>
-### 143. Three.js 復刻《紅豬》日落海面空戰
+### 146. Three.js 復刻《紅豬》日落海面空戰
 
 作者 [@NFT_Chen](https://x.com/NFT_Chen) · 14 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=3d-blender-18#3d-blender-18)** · [原帖](https://x.com/NFT_Chen/status/2103882415299350878)
 
@@ -3820,7 +3868,7 @@ Can you guess which is which?
 ```
 
 <a id="3d-blender-19"></a>
-### 144. 走進梵谷《星夜》找貓的 3D 小遊戲
+### 147. 走進梵谷《星夜》找貓的 3D 小遊戲
 
 作者 [@MandelDuck](https://x.com/MandelDuck) · 34 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=3d-blender-19#3d-blender-19)** · [原帖](https://x.com/MandelDuck/status/2103802923465768972)
 
@@ -3835,7 +3883,7 @@ can you make a 3d game where you walk around and spot cats inside of a van gogh 
 ```
 
 <a id="3d-blender-20"></a>
-### 145. Three.js 詩意倒懸雪景玻璃球世界
+### 148. Three.js 詩意倒懸雪景玻璃球世界
 
 作者 [@VinceLee766945](https://x.com/VinceLee766945) · 59 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=3d-blender-20#3d-blender-20)** · [原帖](https://x.com/VinceLee766945/status/2126171890343436444)
 
@@ -3861,7 +3909,7 @@ Built with Claude Opus 5.5 + Three.js.
 ```
 
 <a id="3d-blender-21"></a>
-### 146. Three.js 暮色體素山城重慶夜景
+### 149. Three.js 暮色體素山城重慶夜景
 
 作者 [@0xkkai](https://x.com/0xkkai) · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=3d-blender-21#3d-blender-21)** · [原帖](https://x.com/0xkkai/status/2126074977002651904)
 
@@ -3876,7 +3924,7 @@ chongqing in voxels: a city stacked on a cliff above a river, dusk
 ```
 
 <a id="3d-blender-22"></a>
-### 147. 200KB 純程式碼月夜運河黑貓漫步 3D 遊戲
+### 150. 200KB 純程式碼月夜運河黑貓漫步 3D 遊戲
 
 作者 [@blitast_studio](https://x.com/blitast_studio) · 36 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=3d-blender-22#3d-blender-22)** · [原帖](https://x.com/blitast_studio/status/2104003920251257328)
 
@@ -3903,7 +3951,7 @@ Claude Opus 5.5
 > 讓 Claude 當剪輯師：剪素材、操作 After Effects 或 Resolve、組合精華集錦。 · 14 則
 
 <a id="video-editing-01"></a>
-### 148. 把原始口播素材剪成有節奏的成品
+### 151. 把原始口播素材剪成有節奏的成品
 
 作者 [@sab8a](https://x.com/sab8a) · 37 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=video-editing-01#video-editing-01)** · [原帖](https://x.com/sab8a/status/2103144778481475686)
 
@@ -3918,7 +3966,7 @@ Cut a raw talking-head clip into a punchy, fun edit with subtitles, graphics and
 ```
 
 <a id="video-editing-02"></a>
-### 149. 讓 Opus 操作 AE 做後製
+### 152. 讓 Opus 操作 AE 做後製
 
 作者 [@aicreataro](https://x.com/aicreataro) · 32 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=video-editing-02#video-editing-02)** · [原帖](https://x.com/aicreataro/status/2103757144789221819)
 
@@ -3931,7 +3979,7 @@ https://github.com/user-attachments/assets/b73b7c64-9b33-478f-adfc-74c279a7d01e
 作者生成了歌曲與兩段 15 秒舞蹈片，請 Opus 5.5 操作 After Effects：逐格擷取舞者骨架，用它驅動文字、光線與鏡頭。輸出是人還能繼續編輯的 .aep 專案。可改寫的起手句：「從這段影片擷取骨架，在 After Effects 裡把歌詞與光效掛到舞者身上，每一章用不同的效果。」
 
 <a id="video-editing-03"></a>
-### 150. 整支 YouTube 影片交給它剪
+### 153. 整支 YouTube 影片交給它剪
 
 作者 [@NickSpisak_](https://x.com/NickSpisak_) · 539 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=video-editing-03#video-editing-03)** · [原帖](https://x.com/NickSpisak_/status/2103511092043628807)
 
@@ -3944,7 +3992,7 @@ https://github.com/user-attachments/assets/05ff9091-c704-4686-a40b-baf8f4c1a09b
 創作者用錄製工具的原始素材、經 MCP 控制的 DaVinci Resolve、負責 B-roll 的 HyperFrames，再由 Claude Opus 5.5 擔任剪輯師。成品 9 分鐘、4K；提示詞在貼文的影片與文章裡。可改寫的起手句：「在 Resolve 裡把這些原始素材剪成 9 分鐘影片，剪掉停頓，加 B-roll 卡片與字幕。」
 
 <a id="video-editing-04"></a>
-### 151. Opus 5.5 重剪 Grok 生成的舞蹈片
+### 154. Opus 5.5 重剪 Grok 生成的舞蹈片
 
 作者 [@Gorden_Sun](https://x.com/Gorden_Sun) · 15 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=video-editing-04#video-editing-04)** · [原帖](https://x.com/Gorden_Sun/status/2104009748874141941)
 
@@ -3957,7 +4005,7 @@ https://github.com/user-attachments/assets/bea453e6-d1d3-4ddd-98b6-77beee2f5718
 作者把影片模型生成的原片，與 Opus 5.5 重剪包裝後的版本放在一起，並感嘆剪輯軟體可能被取代。兩段都約 15 秒。可改寫的起手句：「重剪這段影片：依節拍卡點，加字幕與標題卡，保留原聲。」
 
 <a id="video-editing-05"></a>
-### 152. Opus 自己玩遊戲並剪出精華集錦
+### 155. Opus 自己玩遊戲並剪出精華集錦
 
 作者 [@rehan_shei](https://x.com/rehan_shei) · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=video-editing-05#video-editing-05)** · [原帖](https://x.com/rehan_shei/status/2103755997533839416)
 
@@ -3970,7 +4018,7 @@ https://github.com/user-attachments/assets/096b166c-7f68-4f0f-800b-26d2ef99d838
 作者用 Unity 命令列加 Opus 5.5 做了一款遊戲，又讓模型用多個角色玩過一遍，把精彩片段拼成展示影片。遊戲可在瀏覽器試玩，片長約 30 秒、1920x1080。可改寫的起手句：「用每個角色玩過這款遊戲並錄影，剪出一支 30 秒的精華集錦。」
 
 <a id="video-editing-06"></a>
-### 153. 11 萬剛體 WebGPU 物理求解器展示片
+### 156. 11 萬剛體 WebGPU 物理求解器展示片
 
 作者 [@nybobs](https://x.com/nybobs) · 26 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=video-editing-06#video-editing-06)** · [原帖](https://x.com/nybobs/status/2103385835328680050)
 
@@ -3983,7 +4031,7 @@ https://github.com/user-attachments/assets/77298e62-d2b7-4ffd-80a3-eda1314366c0
 作者用 Opus 5.5 在 WebGPU 與 Three.js 中實作了一篇已發表的物理求解器，並表示模型在 Claude Code 裡同樣由一則提示詞拼出這支 26 秒展示片。程式碼以 MIT 授權公開。可改寫的起手句：「為這個專案做一支 25 秒的展示片：鏡頭運動、標題卡與字幕。」
 
 <a id="video-editing-08"></a>
-### 154. 拆好段落的 15 秒履歷作品集簡報
+### 157. 拆好段落的 15 秒履歷作品集簡報
 
 作者 [@darel023](https://x.com/darel023) · 15 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=video-editing-08#video-editing-08)** · [原帖](https://x.com/darel023/status/2103424524297420829)
 
@@ -3998,7 +4046,7 @@ You''re a world-class motion designer, and this is your 15-second résumé reel.
 ```
 
 <a id="video-editing-09"></a>
-### 155. 用 Open Edit 剪掉贅詞與停頓，套用參考字幕
+### 158. 用 Open Edit 剪掉贅詞與停頓，套用參考字幕
 
 作者 [@sab8a](https://x.com/sab8a) · 20 秒 · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=video-editing-09#video-editing-09)** · [原帖](https://x.com/sab8a/status/2103591152847118409)
 
@@ -4013,7 +4061,7 @@ Use Open Edit - Can you edit this video into a snappy, fast-paced social media v
 ```
 
 <a id="video-editing-10"></a>
-### 156. 純程式碼吉祥物哥倫比亞能力漫遊短片
+### 159. 純程式碼吉祥物哥倫比亞能力漫遊短片
 
 作者 [@alarcon7a](https://x.com/alarcon7a) · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=video-editing-10#video-editing-10)** · [原帖](https://x.com/alarcon7a/status/2103228872577765420)
 
@@ -4028,7 +4076,7 @@ Create a 30-second animation entirely in code featuring a travel and capability 
 ```
 
 <a id="video-editing-11"></a>
-### 157. 中秋剪映卡點秀：一鏡到底做直式短片
+### 160. 中秋剪映卡點秀：一鏡到底做直式短片
 
 作者 [@Gorden_Sun](https://x.com/Gorden_Sun) · 57 秒 · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=video-editing-11#video-editing-11)** · [原帖](https://x.com/Gorden_Sun/status/2103509008049144287)
 
@@ -4054,7 +4102,7 @@ Opus 5.5 是主角。制作一段动画，时长由你发挥。
 ```
 
 <a id="video-editing-12"></a>
-### 158. 純時間驅動 HTML：Playwright 逐格擷取接 FFmpeg
+### 161. 純時間驅動 HTML：Playwright 逐格擷取接 FFmpeg
 
 作者 [@xelandre__](https://x.com/xelandre__) · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=video-editing-12#video-editing-12)** · [原帖](https://x.com/xelandre__/status/2103473030160687413)
 
@@ -4069,7 +4117,7 @@ Code-driven animation: an HTML/JS page where every frame is calculated from the 
 ```
 
 <a id="video-editing-14"></a>
-### 159. 純程式碼繪製 90 秒大型語言模型發展史
+### 162. 純程式碼繪製 90 秒大型語言模型發展史
 
 作者 [@calebcterry](https://x.com/calebcterry) · 90 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=video-editing-14#video-editing-14)** · [原帖](https://x.com/calebcterry/status/2103149485023023601)
 
@@ -4084,7 +4132,7 @@ Create an animation entirely in code featuring a growth montage of the history o
 ```
 
 <a id="video-editing-15"></a>
-### 160. 禁止慢淡入的作品集，Playwright + FFmpeg 直出 MP4
+### 163. 禁止慢淡入的作品集，Playwright + FFmpeg 直出 MP4
 
 作者 [@aichrislee](https://x.com/aichrislee) · 19 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=video-editing-15#video-editing-15)** · [原帖](https://x.com/aichrislee/status/2103878567540961335)
 
@@ -4103,7 +4151,7 @@ Do not ask me any questions. Just build it and give me the MP4.
 ```
 
 <a id="video-editing-16"></a>
-### 161. 純程式碼手繪復古卡通故事短片範本
+### 164. 純程式碼手繪復古卡通故事短片範本
 
 作者 [@wayofzorro](https://x.com/wayofzorro) · 85 秒 · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=video-editing-16#video-editing-16)** · [原帖](https://x.com/wayofzorro/status/2126505611126849543)
 
@@ -4217,6 +4265,7 @@ Give me three title options built around a specific action or outcome. Use forma
 
 **更多提示詞合集**
 
+- [Awesome Kling 4.5 Prompts](https://github.com/tong0619453646-dev/awesome-kling-4.5-prompts/blob/main/README_zh-TW.md)
 - [Awesome HappyWan Prompts](https://github.com/tong0619453646-dev/awesome-happywan-prompts/blob/main/README_zh-TW.md)
 - [Awesome Seedance 2.5 Prompts](https://github.com/tong0619453646-dev/awesome-seedance-2.5-prompts/blob/main/README_zh-TW.md)
 - [Awesome Seedance 2.0 Prompts](https://github.com/tong0619453646-dev/awesome-seedance-2.0-prompts/blob/main/README_zh-TW.md)

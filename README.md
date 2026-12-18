@@ -3,7 +3,7 @@
 <a href="https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-claude-opus-5.5-video-prompts"><img src="assets/banner.jpg" alt="Awesome Claude Opus 5.5 Video Prompts" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-161_cases-111111)](README.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-164_cases-111111)](README.md#menu)
 [![Try Claude Opus 5.5 on APIKO](https://img.shields.io/badge/Try_Claude_Opus_5.5-on_APIKO-4F46E5)](https://apiko.app/models/claude-opus-5-5?utm_source=github&utm_medium=badge&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=model_try)
 [![Claude Opus 5.5 API docs](https://img.shields.io/badge/Claude_Opus_5.5-API_docs-111111)](https://apiko.app/docs/api-manual/text-series/claude?utm_source=github&utm_medium=badge&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=docs)
 
@@ -19,7 +19,7 @@
 <a id="introduction"></a>
 ## 🌟 Introduction
 
-**Claude Opus 5.5 video prompts: 161 prompts and methods that turn code into video, from one HTML file to Remotion, Three.js and Blender.**
+**Claude Opus 5.5 video prompts: 164 prompts and methods that turn code into video, from one HTML file to Remotion, Three.js and Blender.**
 
 Claude Opus 5.5 video prompts make the model write code, and the code renders the video on your machine. Copy a prompt, or read how each creator built theirs. Every result video plays right here on GitHub.
 
@@ -77,7 +77,7 @@ Claude outputs code, not video. You run that code, a renderer captures the frame
 <a id="menu"></a>
 ## 📑 Menu
 
-- [✨ Motion graphics](#motion-graphics) (33)
+- [✨ Motion graphics](#motion-graphics) (36)
   - [One-line 15-second motion designer showreel](#motion-graphics-01)
   - [Showreel brief that names every technique](#motion-graphics-02)
   - [One shape morphing through a dozen UI states](#motion-graphics-03)
@@ -111,6 +111,9 @@ Claude outputs code, not video. You run that code, a renderer captures the frame
   - [Emotional 4:5 app launch story](#motion-graphics-32)
   - [Bioluminescent Alien Terrain With Purple Sky](#motion-graphics-41)
   - [Single-File HTML Tower Defense Game](#motion-graphics-44)
+  - [Singapore Weather Dashboard for Living-Room TV](#motion-graphics-46)
+  - [Pro Creator Video Re-Edit with Screen Studio](#motion-graphics-48)
+  - [Scenic Miniature Railway Loop Route](#motion-graphics-53)
 - [🚀 Product launch](#product-launch) (33)
   - [Punchy launch video for an inference startup](#product-launch-01)
   - [HyperFrames recipe: skill, showreel line, your project](#product-launch-02)
@@ -252,7 +255,7 @@ Claude outputs code, not video. You run that code, a renderer captures the frame
 <a id="motion-graphics"></a>
 ## ✨ Motion graphics
 
-> Showreels, UI morphs and launch films drawn frame by frame in HTML, Canvas and shaders. · 33 cases
+> Showreels, UI morphs and launch films drawn frame by frame in HTML, Canvas and shaders. · 36 cases
 
 <a id="motion-graphics-01"></a>
 ### 1. One-line 15-second motion designer showreel
@@ -968,13 +971,58 @@ Make it look and feel polished: visual style is your choice, with animation and 
 Return only the complete HTML file.
 ```
 
+<a id="motion-graphics-46"></a>
+### 34. Singapore Weather Dashboard for Living-Room TV
+
+by [@MengTo](https://x.com/MengTo) · 74s · 16:9 · **[▶ Run on APIKO](https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=motion-graphics-46#motion-graphics-46)** · [Original post](https://x.com/MengTo/status/2129965741890003133)
+
+Finds a Singapore weather API on Monid and builds an animated full-screen weather display tailored for a living-room TV.
+
+<a href="https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=motion-graphics-46#motion-graphics-46"><img src="https://media.apiko.app/prompts/claude-opus-5-5-video-prompts/motion-graphics-46.webp" width="560" alt="Singapore Weather Dashboard for Living-Room TV – Claude Opus 5.5"></a>
+
+**Prompt:**
+
+```text
+Find a weather API on Monid for Singapore and put it on my living-room TV.
+```
+
+<a id="motion-graphics-48"></a>
+### 35. Pro Creator Video Re-Edit with Screen Studio
+
+by [@gengdaJ](https://x.com/gengdaJ) · 116s · 16:9 · **[▶ Run on APIKO](https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=motion-graphics-48#motion-graphics-48)** · [Original post](https://x.com/gengdaJ/status/2131611509314752754)
+
+Re-edits a product demo video via Screen Studio with top-tier pacing, dynamic camera zooms, external asset sourcing, and custom visuals.
+
+<a href="https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=motion-graphics-48#motion-graphics-48"><img src="https://media.apiko.app/prompts/claude-opus-5-5-video-prompts/motion-graphics-48.webp" width="560" alt="Pro Creator Video Re-Edit with Screen Studio – Claude Opus 5.5"></a>
+
+**Prompt:**
+
+```text
+你帮我重新剪辑一下我的monid那个视频，调用screen studio，发挥世界上最顶级剪辑师的审美，以及整个运镜，以及外部素材的抓取，以及必需素材的制作。你可以向所有世界上最顶级的自媒体学习。
+```
+
+<a id="motion-graphics-53"></a>
+### 36. Scenic Miniature Railway Loop Route
+
+by [@rewind02](https://x.com/rewind02) · 39s · 16:9 · **[▶ Run on APIKO](https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=motion-graphics-53#motion-graphics-53)** · [Original post](https://x.com/rewind02/status/2128818942177120469)
+
+Plans and animates a continuous looping railway track winding through a farm, river viaduct, rolling hills, and a seaside town.
+
+<a href="https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=motion-graphics-53#motion-graphics-53"><img src="https://media.apiko.app/prompts/claude-opus-5-5-video-prompts/motion-graphics-53.webp" width="560" alt="Scenic Miniature Railway Loop Route – Claude Opus 5.5"></a>
+
+**Prompt:**
+
+```text
+plan a route: farm > river and viaduct > hills > seaside town, one loop of track
+```
+
 <a id="product-launch"></a>
 ## 🚀 Product launch
 
 > Promo and trailer videos for apps and products, mostly built in Remotion or HyperFrames. · 33 cases
 
 <a id="product-launch-01"></a>
-### 34. Punchy launch video for an inference startup
+### 37. Punchy launch video for an inference startup
 
 by [@deedydas](https://x.com/deedydas) · 26s · 16:9 · **[▶ Run on APIKO](https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=product-launch-01#product-launch-01)** · [Original post](https://x.com/deedydas/status/2102787937482252537)
 
@@ -989,7 +1037,7 @@ make a modern slick and punchy video for a modern startup that works on inferenc
 ```
 
 <a id="product-launch-02"></a>
-### 35. HyperFrames recipe: skill, showreel line, your project
+### 38. HyperFrames recipe: skill, showreel line, your project
 
 by [@thayto_dev](https://x.com/thayto_dev) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=product-launch-02#product-launch-02)** · [Original post](https://x.com/thayto_dev/status/2104200591278739735)
 
@@ -1004,7 +1052,7 @@ make a dynamic 15-second motion graphics video that shows what an incredible mot
 ```
 
 <a id="product-launch-03"></a>
-### 36. Reusable 30-second business explainer
+### 39. Reusable 30-second business explainer
 
 by [@alex_prompter](https://x.com/alex_prompter) · 35s · 16:9 · **[▶ Run on APIKO](https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=product-launch-03#product-launch-03)** · [Original post](https://x.com/alex_prompter/status/2103499977632997524)
 
@@ -1019,7 +1067,7 @@ Adopt the role of an expert motion designer. Build a 30-second animated explaine
 ```
 
 <a id="product-launch-04"></a>
-### 37. Arabic vertical promo for a coding-tutor app
+### 40. Arabic vertical promo for a coding-tutor app
 
 by [@YarHmm](https://x.com/YarHmm) · 56s · 9:16 · **[▶ Run on APIKO](https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=product-launch-04#product-launch-04)** · [Original post](https://x.com/YarHmm/status/2103505435802341449)
 
@@ -1032,7 +1080,7 @@ https://github.com/user-attachments/assets/ea43a1ca-aa74-4686-b704-5217af2e46fa
 The creator worked with Opus 5.5 at medium to high effort for about an hour and a half of conversation, using about a quarter of a five-hour usage window. Remotion was used for previews and the voice-over came from a Gemini text-to-speech model. The result is a 1080x1920 clip of about 56 seconds. Starter line to adapt: "Build a 55-second vertical promo for my app in Remotion, 1080x1920, with a voice-over script I can swap."
 
 <a id="product-launch-05"></a>
-### 38. Kotlin promo generated from the language's website
+### 41. Kotlin promo generated from the language's website
 
 by [@JetBrains](https://x.com/jetbrains) · 35s · 16:9 · **[▶ Run on APIKO](https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=product-launch-05#product-launch-05)** · [Original post](https://x.com/jetbrains/status/2102459650125754812)
 
@@ -1045,7 +1093,7 @@ https://github.com/user-attachments/assets/4384deb5-1edc-4ac4-872c-f446cbc2f0b9
 A JetBrains engineer gave Claude Opus 5.5 the HyperFrames skills and pointed it at kotlinlang.org; the model fetched its own material and produced a promo of about 35 seconds at 2560x1440. The post comes from JetBrains' own account, so treat it as a showcase rather than a benchmark. Starter line to adapt: "Using the HyperFrames skill, make a 35-second promo video for the product at this URL, pulling copy and visuals from the site."
 
 <a id="product-launch-06"></a>
-### 39. Promo animation for a 3D-printed DIN-rail enclosure
+### 42. Promo animation for a 3D-printed DIN-rail enclosure
 
 by [@VectorCrossProd](https://x.com/VectorCrossProd) · 10s · 16:9 · **[▶ Run on APIKO](https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=product-launch-06#product-launch-06)** · [Original post](https://x.com/VectorCrossProd/status/2104093497561436573)
 
@@ -1058,7 +1106,7 @@ https://github.com/user-attachments/assets/8a7f67f6-f39c-4d14-9868-fc5ac3b860d6
 The author first had Claude Code design a 3D-printable enclosure for an existing PCB, with printable STL files, and then asked for a promo animation of the same part. Everything came from prompting: the enclosure, the STLs and the 10-second 1920x1080 clip. Starter line to adapt: "Now make a 10-second promo animation of this enclosure, 1920x1080, showing it assembling around the board."
 
 <a id="product-launch-07"></a>
-### 40. Notion column-permissions trailer in Remotion
+### 43. Notion column-permissions trailer in Remotion
 
 by [@wustep](https://x.com/wustep) · 32s · 16:9 · **[▶ Run on APIKO](https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=product-launch-07#product-launch-07)** · [Original post](https://x.com/wustep/status/2104610435571884086)
 
@@ -1071,7 +1119,7 @@ https://github.com/user-attachments/assets/16b5489f-039a-490f-9419-d1fbf53ae8a8
 A Notion employee built a trailer for a new feature over a weekend using Claude Opus 5.5 at xhigh effort with Remotion. The author reports 33 versions before the final cut and a large amount of API usage, and published a process document. The clip runs about 32 seconds at 1920x1080. Starter line to adapt: "Make a 30-second Remotion trailer for this feature; I will review it version by version."
 
 <a id="product-launch-08"></a>
-### 41. Shotbase launch video in HyperFrames in under 20 minutes
+### 44. Shotbase launch video in HyperFrames in under 20 minutes
 
 by [@Miguel07Code](https://x.com/Miguel07Code) · 58s · 16:9 · **[▶ Run on APIKO](https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=product-launch-08#product-launch-08)** · [Original post](https://x.com/Miguel07Code/status/2102441708395041170)
 
@@ -1084,7 +1132,7 @@ https://github.com/user-attachments/assets/b7bff036-6b23-4ce6-8f8a-5cb2b04035d7
 The author says Claude Opus 5.5 one-shotted the launch video for the Shotbase app with the HyperFrames framework in under 20 minutes. The clip is about 58 seconds at 1920x1080. The prompt is not reproduced here. Starter line to adapt: "Use HyperFrames to make a 55-second launch video for my app, with the feature list and tagline below."
 
 <a id="product-launch-09"></a>
-### 42. Cosmos moodboard-app promo from two prompts
+### 45. Cosmos moodboard-app promo from two prompts
 
 by [@kaolti](https://x.com/kaolti) · 40s · 16:9 · **[▶ Run on APIKO](https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=product-launch-09#product-launch-09)** · [Original post](https://x.com/kaolti/status/2103481296018092204)
 
@@ -1097,7 +1145,7 @@ https://github.com/user-attachments/assets/c70459c7-be6a-44be-86a4-6e2e237eef9b
 The creator built this promo in HyperFrames with two prompts and no reference images. The clip is about 40 seconds at 1920x1080. The prompts were shared in the original thread, not here. Starter line to adapt: "Make a 40-second promo for a moodboard app in HyperFrames; first the concept and script, then the animation."
 
 <a id="product-launch-10"></a>
-### 43. UX case-study animation explaining design decisions
+### 46. UX case-study animation explaining design decisions
 
 by [@moguzbulbul](https://x.com/moguzbulbul) · 42s · 4:3 · **[▶ Run on APIKO](https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=product-launch-10#product-launch-10)** · [Original post](https://x.com/moguzbulbul/status/2104206095313215591)
 
@@ -1110,7 +1158,7 @@ https://github.com/user-attachments/assets/1a29ce3c-bf9d-4122-8e10-8c1af0d63734
 The creator made animated case studies to explain UX decisions in interviews. Opus 5.5 produced the animation; the author offered to share the skill they used. The clip runs about 42 seconds at 1600x1200. Starter line to adapt: "Animate this UX case study in 4:3: the problem, three design decisions with before and after, and the result."
 
 <a id="product-launch-11"></a>
-### 44. 40-second Distilbook promo in showreel style
+### 47. 40-second Distilbook promo in showreel style
 
 by [@ajith_io](https://x.com/ajith_io) · 40s · 16:9 · **[▶ Run on APIKO](https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=product-launch-11#product-launch-11)** · [Original post](https://x.com/ajith_io/status/2103469807375208546)
 
@@ -1125,7 +1173,7 @@ Research Distilbook.Make a dynamic 40-second motion graphics video on Distilbook
 ```
 
 <a id="product-launch-12"></a>
-### 45. Twitter-style SaaS launch video from web assets
+### 48. Twitter-style SaaS launch video from web assets
 
 by [@moritzkremb](https://x.com/moritzkremb) · 46s · 16:9 · **[▶ Run on APIKO](https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=product-launch-12#product-launch-12)** · [Original post](https://x.com/moritzkremb/status/2103066071838466494)
 
@@ -1140,7 +1188,7 @@ I want you to create a highly professional SaaS product launch video. Go and fin
 ```
 
 <a id="product-launch-13"></a>
-### 46. Slow-reveal logo assembly for TypingMind
+### 49. Slow-reveal logo assembly for TypingMind
 
 by [@tdinh_me](https://x.com/tdinh_me) · 21s · 16:9 · **[▶ Run on APIKO](https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=product-launch-13#product-launch-13)** · [Original post](https://x.com/tdinh_me/status/2103704250329301409)
 
@@ -1155,7 +1203,7 @@ Create an impressive motion design video of a slow-reveal transition that assemb
 ```
 
 <a id="product-launch-14"></a>
-### 47. Wrapscribe launch video pulled from the codebase
+### 50. Wrapscribe launch video pulled from the codebase
 
 by [@shribuilds](https://x.com/shribuilds) · 41s · 16:9 · **[▶ Run on APIKO](https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=product-launch-14#product-launch-14)** · [Original post](https://x.com/shribuilds/status/2102827288190689364)
 
@@ -1170,7 +1218,7 @@ Make a modern slick and punchy video for wrapscribe, check the wholebase to lear
 ```
 
 <a id="product-launch-15"></a>
-### 48. Kody 30-second promo: research, render, Dropbox
+### 51. Kody 30-second promo: research, render, Dropbox
 
 by [@kentcdodds](https://x.com/kentcdodds) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=product-launch-15#product-launch-15)** · [Original post](https://x.com/kentcdodds/status/2103638102333858193)
 
@@ -1187,7 +1235,7 @@ Start with research. You make all decisions. Feel free to make multiple videos. 
 ```
 
 <a id="product-launch-16"></a>
-### 49. Vertical social promo for Lightspark with audio
+### 52. Vertical social promo for Lightspark with audio
 
 by [@davidmarcus](https://x.com/davidmarcus) · 23s · 9:16 · **[▶ Run on APIKO](https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=product-launch-16#product-launch-16)** · [Original post](https://x.com/davidmarcus/status/2103275618045686217)
 
@@ -1202,7 +1250,7 @@ make a punchy and modern short video for social that promotes @lightspark capabi
 ```
 
 <a id="product-launch-17"></a>
-### 50. Presentify app launch reel from a website link
+### 53. Presentify app launch reel from a website link
 
 by [@rampatra_](https://x.com/rampatra_) · 27s · 16:9 · **[▶ Run on APIKO](https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=product-launch-17#product-launch-17)** · [Original post](https://x.com/rampatra_/status/2104134969622728835)
 
@@ -1219,7 +1267,7 @@ It should be a launch video for http://presentifyapp.com, app store link -
 ```
 
 <a id="product-launch-18"></a>
-### 51. XML-structured 120 BPM single-shape UI morph template
+### 54. XML-structured 120 BPM single-shape UI morph template
 
 by [@verbove](https://x.com/verbove) · 20s · 1:1 · **[▶ Run on APIKO](https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=product-launch-18#product-launch-18)** · [Original post](https://x.com/verbove/status/2103483957266268381)
 
@@ -1298,7 +1346,7 @@ Export all aspect ratios in parallel
 ```
 
 <a id="product-launch-19"></a>
-### 52. Lovelee app teaser: pig mailing love notes in 9:16
+### 55. Lovelee app teaser: pig mailing love notes in 9:16
 
 by [@jackfriks](https://x.com/jackfriks) · 20s · 9:16 · **[▶ Run on APIKO](https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=product-launch-19#product-launch-19)** · [Original post](https://x.com/jackfriks/status/2103132260589338762)
 
@@ -1313,7 +1361,7 @@ can you help me use the pig assets on new branch of lovelee to make a 9:16 short
 ```
 
 <a id="product-launch-20"></a>
-### 53. Stream-of-consciousness morph from mascot to Earthrise
+### 56. Stream-of-consciousness morph from mascot to Earthrise
 
 by [@leo_xiaolei](https://x.com/leo_xiaolei) · 28s · 16:9 · **[▶ Run on APIKO](https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=product-launch-20#product-launch-20)** · [Original post](https://x.com/leo_xiaolei/status/2102724347446305104)
 
@@ -1640,7 +1688,7 @@ requestAnimationFrame
 ```
 
 <a id="product-launch-21"></a>
-### 54. 15-second X profile promo using your logo and banner
+### 57. 15-second X profile promo using your logo and banner
 
 by [@fire_ozgur](https://x.com/fire_ozgur) · 15s · 4:5 · **[▶ Run on APIKO](https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=product-launch-21#product-launch-21)** · [Original post](https://x.com/fire_ozgur/status/2103459971174130104)
 
@@ -1655,7 +1703,7 @@ Ne kadar iyi bir grafik tasarımcısı olduğunu bilmek istiyorum. Bana bunu kan
 ```
 
 <a id="product-launch-22"></a>
-### 55. MotionSites AI launch milestone video (1M visitors)
+### 58. MotionSites AI launch milestone video (1M visitors)
 
 by [@viktoroddy](https://x.com/viktoroddy) · 54s · 16:9 · **[▶ Run on APIKO](https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=product-launch-22#product-launch-22)** · [Original post](https://x.com/viktoroddy/status/2103802280617402509)
 
@@ -1670,7 +1718,7 @@ Create a launch video for MotionSites AI, just hit 1 million monthly visitors af
 ```
 
 <a id="product-launch-23"></a>
-### 56. Continuous 2D UI morph launch film
+### 59. Continuous 2D UI morph launch film
 
 by [@twoclipping](https://x.com/twoclipping) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=product-launch-23#product-launch-23)** · [Original post](https://x.com/twoclipping/status/2104022075782332440)
 
@@ -1693,7 +1741,7 @@ Beats 0-6, ask: close on the glowing composer (about 3x zoom, a slow push). The 
 ```
 
 <a id="product-launch-24"></a>
-### 57. One-shot 4K product promo for Stuff
+### 60. One-shot 4K product promo for Stuff
 
 by [@austnstuff](https://x.com/austnstuff) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=product-launch-24#product-launch-24)** · [Original post](https://x.com/austnstuff/status/2104020914413441103)
 
@@ -1712,7 +1760,7 @@ this is one of those moments where the world will never be the same
 ```
 
 <a id="product-launch-25"></a>
-### 58. Archival footage & 3D hero brand film
+### 61. Archival footage & 3D hero brand film
 
 by [@notdwd](https://x.com/notdwd) · 55s · 16:9 · **[▶ Run on APIKO](https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=product-launch-25#product-launch-25)** · [Original post](https://x.com/notdwd/status/2103995183255998633)
 
@@ -1732,7 +1780,7 @@ Banned: stock footage, dashboards, chat UIs, feature tours, cards without real p
 ```
 
 <a id="product-launch-26"></a>
-### 59. 20s fast-paced SaaS launch cut
+### 62. 20s fast-paced SaaS launch cut
 
 by [@RatheeJaisal](https://x.com/RatheeJaisal) · 20s · 16:9 · **[▶ Run on APIKO](https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=product-launch-26#product-launch-26)** · [Original post](https://x.com/RatheeJaisal/status/2103774864742154698)
 
@@ -1747,7 +1795,7 @@ build me a beautiful launch video 20 seconds or under that shows all our key fea
 ```
 
 <a id="product-launch-27"></a>
-### 60. GitHub README hero video for browser skill
+### 63. GitHub README hero video for browser skill
 
 by [@hqmank](https://x.com/hqmank) · 23s · 16:9 · **[▶ Run on APIKO](https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=product-launch-27#product-launch-27)** · [Original post](https://x.com/hqmank/status/2103831140033241156)
 
@@ -1762,7 +1810,7 @@ Make a dynamic 20-second motion graphics launch video for my open-source project
 ```
 
 <a id="product-launch-28"></a>
-### 61. 30s replayable product explainer template
+### 64. 30s replayable product explainer template
 
 by [@sudo_kiran](https://x.com/sudo_kiran) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=product-launch-28#product-launch-28)** · [Original post](https://x.com/sudo_kiran/status/2103761658745335993)
 
@@ -1778,7 +1826,7 @@ create best motion graphics explainer of the (your product) with very good scrip
 ```
 
 <a id="product-launch-29"></a>
-### 62. SaaS brand-context motion reel for Quetzal
+### 65. SaaS brand-context motion reel for Quetzal
 
 by [@miskinho_](https://x.com/miskinho_) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=product-launch-29#product-launch-29)** · [Original post](https://x.com/miskinho_/status/2103847584531956105)
 
@@ -1807,7 +1855,7 @@ Sé que me he metido en un fregado gordo pero bueno creo que valdrá la pena y e
 ```
 
 <a id="product-launch-30"></a>
-### 63. 76s Remotion study of interactive web tool
+### 66. 76s Remotion study of interactive web tool
 
 by [@lester_tyy](https://x.com/lester_tyy) · 76s · 16:9 · **[▶ Run on APIKO](https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=product-launch-30#product-launch-30)** · [Original post](https://x.com/lester_tyy/status/2103733819568480587)
 
@@ -1822,7 +1870,7 @@ Study how this https://experiments.cloudjoi.com works and use Remotion to make a
 ```
 
 <a id="product-launch-31"></a>
-### 64. 2-minute code-synthesized AI history trailer
+### 67. 2-minute code-synthesized AI history trailer
 
 by [@aimer17_x](https://x.com/aimer17_x) · 120s · 16:9 · **[▶ Run on APIKO](https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=product-launch-31#product-launch-31)** · [Original post](https://x.com/aimer17_x/status/2104099543839343079)
 
@@ -1841,7 +1889,7 @@ Compose the soundtrack yourself, fully synthesized in code. No samples, no audio
 ```
 
 <a id="product-launch-32"></a>
-### 65. 81s feature-led site demo via /brag skill
+### 68. 81s feature-led site demo via /brag skill
 
 by [@VisheshBaghell](https://x.com/VisheshBaghell) · 81s · 16:9 · **[▶ Run on APIKO](https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=product-launch-32#product-launch-32)** · [Original post](https://x.com/VisheshBaghell/status/2103772327146119508)
 
@@ -1856,7 +1904,7 @@ build me a product demo for my site using /brag skill. make sure to emphasize on
 ```
 
 <a id="product-launch-33"></a>
-### 66. 120 BPM GLSL AI orb morphing UI concept
+### 69. 120 BPM GLSL AI orb morphing UI concept
 
 by [@listudio](https://x.com/listudio) · 16s · 1:1 · **[▶ Run on APIKO](https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=product-launch-33#product-launch-33)** · [Original post](https://x.com/listudio/status/2104162483888062945)
 
@@ -1876,7 +1924,7 @@ Ask me for: the task the AI agent completes for the user (default: plan + book a
 > Lessons and science explainers, from a 30-second recipe to a 12-minute talk. · 25 cases
 
 <a id="explainer-01"></a>
-### 67. Manim lesson on derivatives with spoken narration
+### 70. Manim lesson on derivatives with spoken narration
 
 by [@LinearUncle](https://x.com/LinearUncle) · 457s · 16:9 · **[▶ Run on APIKO](https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=explainer-01#explainer-01)** · [Original post](https://x.com/LinearUncle/status/2103128559174971663)
 
@@ -1891,7 +1939,7 @@ https://github.com/user-attachments/assets/06ee4703-b1d8-4b89-9806-6ccfcc04e775
 ```
 
 <a id="explainer-02"></a>
-### 68. 12-minute explainer "What is a Transformer"
+### 71. 12-minute explainer "What is a Transformer"
 
 by [@dotey](https://x.com/dotey) · 732s · 16:9 · **[▶ Run on APIKO](https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=explainer-02#explainer-02)** · [Original post](https://x.com/dotey/status/2103683057689522564)
 
@@ -1913,7 +1961,7 @@ https://github.com/user-attachments/assets/313fdcf3-12cc-4970-b641-6582f3e24cc1
 ```
 
 <a id="explainer-03"></a>
-### 69. Epic chronicle of Chinese civilization, frame-rendered
+### 72. Epic chronicle of Chinese civilization, frame-rendered
 
 by [@dotey](https://x.com/dotey) · 217s · 16:9 · **[▶ Run on APIKO](https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=explainer-03#explainer-03)** · [Original post](https://x.com/dotey/status/2103964025683927166)
 
@@ -1933,7 +1981,7 @@ https://github.com/user-attachments/assets/9beec9a4-7735-4d36-9639-0bd007dfe4f0
 ```
 
 <a id="explainer-04"></a>
-### 70. Explaining recursion in nine different video styles
+### 73. Explaining recursion in nine different video styles
 
 by [@emollick](https://x.com/emollick) · 75s · 16:9 · **[▶ Run on APIKO](https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=explainer-04#explainer-04)** · [Original post](https://x.com/emollick/status/2103688362960019567)
 
@@ -1948,7 +1996,7 @@ A video explaining recursion, where every explanation about recursion has a radi
 ```
 
 <a id="explainer-05"></a>
-### 71. Negroni recipe motion graphic from one photo
+### 74. Negroni recipe motion graphic from one photo
 
 by [@Ror_Fly](https://x.com/Ror_Fly) · 30s · 1:1 · **[▶ Run on APIKO](https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=explainer-05#explainer-05)** · [Original post](https://x.com/Ror_Fly/status/2102853258582880547)
 
@@ -1963,7 +2011,7 @@ We're going to try a little test. Do you think you could render a recipe motion 
 ```
 
 <a id="explainer-06"></a>
-### 72. Interactive Raptor 3 engine you can take apart
+### 75. Interactive Raptor 3 engine you can take apart
 
 by [@konstantinsaifo](https://x.com/konstantinsaifo) · 35s · 16:9 · **[▶ Run on APIKO](https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=explainer-06#explainer-06)** · [Original post](https://x.com/konstantinsaifo/status/2104094723887501736)
 
@@ -1976,7 +2024,7 @@ https://github.com/user-attachments/assets/6f9b3002-f4d6-4e27-8d99-e205813de824
 The author asked Claude Opus 5.5 to explain how a rocket engine works by building an interactive model of the Raptor 3 in the browser. Viewers can cut it open, follow the two propellants through the turbopumps and throttle it to watch the exhaust shock diamonds move; the video is a screen recording of that page, about 35 seconds. Starter line to adapt: "Explain how this machine works by building an interactive browser model I can take apart."
 
 <a id="explainer-07"></a>
-### 73. Twin paradox in paper-cutout style, 1,395 Canvas frames
+### 76. Twin paradox in paper-cutout style, 1,395 Canvas frames
 
 by [@masahirochaen](https://x.com/masahirochaen) · 47s · 1:1 · **[▶ Run on APIKO](https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=explainer-07#explainer-07)** · [Original post](https://x.com/masahirochaen/status/2102722719502704941)
 
@@ -1989,7 +2037,7 @@ https://github.com/user-attachments/assets/f79740bb-eb2c-4372-9b7d-fd24a53ca882
 The prompt was a link to a popular example plus a short instruction; Claude Code with Opus 5.5 drew all 1,395 frames in Canvas in a cut-paper look, generated music and sound effects in JavaScript, and converted the frames to MP4. Rendering took about two minutes for a 46-second 1080x1080 clip. Starter line to adapt: "Explain special relativity in 45 seconds, paper-cutout style, every frame drawn in Canvas, with generated sound."
 
 <a id="explainer-08"></a>
-### 74. 3Blue1Brown-style explainer on autoencoders
+### 77. 3Blue1Brown-style explainer on autoencoders
 
 by [@ng169onX](https://x.com/ng169onX) · 335s · 16:9 · **[▶ Run on APIKO](https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=explainer-08#explainer-08)** · [Original post](https://x.com/ng169onX/status/2103183904563998809)
 
@@ -2002,7 +2050,7 @@ https://github.com/user-attachments/assets/028010a1-7874-44ad-a3a2-e88605d180c4
 The author gave one short prompt and reports a video of about five and a half minutes with Manim animations, digits from models actually trained on MNIST, narration from a cloned voice using a local text-to-speech model, and original music. The post has low reach, so there is little public detail. Starter line to adapt: "Make a 3Blue1Brown-style explainer on this paper with Manim, real trained examples and narration."
 
 <a id="explainer-09"></a>
-### 75. Three-minute history of AI, all in Remotion code
+### 78. Three-minute history of AI, all in Remotion code
 
 by [@kimmonismus](https://x.com/kimmonismus) · 180s · 16:9 · **[▶ Run on APIKO](https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=explainer-09#explainer-09)** · [Original post](https://x.com/kimmonismus/status/2102844654169575547)
 
@@ -2015,7 +2063,7 @@ https://github.com/user-attachments/assets/644e1b2a-c2b0-45d1-8782-67055943c599
 Claude Code wrote the whole film in Remotion: roughly 7,400 lines of React and TypeScript, every image drawn in SVG and Canvas, an open-source voice for narration and a score synthesised in Python. The author says it took about an hour and 7% of a weekly allowance, for a 3-minute 1920x1080 film. Starter line to adapt: "Make a 3-minute Remotion film on the history of AI; no stock footage and no image generators, everything drawn in code."
 
 <a id="explainer-10"></a>
-### 76. Black-hole lensing lab polished overnight by agents
+### 79. Black-hole lensing lab polished overnight by agents
 
 by [@Voxyz_ai](https://x.com/Voxyz_ai) · 22s · 16:9 · **[▶ Run on APIKO](https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=explainer-10#explainer-10)** · [Original post](https://x.com/Voxyz_ai/status/2103117246860345550)
 
@@ -2028,7 +2076,7 @@ https://github.com/user-attachments/assets/da053832-0663-4fa0-be0c-2ca1cd5bbf7a
 One prompt produced the first version of an interactive black-hole page; then a workflow of three rounds, each with two reviewers ranking issues P0 to P2 and one agent fixing them, polished it. The whole run took about five and a half hours, and the clip is a 22-second 4K recording of the result. Starter line to adapt: "Build this as an interactive page, then run three review rounds where two reviewers list ranked issues and a third fixes the P0s."
 
 <a id="explainer-13"></a>
-### 77. Turn a talking-head clip into PiP + line-art B-roll
+### 80. Turn a talking-head clip into PiP + line-art B-roll
 
 by [@AxtonLiu](https://x.com/AxtonLiu) · 84s · 9:16 · **[▶ Run on APIKO](https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=explainer-13#explainer-13)** · [Original post](https://x.com/AxtonLiu/status/2102827887732932956)
 
@@ -2047,7 +2095,7 @@ Moves the speaker to a round bottom-right PiP without hiding captions, and draws
 ```
 
 <a id="explainer-14"></a>
-### 78. How LLM input and output context windows grow
+### 81. How LLM input and output context windows grow
 
 by [@joaoli13](https://x.com/joaoli13) · 101s · 5:4 · **[▶ Run on APIKO](https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=explainer-14#explainer-14)** · [Original post](https://x.com/joaoli13/status/2102805376466891137)
 
@@ -2066,7 +2114,7 @@ gere a animação no formato MP4 para download
 ```
 
 <a id="explainer-15"></a>
-### 79. Terminal-to-action-set explainer on coding efficiency
+### 82. Terminal-to-action-set explainer on coding efficiency
 
 by [@daniel_mac8](https://x.com/daniel_mac8) · 29s · 1:1 · **[▶ Run on APIKO](https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=explainer-15#explainer-15)** · [Original post](https://x.com/daniel_mac8/status/2103824976713306214)
 
@@ -2086,7 +2134,7 @@ What I had in mind was start with Claude Code in the terminal from the first att
 ```
 
 <a id="explainer-16"></a>
-### 80. 30-second cop-and-thief short via Magnific + Seedance
+### 83. 30-second cop-and-thief short via Magnific + Seedance
 
 by [@magnific](https://x.com/magnific) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=explainer-16#explainer-16)** · [Original post](https://x.com/magnific/status/2102742654308245802)
 
@@ -2107,7 +2155,7 @@ You decide how the story unfolds, including the camera angles, shot lengths, pac
 ```
 
 <a id="explainer-17"></a>
-### 81. Color wheel explainer diving through 8 harmony worlds
+### 84. Color wheel explainer diving through 8 harmony worlds
 
 by [@koldo2k](https://x.com/koldo2k) · 22s · 16:9 · **[▶ Run on APIKO](https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=explainer-17#explainer-17)** · [Original post](https://x.com/koldo2k/status/2104114329322704965)
 
@@ -2122,7 +2170,7 @@ Explain the color wheel in a dynamic ~20-second motion graphics video, same ener
 ```
 
 <a id="explainer-18"></a>
-### 82. White Russian cocktail recipe in 30s HTML motion graphics
+### 85. White Russian cocktail recipe in 30s HTML motion graphics
 
 by [@Sarut0biSasuke](https://x.com/Sarut0biSasuke) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=explainer-18#explainer-18)** · [Original post](https://x.com/Sarut0biSasuke/status/2103418429248069973)
 
@@ -2137,7 +2185,7 @@ Render a recipe motion graphic animation using JavaScript or HTML (whatever you 
 ```
 
 <a id="explainer-19"></a>
-### 83. SEO vs. GEO explained in a 3-question Spanish prompt
+### 86. SEO vs. GEO explained in a 3-question Spanish prompt
 
 by [@oscarmartin](https://x.com/oscarmartin) · 33s · 16:9 · **[▶ Run on APIKO](https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=explainer-19#explainer-19)** · [Original post](https://x.com/oscarmartin/status/2102731669853573582)
 
@@ -2154,7 +2202,7 @@ Three quick conversational lines asking for an animation comparing traditional s
 ```
 
 <a id="explainer-20"></a>
-### 84. Whiteboard tutorial for the Lemo-Opuscar video skill
+### 87. Whiteboard tutorial for the Lemo-Opuscar video skill
 
 by [@lemomo_ai](https://x.com/lemomo_ai) · 71s · 16:9 · **[▶ Run on APIKO](https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=explainer-20#explainer-20)** · [Original post](https://x.com/lemomo_ai/status/2104070024575242622)
 
@@ -2169,7 +2217,7 @@ Create a tutorial video explaining how to create videos using Lemo-Opuscar skill
 ```
 
 <a id="explainer-21"></a>
-### 85. 60s autonomous photon-journey explainer with real random walk
+### 88. 60s autonomous photon-journey explainer with real random walk
 
 by [@AstroTheWizard](https://x.com/AstroTheWizard) · 60s · 16:9 · **[▶ Run on APIKO](https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=explainer-21#explainer-21)** · [Original post](https://x.com/AstroTheWizard/status/2103629247751618782)
 
@@ -2201,7 +2249,7 @@ Quality is paramount. Build verification loops: render stills of every scene and
 ```
 
 <a id="explainer-22"></a>
-### 86. Fill talking-head gaps with 35–50 HyperFrames inserts
+### 89. Fill talking-head gaps with 35–50 HyperFrames inserts
 
 by [@theviclaw](https://x.com/theviclaw) · 16s · 16:9 · **[▶ Run on APIKO](https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=explainer-22#explainer-22)** · [Original post](https://x.com/theviclaw/status/2103896101120356793)
 
@@ -2218,7 +2266,7 @@ Style. Pick an aesthetic that's genuinely interesting and very, very cool, built
 ```
 
 <a id="explainer-23"></a>
-### 87. Figma-to-3D physics badge unlock screen
+### 90. Figma-to-3D physics badge unlock screen
 
 by [@BThreeAgency](https://x.com/BThreeAgency) · 11s · 4:3 · **[▶ Run on APIKO](https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=explainer-23#explainer-23)** · [Original post](https://x.com/BThreeAgency/status/2103739079745827092)
 
@@ -2234,7 +2282,7 @@ cursor following the rules of physics. Keep it fast and smooth, it should not be
 ```
 
 <a id="explainer-24"></a>
-### 88. Zero-spec 15s motion graphics showreel
+### 91. Zero-spec 15s motion graphics showreel
 
 by [@CaptainInsightX](https://x.com/CaptainInsightX) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=explainer-24#explainer-24)** · [Original post](https://x.com/CaptainInsightX/status/2103952120693285155)
 
@@ -2256,7 +2304,7 @@ how is this coming from one prompt 😭
 ```
 
 <a id="explainer-25"></a>
-### 89. Procedural physics space-colony game artifact
+### 92. Procedural physics space-colony game artifact
 
 by [@smallhusk](https://x.com/smallhusk) · 49s · 16:9 · **[▶ Run on APIKO](https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=explainer-25#explainer-25)** · [Original post](https://x.com/smallhusk/status/2104046074600272056)
 
@@ -2271,7 +2319,7 @@ A procedurally-generated game in infinite stranded space colonies with realistic
 ```
 
 <a id="explainer-26"></a>
-### 90. Frame-exact math-driven loop animation
+### 93. Frame-exact math-driven loop animation
 
 by [@Ishaaqahamed](https://x.com/Ishaaqahamed) · 15s · 1:1 · **[▶ Run on APIKO](https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=explainer-26#explainer-26)** · [Original post](https://x.com/Ishaaqahamed/status/2103837917538107563)
 
@@ -2288,7 +2336,7 @@ What I don't have is your taste.
 ```
 
 <a id="explainer-27"></a>
-### 91. One-shot first-visitor site explainer
+### 94. One-shot first-visitor site explainer
 
 by [@AmitSingha89](https://x.com/AmitSingha89) · 54s · 16:9 · **[▶ Run on APIKO](https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=explainer-27#explainer-27)** · [Original post](https://x.com/AmitSingha89/status/2103737604277780553)
 
@@ -2308,7 +2356,7 @@ Make a professional explainer video for https://anuprerna.com for a first-time v
 > Claude plans the shots and drives image and video tools through MCP or scripts. · 4 cases
 
 <a id="storyboard-to-video-01"></a>
-### 92. Infinite zoom through vintage collage worlds
+### 95. Infinite zoom through vintage collage worlds
 
 by [@koldo2k](https://x.com/koldo2k) · 20s · 16:9 · **[▶ Run on APIKO](https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=storyboard-to-video-01#storyboard-to-video-01)** · [Original post](https://x.com/koldo2k/status/2103129343253778767)
 
@@ -2349,7 +2397,7 @@ Show me screenshots before each expensive step.
 ```
 
 <a id="storyboard-to-video-02"></a>
-### 93. Short film through the Krea MCP in 10 minutes
+### 96. Short film through the Krea MCP in 10 minutes
 
 by [@angrypenguinPNG](https://x.com/angrypenguinPNG) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=storyboard-to-video-02#storyboard-to-video-02)** · [Original post](https://x.com/angrypenguinPNG/status/2102829318875537683)
 
@@ -2362,7 +2410,7 @@ https://github.com/user-attachments/assets/a95a6bb8-3940-4533-a5bf-af2226380d13
 The author connected the Krea MCP to Claude and says Opus 5.5 produced the 30-second 1280x720 film in one pass in about ten minutes. The generation cost was small and is reported in the post. Starter line to adapt: "Using the connected MCP, write a 30-second short film script, generate the shots and assemble them, and show me the plan first."
 
 <a id="storyboard-to-video-03"></a>
-### 94. Vertical review short: diagrams, TTS voice, Seedance opening
+### 97. Vertical review short: diagrams, TTS voice, Seedance opening
 
 by [@masahirochaen](https://x.com/masahirochaen) · 57s · 9:16 · **[▶ Run on APIKO](https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=storyboard-to-video-03#storyboard-to-video-03)** · [Original post](https://x.com/masahirochaen/status/2103872865770836012)
 
@@ -2375,7 +2423,7 @@ https://github.com/user-attachments/assets/6a30d473-9d1c-44fb-9c00-b47a0ef18f56
 The creator used Claude Opus 5.5 for the diagram animation, Gemini 3.8 Flash TTS for a cloned voice and Seedance 2.5 for the opening face and voice. The result is a 57-second 1080x1920 short. Starter line to adapt: "Animate this script as clean diagrams in 9:16, with space at the start for a presenter clip and timing I can match to a voice track."
 
 <a id="storyboard-to-video-04"></a>
-### 95. Eight-stage siege game, then a 60-second trailer
+### 98. Eight-stage siege game, then a 60-second trailer
 
 by [@KanaWorks_AI](https://x.com/KanaWorks_AI) · 60s · 16:9 · **[▶ Run on APIKO](https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=storyboard-to-video-04#storyboard-to-video-04)** · [Original post](https://x.com/KanaWorks_AI/status/2102684116525437206)
 
@@ -2393,7 +2441,7 @@ The author had Opus 5.5 build a website and an eight-stage side-scrolling siege 
 > Long autonomous runs and beat-synced films, some with agents drawing one chapter each. · 18 cases
 
 <a id="music-video-01"></a>
-### 96. "Claude Pop" music video from a 12-hour autonomous run
+### 99. "Claude Pop" music video from a 12-hour autonomous run
 
 by [@donaldjewkes](https://x.com/donaldjewkes) · 142s · 16:9 · **[▶ Run on APIKO](https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=music-video-01#music-video-01)** · [Original post](https://x.com/donaldjewkes/status/2102801274173587569)
 
@@ -2415,7 +2463,7 @@ make no mistakes.
 ```
 
 <a id="music-video-02"></a>
-### 97. 1990s demoscene demo in C/C++ and OpenGL
+### 100. 1990s demoscene demo in C/C++ and OpenGL
 
 by [@gandamu_ml](https://x.com/gandamu_ml) · 383s · 16:9 · **[▶ Run on APIKO](https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=music-video-02#music-video-02)** · [Original post](https://x.com/gandamu_ml/status/2102919394775220530)
 
@@ -2432,7 +2480,7 @@ I would like you to create a kickass, impressive 1990s style demoscene demo usin
 ```
 
 <a id="music-video-03"></a>
-### 98. Music video painted with p5.brush and parallel agents
+### 101. Music video painted with p5.brush and parallel agents
 
 by [@other__reality](https://x.com/other__reality) · 157s · 16:9 · **[▶ Run on APIKO](https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=music-video-03#music-video-03)** · [Original post](https://x.com/other__reality/status/2102514581684052169)
 
@@ -2445,7 +2493,7 @@ https://github.com/user-attachments/assets/19ac1237-6adb-4482-ac44-5e96bab89bfd
 Claude wrote an animation guide for parallel subagents and a storyboard, split the video into nine chapter files, drew with p5.js and p5.brush, and rendered frames in headless Chrome with FFmpeg. All animation took about 45 minutes; the song comes from elsewhere and is not the creator's. The film is about 157 seconds at 1920x1080. Starter line to adapt: "Write a storyboard and an animation guide, then have parallel agents draw one chapter each in p5.brush and render with headless Chrome and FFmpeg."
 
 <a id="music-video-04"></a>
-### 99. The same brief re-run with Midjourney and a moodboard
+### 102. The same brief re-run with Midjourney and a moodboard
 
 by [@anabology](https://x.com/anabology) · 307s · 16:9 · **[▶ Run on APIKO](https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=music-video-04#music-video-04)** · [Original post](https://x.com/anabology/status/2103534482930491441)
 
@@ -2458,7 +2506,7 @@ https://github.com/user-attachments/assets/f0162d5f-c9cc-40f0-ae40-f4cd1c5a7176
 The creator gave Opus 5.5 an existing popular brief, access to Midjourney and a moodboard, and let it run overnight; the author says the film was ready 12 hours later. It is about 306 seconds at 1920x1080 and became the most viewed case in this library. Starter line to adapt: "Follow this brief, use Midjourney for the look, and match the moodboard I attach."
 
 <a id="music-video-05"></a>
-### 100. "Stroke of a Pen": a vertical music video by an agent swarm
+### 103. "Stroke of a Pen": a vertical music video by an agent swarm
 
 by [@bradmillscan](https://x.com/bradmillscan) · 203s · 9:16 · **[▶ Run on APIKO](https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=music-video-05#music-video-05)** · [Original post](https://x.com/bradmillscan/status/2103108967194833310)
 
@@ -2471,7 +2519,7 @@ https://github.com/user-attachments/assets/94e93850-505e-475c-b6d8-9d8a1f04dc3d
 The author had Opus 5.5 read their Bitcoin and monetary-history notes, generated the song with a voice tool, then let a group of agents storyboard and code about 75 shots for a 3:23 vertical film. The first round needed two revisions, one of which rewrote the character rigs. Starter line to adapt: "Read these notes, write a song brief, storyboard 70 shots and code them in 9:16, cut on the beat."
 
 <a id="music-video-06"></a>
-### 101. Mid-Autumn paper-collage short in p5.brush
+### 104. Mid-Autumn paper-collage short in p5.brush
 
 by [@ring_hyacinth](https://x.com/ring_hyacinth) · 40s · 16:9 · **[▶ Run on APIKO](https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=music-video-06#music-video-06)** · [Original post](https://x.com/ring_hyacinth/status/2102986085328716066)
 
@@ -2484,7 +2532,7 @@ https://github.com/user-attachments/assets/57dcf36e-2875-4533-83e5-f3329420c4d2
 The creator provided the script and music; Opus 5.5 drew the animation frame by frame in JavaScript with p5.js and p5.brush for hand-painted texture, over backdrops made with an image model, and synthesised the sound effects with Node.js. The film runs about 40 seconds at 1920x1080. Starter line to adapt: "Animate this script in a paper-collage style with p5.brush, frame by frame, with synthesised sound effects."
 
 <a id="music-video-07"></a>
-### 102. Résumé showreel one-liner (ran 32 seconds)
+### 105. Résumé showreel one-liner (ran 32 seconds)
 
 by [@shneural](https://x.com/shneural) · 32s · 16:9 · **[▶ Run on APIKO](https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=music-video-07#music-video-07)** · [Original post](https://x.com/shneural/status/2103151003272962130)
 
@@ -2499,7 +2547,7 @@ make a dynamic 15-second motion graphics video that shows what an incredible mot
 ```
 
 <a id="music-video-08"></a>
-### 103. 120 BPM street-poster kinetic identity bumper
+### 106. 120 BPM street-poster kinetic identity bumper
 
 by [@techhalla](https://x.com/techhalla) · 20s · 1:1 · **[▶ Run on APIKO](https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=music-video-08#music-video-08)** · [Original post](https://x.com/techhalla/status/2103411244468498547)
 
@@ -2561,7 +2609,7 @@ Generic AI clichés (brains, robots, neural nets, sparkles), soft gradients, bou
 ```
 
 <a id="music-video-09"></a>
-### 104. 15-second Japanese kinetic typography music video
+### 107. 15-second Japanese kinetic typography music video
 
 by [@itnavi2022](https://x.com/itnavi2022) · 15s · 9:16 · **[▶ Run on APIKO](https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=music-video-09#music-video-09)** · [Original post](https://x.com/itnavi2022/status/2103416250743574988)
 
@@ -2576,7 +2624,7 @@ A concise Japanese request for dancing text synced to music, treated as a motion
 ```
 
 <a id="music-video-10"></a>
-### 105. 20-page Three.js sketchbook with synthesized felt piano
+### 108. 20-page Three.js sketchbook with synthesized felt piano
 
 by [@kloss_xyz](https://x.com/kloss_xyz) · 158s · 1:1 · **[▶ Run on APIKO](https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=music-video-10#music-video-10)** · [Original post](https://x.com/kloss_xyz/status/2104021881229869394)
 
@@ -2602,7 +2650,7 @@ When the book is finished, render the video yourself. Seed everything so the boo
 ```
 
 <a id="music-video-12"></a>
-### 106. 90-second showreel scored with an original piano piece
+### 109. 90-second showreel scored with an original piano piece
 
 by [@kloss_xyz](https://x.com/kloss_xyz) · 90s · 16:9 · **[▶ Run on APIKO](https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=music-video-12#music-video-12)** · [Original post](https://x.com/kloss_xyz/status/2103557735086428547)
 
@@ -2617,7 +2665,7 @@ make a dynamic 16:9 aspect ratio 90-second motion graphics video that shows exac
 ```
 
 <a id="music-video-15"></a>
-### 107. NumPy beat-detected B&W UI morph with approval gate
+### 110. NumPy beat-detected B&W UI morph with approval gate
 
 by [@diamai_](https://x.com/diamai_) · 30s · 4:5 · **[▶ Run on APIKO](https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=music-video-15#music-video-15)** · [Original post](https://x.com/diamai_/status/2104191375809954126)
 
@@ -2649,7 +2697,7 @@ For the final render, drive the page with Playwright, take 4 subframes per frame
 ```
 
 <a id="music-video-16"></a>
-### 108. "Nocturne": Highland night train over a stone viaduct
+### 111. "Nocturne": Highland night train over a stone viaduct
 
 by [@N1njaCodex](https://x.com/N1njaCodex) · 25s · 1:1 · **[▶ Run on APIKO](https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=music-video-16#music-video-16)** · [Original post](https://x.com/N1njaCodex/status/2102598487170822281)
 
@@ -2688,7 +2736,7 @@ Balance visual richness with smooth performance using instancing, geometry batch
 ```
 
 <a id="music-video-17"></a>
-### 109. 40s Remotion LLM explainer with cute token creatures
+### 112. 40s Remotion LLM explainer with cute token creatures
 
 by [@eyishazyer](https://x.com/eyishazyer) · 40s · 1:1 · **[▶ Run on APIKO](https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=music-video-17#music-video-17)** · [Original post](https://x.com/eyishazyer/status/2103454597641891922)
 
@@ -2792,7 +2840,7 @@ Build a cute, fast, visually engaging 40-second video that explains LLMs clearly
 ```
 
 <a id="music-video-18"></a>
-### 110. K-pop-paced AI-meme MV mixing JS and Seedance 2.5
+### 113. K-pop-paced AI-meme MV mixing JS and Seedance 2.5
 
 by [@anjmaxx](https://x.com/anjmaxx) · 20s · 4:5 · **[▶ Run on APIKO](https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=music-video-18#music-video-18)** · [Original post](https://x.com/anjmaxx/status/2103173729656459455)
 
@@ -2822,7 +2870,7 @@ You can also use search abilities and find other references to pull from for mot
 ```
 
 <a id="music-video-19"></a>
-### 111. Distilbook showreel with synthesized score
+### 114. Distilbook showreel with synthesized score
 
 by [@ajith_io](https://x.com/ajith_io) · 40s · 16:9 · **[▶ Run on APIKO](https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=music-video-19#music-video-19)** · [Original post](https://x.com/ajith_io/status/2103800569584562538)
 
@@ -2837,7 +2885,7 @@ Make a dynamic 40-second motion graphics video on Distilbook that shows what an 
 ```
 
 <a id="music-video-20"></a>
-### 112. Audio-synced intro film for myfolio.so
+### 115. Audio-synced intro film for myfolio.so
 
 by [@BogdanDragomir](https://x.com/BogdanDragomir) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=music-video-20#music-video-20)** · [Original post](https://x.com/BogdanDragomir/status/2104045641538412658)
 
@@ -2856,7 +2904,7 @@ Give your best, Ultracode, as if it’s your portfolio master piece.
 ```
 
 <a id="music-video-21"></a>
-### 113. 102s Remotion DevRel portfolio showreel
+### 116. 102s Remotion DevRel portfolio showreel
 
 by [@wani_shola](https://x.com/wani_shola) · 102s · 16:9 · **[▶ Run on APIKO](https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=music-video-21#music-video-21)** · [Original post](https://x.com/wani_shola/status/2103769906638459278)
 
@@ -2882,7 +2930,7 @@ Make a showreel-style motion graphics video for my portfolio website, http://sho
 > Stories and scenes written as code, from sand animation to ray-marched shaders. · 17 cases
 
 <a id="short-film-01"></a>
-### 114. Two-minute sand animation of 250 years of US history
+### 117. Two-minute sand animation of 250 years of US history
 
 by [@Michaelzsguo](https://x.com/Michaelzsguo) · 120s · 16:9 · **[▶ Run on APIKO](https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=short-film-01#short-film-01)** · [Original post](https://x.com/Michaelzsguo/status/2102592355165782312)
 
@@ -2897,7 +2945,7 @@ Make a 2-minute sand animation that tells the story of 250 years of U.S. history
 ```
 
 <a id="short-film-02"></a>
-### 115. Pelican on a bicycle with a custom GPU ray-marcher
+### 118. Pelican on a bicycle with a custom GPU ray-marcher
 
 by [@AxtonLiu](https://x.com/AxtonLiu) · 38s · 16:9 · **[▶ Run on APIKO](https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=short-film-02#short-film-02)** · [Original post](https://x.com/AxtonLiu/status/2103119648271290566)
 
@@ -2912,7 +2960,7 @@ https://github.com/user-attachments/assets/97793470-430e-4132-840e-fa590babcded
 ```
 
 <a id="short-film-03"></a>
-### 116. Tengwang Pavilion at Mid-Autumn, one WebGL2 shader
+### 119. Tengwang Pavilion at Mid-Autumn, one WebGL2 shader
 
 by [@DemitiyaGeekzen](https://x.com/DemitiyaGeekzen) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=short-film-03#short-film-03)** · [Original post](https://x.com/DemitiyaGeekzen/status/2103517910274818523)
 
@@ -2927,7 +2975,7 @@ https://github.com/user-attachments/assets/f066e58e-c1a1-455d-a24e-436e72145c5d
 ```
 
 <a id="short-film-04"></a>
-### 117. Porco Rosso-style sunset dogfight in Three.js
+### 120. Porco Rosso-style sunset dogfight in Three.js
 
 by [@NFT_Chen](https://x.com/NFT_Chen) · 14s · 16:9 · **[▶ Run on APIKO](https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=short-film-04#short-film-04)** · [Original post](https://x.com/NFT_Chen/status/2103401780117938683)
 
@@ -2942,7 +2990,7 @@ https://github.com/user-attachments/assets/7159116d-018b-43d7-8975-8adf4c4fc0e8
 ```
 
 <a id="short-film-05"></a>
-### 118. Austerlitz, 2 December 1805: a five-minute film in code
+### 121. Austerlitz, 2 December 1805: a five-minute film in code
 
 by [@WinterArc2125](https://x.com/WinterArc2125) · 301s · 16:9 · **[▶ Run on APIKO](https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=short-film-05#short-film-05)** · [Original post](https://x.com/WinterArc2125/status/2103116235009347650)
 
@@ -2955,7 +3003,7 @@ https://github.com/user-attachments/assets/1c0e28d6-23a9-473c-9e5d-4f4b14624b8e
 The author had Opus 5.5 write the engine, soldiers, score and narration for a five-minute film, using satellite height data for the hills and the true sunrise position for that date. Setup took about 90 minutes and rendering about 4 hours; the code is public. Starter line to adapt: "Make a 5-minute film of this battle in code: real terrain, correct sun position, an original score and narration."
 
 <a id="short-film-06"></a>
-### 119. Low-poly 3D retelling of "The Taoist of Laoshan"
+### 122. Low-poly 3D retelling of "The Taoist of Laoshan"
 
 by [@wshuyi](https://x.com/wshuyi) · 359s · 16:9 · **[▶ Run on APIKO](https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=short-film-06#short-film-06)** · [Original post](https://x.com/wshuyi/status/2103308292613345504)
 
@@ -2968,7 +3016,7 @@ https://github.com/user-attachments/assets/e385a9b4-ab11-46d2-acfd-e08ee0a62990
 The author ran Claude Code with Opus 5.5 and supplied only their cloned voice, with no storyboard or ready-made video skill, to test whether the model can shoot a story end to end. The result is a 3D retelling of about six minutes at 1920x1080. Starter line to adapt: "Retell this short story as a low-poly 3D film with my narration track, planning the shots yourself."
 
 <a id="short-film-07"></a>
-### 120. 160x90 pixel runner dodging meteors in pure Canvas
+### 123. 160x90 pixel runner dodging meteors in pure Canvas
 
 by [@riku720720](https://x.com/riku720720) · 19s · 16:9 · **[▶ Run on APIKO](https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=short-film-07#short-film-07)** · [Original post](https://x.com/riku720720/status/2102515055116063144)
 
@@ -3051,7 +3099,7 @@ Vanilla JavaScript と Canvas 2D を使い、オレンジ色のピクセルキ�
 ```
 
 <a id="short-film-08"></a>
-### 121. Up to 15 agents unleashed on a 2D story animation
+### 124. Up to 15 agents unleashed on a 2D story animation
 
 by [@ALSK_ai](https://x.com/ALSK_ai) · 60s · 16:9 · **[▶ Run on APIKO](https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=short-film-08#short-film-08)** · [Original post](https://x.com/ALSK_ai/status/2103135536634630632)
 
@@ -3070,7 +3118,7 @@ Open prompt asking for a 4-minute voiced 2D animated story using up to 15 agents
 ```
 
 <a id="short-film-09"></a>
-### 122. Opening title sequence for a movie about the AI
+### 125. Opening title sequence for a movie about the AI
 
 by [@goodside](https://x.com/goodside) · 75s · 16:9 · **[▶ Run on APIKO](https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=short-film-09#short-film-09)** · [Original post](https://x.com/goodside/status/2102937913726235004)
 
@@ -3085,7 +3133,7 @@ Imagine there exists a really good movie about you. Animate the opening credits 
 ```
 
 <a id="short-film-10"></a>
-### 123. Two-step micro-drama workflow with CapCut coaching
+### 126. Two-step micro-drama workflow with CapCut coaching
 
 by [@AI_DVD6](https://x.com/AI_DVD6) · 107s · 3:2 · **[▶ Run on APIKO](https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=short-film-10#short-film-10)** · [Original post](https://x.com/AI_DVD6/status/2103444180861178199)
 
@@ -3466,7 +3514,7 @@ Shot 03：待处理
 ```
 
 <a id="short-film-11"></a>
-### 124. Four seasons outside a Wes Anderson train window
+### 127. Four seasons outside a Wes Anderson train window
 
 by [@itsolelehmann](https://x.com/itsolelehmann) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=short-film-11#short-film-11)** · [Original post](https://x.com/itsolelehmann/status/2103124033365762215)
 
@@ -3481,7 +3529,7 @@ One-line atmospheric brief: a warm carriage, coffee on the table and shifting se
 ```
 
 <a id="short-film-12"></a>
-### 125. 81 years of Indonesian history in 59 seconds
+### 128. 81 years of Indonesian history in 59 seconds
 
 by [@hanifproduktif](https://x.com/hanifproduktif) · 59s · 9:16 · **[▶ Run on APIKO](https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=short-film-12#short-film-12)** · [Original post](https://x.com/hanifproduktif/status/2102695622042411419)
 
@@ -3496,7 +3544,7 @@ Create an animation that quickly recaps the 81 years of Indonesian history. The 
 ```
 
 <a id="short-film-13"></a>
-### 126. Pure HTML/CSS/JS scenic animation, 30s+ open brief
+### 129. Pure HTML/CSS/JS scenic animation, 30s+ open brief
 
 by [@edwinhayward](https://x.com/edwinhayward) · 61s · 1:2 · **[▶ Run on APIKO](https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=short-film-13#short-film-13)** · [Original post](https://x.com/edwinhayward/status/2102569255657259036)
 
@@ -3511,7 +3559,7 @@ Build a gorgeous animation using only pure JS, CSS, HTML. It should be an entert
 ```
 
 <a id="short-film-15"></a>
-### 127. 28s torn-paper collage love note in pure Canvas
+### 130. 28s torn-paper collage love note in pure Canvas
 
 by [@BitcoinMnemo](https://x.com/BitcoinMnemo) · 28s · 16:9 · **[▶ Run on APIKO](https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=short-film-15#short-film-15)** · [Original post](https://x.com/BitcoinMnemo/status/2102790323483365795)
 
@@ -3526,7 +3574,7 @@ Create a pure JavaScript canvas animation (no images or assets). 28-second whims
 ```
 
 <a id="short-film-16"></a>
-### 128. Vertical shadow-theatre short: what makes a place home?
+### 131. Vertical shadow-theatre short: what makes a place home?
 
 by [@x4b47x](https://x.com/x4b47x) · 57s · 9:16 · **[▶ Run on APIKO](https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=short-film-16#short-film-16)** · [Original post](https://x.com/x4b47x/status/2103019799614034026)
 
@@ -3541,7 +3589,7 @@ Create a pure javascript animation. 30-60s, vertical 9:16, paper cut-out shadow 
 ```
 
 <a id="short-film-17"></a>
-### 129. Wordless JS short: everyone orders AI, one girl asks what it likes
+### 132. Wordless JS short: everyone orders AI, one girl asks what it likes
 
 by [@aiclass_g2](https://x.com/aiclass_g2) · 40s · 16:9 · **[▶ Run on APIKO](https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=short-film-17#short-film-17)** · [Original post](https://x.com/aiclass_g2/status/2102532031708377471)
 
@@ -3556,7 +3604,7 @@ Generates every frame and music track in JavaScript, relying on visual staging i
 ```
 
 <a id="short-film-18"></a>
-### 130. 45-second silent short where sound tells half the story
+### 133. 45-second silent short where sound tells half the story
 
 by [@KamStudioLabs](https://x.com/KamStudioLabs) · 46s · 21:9 · **[▶ Run on APIKO](https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=short-film-18#short-film-18)** · [Original post](https://x.com/KamStudioLabs/status/2102908742518100086)
 
@@ -3576,7 +3624,7 @@ Make a 45-second silent short film with no dialogue, where sound tells half the 
 > Scenes built through Blender Python or MCP, plus simulations written in JavaScript. · 17 cases
 
 <a id="3d-blender-01"></a>
-### 131. Market Street, San Francisco, the day before 1906
+### 134. Market Street, San Francisco, the day before 1906
 
 by [@alexalbert__](https://x.com/alexalbert__) · 8s · 4:3 · **[▶ Run on APIKO](https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=3d-blender-01#3d-blender-01)** · [Original post](https://x.com/alexalbert__/status/2102466523164274839)
 
@@ -3595,7 +3643,7 @@ Provide a 10 second video up the street.
 ```
 
 <a id="3d-blender-02"></a>
-### 132. Same procedural Blender shot: Opus 5.5 vs GPT-6 Astra
+### 135. Same procedural Blender shot: Opus 5.5 vs GPT-6 Astra
 
 by [@Stefan_3D_AI](https://x.com/Stefan_3D_AI) · 46s · 16:9 · **[▶ Run on APIKO](https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=3d-blender-02#3d-blender-02)** · [Original post](https://x.com/Stefan_3D_AI/status/2102471841046786153)
 
@@ -3608,7 +3656,7 @@ https://github.com/user-attachments/assets/52f1dedf-18d3-4dc3-8ba6-3539154e35bc
 The author gave two models the same prompt: build everything procedurally in Blender, render a 10-second shot and record a build timelapse. Opus 5.5 took 35 minutes and wrote far more output tokens than its rival. The clip runs 46 seconds at 1920x1080. Starter line to adapt: "Build a scene procedurally in Blender Python only, render a 10-second shot, and record a timelapse of the build."
 
 <a id="3d-blender-04"></a>
-### 133. GPU fluid-simulated campfire, self-critiqued 40 times
+### 136. GPU fluid-simulated campfire, self-critiqued 40 times
 
 by [@NathanWilbanks_](https://x.com/NathanWilbanks_) · 38s · 16:9 · **[▶ Run on APIKO](https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=3d-blender-04#3d-blender-04)** · [Original post](https://x.com/NathanWilbanks_/status/2103881538592981110)
 
@@ -3621,7 +3669,7 @@ https://github.com/user-attachments/assets/a3613517-128c-46eb-8cc2-4139b731e710
 The author asked for the most realistic fire possible using only JavaScript. Claude wrote a GPU fluid simulation with blackbody flame colour, rendered frames offline, had a vision model critique them about 40 times, and drove the sound from flame brightness. The result is a 38-second 1080p film from one HTML file. Starter line to adapt: "Build the most realistic campfire you can in JavaScript, render a frame, critique it like a VFX supervisor, fix it and repeat."
 
 <a id="3d-blender-06"></a>
-### 134. Windmill modelled, rigged and animated in 15 minutes
+### 137. Windmill modelled, rigged and animated in 15 minutes
 
 by [@Higgsfield](https://x.com/higgsfield_ai) · 21s · 9:16 · **[▶ Run on APIKO](https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=3d-blender-06#3d-blender-06)** · [Original post](https://x.com/higgsfield_ai/status/2102453658889953717)
 
@@ -3634,7 +3682,7 @@ https://github.com/user-attachments/assets/76e7d3fa-0892-4d73-8007-f710bccaa3f9
 The vendor says Claude Opus 5.5 modelled, rigged, textured and animated a windmill in Blender in 15 minutes through an MCP connection. The clip is a 21-second 1080x1920 vertical video; a longer tutorial is linked from the post. Starter line to adapt: "In Blender over MCP, model a windmill, rig its blades, texture it and animate it turning."
 
 <a id="3d-blender-08"></a>
-### 135. "Rain Station": 30s 2.5D anime storyboard in Python
+### 138. "Rain Station": 30s 2.5D anime storyboard in Python
 
 by [@zhu185178](https://x.com/zhu185178) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=3d-blender-08#3d-blender-08)** · [Original post](https://x.com/zhu185178/status/2103757767727255661)
 
@@ -3666,7 +3714,7 @@ Bypasses Remotion for a custom Python + FFmpeg 2.5D compositor with Depth Anythi
 ```
 
 <a id="3d-blender-10"></a>
-### 136. Kung Fu Panda-style mascot training montage in code
+### 139. Kung Fu Panda-style mascot training montage in code
 
 by [@ishuagra02](https://x.com/ishuagra02) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=3d-blender-10#3d-blender-10)** · [Original post](https://x.com/ishuagra02/status/2102788832273801700)
 
@@ -3681,7 +3729,7 @@ Create a 30 second animation entirely in code featuring a growth montage, inspir
 ```
 
 <a id="3d-blender-11"></a>
-### 137. Particle-built Santa Monica beach across day and night
+### 140. Particle-built Santa Monica beach across day and night
 
 by [@ishuagra02](https://x.com/ishuagra02) · 60s · 16:9 · **[▶ Run on APIKO](https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=3d-blender-11#3d-blender-11)** · [Original post](https://x.com/ishuagra02/status/2102920408743678129)
 
@@ -3696,7 +3744,7 @@ Create a stylistic 3D environment of a busy Santa Monica beach that adapts to th
 ```
 
 <a id="3d-blender-13"></a>
-### 138. Procedural 3D game main-menu backdrop in Three.js
+### 141. Procedural 3D game main-menu backdrop in Three.js
 
 by [@majidmanzarpour](https://x.com/majidmanzarpour) · 16s · 3:2 · **[▶ Run on APIKO](https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=3d-blender-13#3d-blender-13)** · [Original post](https://x.com/majidmanzarpour/status/2102544198335373576)
 
@@ -3711,7 +3759,7 @@ recreate this perfectly, fully procedural, animated, main menu background in thr
 ```
 
 <a id="3d-blender-14"></a>
-### 139. Interactive 3D medieval castle built in Three.js
+### 142. Interactive 3D medieval castle built in Three.js
 
 by [@vib3coded](https://x.com/vib3coded) · 36s · 21:9 · **[▶ Run on APIKO](https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=3d-blender-14#3d-blender-14)** · [Original post](https://x.com/vib3coded/status/2103257873203462412)
 
@@ -3752,7 +3800,7 @@ Return the completed standalone HTML file.
 ```
 
 <a id="3d-blender-15"></a>
-### 140. Voxel soccer dribble and goal in one Three.js file
+### 143. Voxel soccer dribble and goal in one Three.js file
 
 by [@AGI_FromWalmart](https://x.com/AGI_FromWalmart) · 19s · 21:9 · **[▶ Run on APIKO](https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=3d-blender-15#3d-blender-15)** · [Original post](https://x.com/AGI_FromWalmart/status/2102739444256383089)
 
@@ -3767,7 +3815,7 @@ Create a single HTML file with Three.js (CDN) for a simple voxel-style soccer an
 ```
 
 <a id="3d-blender-16"></a>
-### 141. Blender model and 90-second Hindenburg disaster render
+### 144. Blender model and 90-second Hindenburg disaster render
 
 by [@aimanhasnoname](https://x.com/aimanhasnoname) · 90s · 16:9 · **[▶ Run on APIKO](https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=3d-blender-16#3d-blender-16)** · [Original post](https://x.com/aimanhasnoname/status/2102547809140355250)
 
@@ -3782,7 +3830,7 @@ make me a model of the Hundenberg on blender make me a realistic video of the ac
 ```
 
 <a id="3d-blender-17"></a>
-### 142. Stormy coast lighthouse in Blender Python
+### 145. Stormy coast lighthouse in Blender Python
 
 by [@PawelJLisowski](https://x.com/PawelJLisowski) · 10s · 16:9 · **[▶ Run on APIKO](https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=3d-blender-17#3d-blender-17)** · [Original post](https://x.com/PawelJLisowski/status/2122977741993660867)
 
@@ -3801,7 +3849,7 @@ Can you guess which is which?
 ```
 
 <a id="3d-blender-18"></a>
-### 143. Porco Rosso sunset dogfight in Three.js
+### 146. Porco Rosso sunset dogfight in Three.js
 
 by [@NFT_Chen](https://x.com/NFT_Chen) · 14s · 16:9 · **[▶ Run on APIKO](https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=3d-blender-18#3d-blender-18)** · [Original post](https://x.com/NFT_Chen/status/2103882415299350878)
 
@@ -3820,7 +3868,7 @@ by [@NFT_Chen](https://x.com/NFT_Chen) · 14s · 16:9 · **[▶ Run on APIKO](ht
 ```
 
 <a id="3d-blender-19"></a>
-### 144. Walkable Starry Night 3D cat-spotting game
+### 147. Walkable Starry Night 3D cat-spotting game
 
 by [@MandelDuck](https://x.com/MandelDuck) · 34s · 16:9 · **[▶ Run on APIKO](https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=3d-blender-19#3d-blender-19)** · [Original post](https://x.com/MandelDuck/status/2103802923465768972)
 
@@ -3835,7 +3883,7 @@ can you make a 3d game where you walk around and spot cats inside of a van gogh 
 ```
 
 <a id="3d-blender-20"></a>
-### 145. Inverted Three.js snowglobe poem world
+### 148. Inverted Three.js snowglobe poem world
 
 by [@VinceLee766945](https://x.com/VinceLee766945) · 59s · 16:9 · **[▶ Run on APIKO](https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=3d-blender-20#3d-blender-20)** · [Original post](https://x.com/VinceLee766945/status/2126171890343436444)
 
@@ -3861,7 +3909,7 @@ Built with Claude Opus 5.5 + Three.js.
 ```
 
 <a id="3d-blender-21"></a>
-### 146. Voxel Chongqing dusk cliff city in Three.js
+### 149. Voxel Chongqing dusk cliff city in Three.js
 
 by [@0xkkai](https://x.com/0xkkai) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=3d-blender-21#3d-blender-21)** · [Original post](https://x.com/0xkkai/status/2126074977002651904)
 
@@ -3876,7 +3924,7 @@ chongqing in voxels: a city stacked on a cliff above a river, dusk
 ```
 
 <a id="3d-blender-22"></a>
-### 147. CatWalk 200KB Three.js moonlit canal game
+### 150. CatWalk 200KB Three.js moonlit canal game
 
 by [@blitast_studio](https://x.com/blitast_studio) · 36s · 16:9 · **[▶ Run on APIKO](https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=3d-blender-22#3d-blender-22)** · [Original post](https://x.com/blitast_studio/status/2104003920251257328)
 
@@ -3903,7 +3951,7 @@ Claude Opus 5.5
 > Claude as editor: cutting footage, driving After Effects or Resolve, assembling demo reels. · 14 cases
 
 <a id="video-editing-01"></a>
-### 148. Raw talking-head clip cut into a punchy edit
+### 151. Raw talking-head clip cut into a punchy edit
 
 by [@sab8a](https://x.com/sab8a) · 37s · 16:9 · **[▶ Run on APIKO](https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=video-editing-01#video-editing-01)** · [Original post](https://x.com/sab8a/status/2103144778481475686)
 
@@ -3918,7 +3966,7 @@ Cut a raw talking-head clip into a punchy, fun edit with subtitles, graphics and
 ```
 
 <a id="video-editing-02"></a>
-### 149. Opus 5.5 driving After Effects on generated clips
+### 152. Opus 5.5 driving After Effects on generated clips
 
 by [@aicreataro](https://x.com/aicreataro) · 32s · 16:9 · **[▶ Run on APIKO](https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=video-editing-02#video-editing-02)** · [Original post](https://x.com/aicreataro/status/2103757144789221819)
 
@@ -3931,7 +3979,7 @@ https://github.com/user-attachments/assets/b73b7c64-9b33-478f-adfc-74c279a7d01e
 The author generated a song and two 15-second dance clips, then had Opus 5.5 operate After Effects: extract the dancer's skeleton frame by frame and use it to move text, light and the camera. The output is an .aep project that a person can still edit. Starter line to adapt: "Extract a skeleton from this clip and use it to attach lyrics and light to the dancer in After Effects, with a different effect per chapter."
 
 <a id="video-editing-03"></a>
-### 150. A full YouTube video edited through DaVinci Resolve
+### 153. A full YouTube video edited through DaVinci Resolve
 
 by [@NickSpisak_](https://x.com/NickSpisak_) · 539s · 16:9 · **[▶ Run on APIKO](https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=video-editing-03#video-editing-03)** · [Original post](https://x.com/NickSpisak_/status/2103511092043628807)
 
@@ -3944,7 +3992,7 @@ https://github.com/user-attachments/assets/05ff9091-c704-4686-a40b-baf8f4c1a09b
 The creator used raw clips from a recorder, DaVinci Resolve controlled over MCP, HyperFrames for B-roll and animation, and Claude Opus 5.5 as the editor. The result is a 9-minute 4K video; the prompt is in the linked video and article. Starter line to adapt: "Edit these raw clips into a 9-minute video in Resolve, cut the pauses, add B-roll cards and captions."
 
 <a id="video-editing-04"></a>
-### 151. Grok-generated dance clip recut by Opus 5.5
+### 154. Grok-generated dance clip recut by Opus 5.5
 
 by [@Gorden_Sun](https://x.com/Gorden_Sun) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=video-editing-04#video-editing-04)** · [Original post](https://x.com/Gorden_Sun/status/2104009748874141941)
 
@@ -3957,7 +4005,7 @@ https://github.com/user-attachments/assets/bea453e6-d1d3-4ddd-98b6-77beee2f5718
 The author posted a raw video generated by a video model next to the version recut and packaged by Opus 5.5 and wrote that the editing app may now be threatened. Both clips are about 15 seconds. Starter line to adapt: "Recut this clip with beat-matched cuts, captions and a title card, and keep the original audio."
 
 <a id="video-editing-05"></a>
-### 152. Opus played its own game and cut the best moments
+### 155. Opus played its own game and cut the best moments
 
 by [@rehan_shei](https://x.com/rehan_shei) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=video-editing-05#video-editing-05)** · [Original post](https://x.com/rehan_shei/status/2103755997533839416)
 
@@ -3970,7 +4018,7 @@ https://github.com/user-attachments/assets/096b166c-7f68-4f0f-800b-26d2ef99d838
 The author built a game with a Unity command-line setup and Opus 5.5, then had the model play it with several characters and splice the best moments into a demo video. The game is playable in the browser, and the clip is about 30 seconds at 1920x1080. Starter line to adapt: "Play this game with each character, record it, and cut a 30-second demo reel of the best moments."
 
 <a id="video-editing-06"></a>
-### 153. Demo reel for a 110K-body WebGPU physics solver
+### 156. Demo reel for a 110K-body WebGPU physics solver
 
 by [@nybobs](https://x.com/nybobs) · 26s · 16:9 · **[▶ Run on APIKO](https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=video-editing-06#video-editing-06)** · [Original post](https://x.com/nybobs/status/2103385835328680050)
 
@@ -3983,7 +4031,7 @@ https://github.com/user-attachments/assets/77298e62-d2b7-4ffd-80a3-eda1314366c0
 The author implemented a published physics solver in WebGPU with Three.js using Opus 5.5, and says the model also assembled this 26-second demo reel from a single prompt in Claude Code. The code is public under the MIT licence. Starter line to adapt: "Make a 25-second demo reel of this project: camera moves, a title card and captions."
 
 <a id="video-editing-08"></a>
-### 154. 15-second showreel structured beat by beat
+### 157. 15-second showreel structured beat by beat
 
 by [@darel023](https://x.com/darel023) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=video-editing-08#video-editing-08)** · [Original post](https://x.com/darel023/status/2103424524297420829)
 
@@ -3998,7 +4046,7 @@ You''re a world-class motion designer, and this is your 15-second résumé reel.
 ```
 
 <a id="video-editing-09"></a>
-### 155. Fast social cut with Open Edit, minus silences
+### 158. Fast social cut with Open Edit, minus silences
 
 by [@sab8a](https://x.com/sab8a) · 20s · 1:1 · **[▶ Run on APIKO](https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=video-editing-09#video-editing-09)** · [Original post](https://x.com/sab8a/status/2103591152847118409)
 
@@ -4013,7 +4061,7 @@ Use Open Edit - Can you edit this video into a snappy, fast-paced social media v
 ```
 
 <a id="video-editing-10"></a>
-### 156. Mascot travel montage across Colombia in pure code
+### 159. Mascot travel montage across Colombia in pure code
 
 by [@alarcon7a](https://x.com/alarcon7a) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=video-editing-10#video-editing-10)** · [Original post](https://x.com/alarcon7a/status/2103228872577765420)
 
@@ -4028,7 +4076,7 @@ Create a 30-second animation entirely in code featuring a travel and capability 
 ```
 
 <a id="video-editing-11"></a>
-### 157. Mascot editing a Mid-Autumn vertical clip in one take
+### 160. Mascot editing a Mid-Autumn vertical clip in one take
 
 by [@Gorden_Sun](https://x.com/Gorden_Sun) · 57s · 9:16 · **[▶ Run on APIKO](https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=video-editing-11#video-editing-11)** · [Original post](https://x.com/Gorden_Sun/status/2103509008049144287)
 
@@ -4054,7 +4102,7 @@ Opus 5.5 是主角。制作一段动画，时长由你发挥。
 ```
 
 <a id="video-editing-12"></a>
-### 158. Time-driven HTML/JS pipeline via Playwright and FFmpeg
+### 161. Time-driven HTML/JS pipeline via Playwright and FFmpeg
 
 by [@xelandre__](https://x.com/xelandre__) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=video-editing-12#video-editing-12)** · [Original post](https://x.com/xelandre__/status/2103473030160687413)
 
@@ -4069,7 +4117,7 @@ Code-driven animation: an HTML/JS page where every frame is calculated from the 
 ```
 
 <a id="video-editing-14"></a>
-### 159. 90-second code-driven history of LLM research
+### 162. 90-second code-driven history of LLM research
 
 by [@calebcterry](https://x.com/calebcterry) · 90s · 16:9 · **[▶ Run on APIKO](https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=video-editing-14#video-editing-14)** · [Original post](https://x.com/calebcterry/status/2103149485023023601)
 
@@ -4084,7 +4132,7 @@ Create an animation entirely in code featuring a growth montage of the history o
 ```
 
 <a id="video-editing-15"></a>
-### 160. No-slow-fade showreel rendered via Playwright + FFmpeg
+### 163. No-slow-fade showreel rendered via Playwright + FFmpeg
 
 by [@aichrislee](https://x.com/aichrislee) · 19s · 16:9 · **[▶ Run on APIKO](https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=video-editing-15#video-editing-15)** · [Original post](https://x.com/aichrislee/status/2103878567540961335)
 
@@ -4103,7 +4151,7 @@ Do not ask me any questions. Just build it and give me the MP4.
 ```
 
 <a id="video-editing-16"></a>
-### 161. Code-drawn cartoon story script engine
+### 164. Code-drawn cartoon story script engine
 
 by [@wayofzorro](https://x.com/wayofzorro) · 85s · 9:16 · **[▶ Run on APIKO](https://apiko.app/claude-opus-5-5-video-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-claude-opus-5.5-video-prompts&utm_content=video-editing-16#video-editing-16)** · [Original post](https://x.com/wayofzorro/status/2126505611126849543)
 
@@ -4217,6 +4265,7 @@ The examples here are from Opus 5.5. APIKO has a comparison of the two models if
 
 **More prompt collections**
 
+- [Awesome Kling 4.5 Prompts](https://github.com/tong0619453646-dev/awesome-kling-4.5-prompts)
 - [Awesome HappyWan Prompts](https://github.com/tong0619453646-dev/awesome-happywan-prompts)
 - [Awesome Seedance 2.5 Prompts](https://github.com/tong0619453646-dev/awesome-seedance-2.5-prompts)
 - [Awesome Seedance 2.0 Prompts](https://github.com/tong0619453646-dev/awesome-seedance-2.0-prompts)
