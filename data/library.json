@@ -11104,6 +11104,207 @@
      ]
     }
    }
+  },
+  {
+   "id": "motion-graphics-55",
+   "category": "motion-graphics",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "motion-graphics-55.mp4"
+    ],
+    "poster": "motion-graphics-55.webp",
+    "width": 720,
+    "height": 1280
+   },
+   "seconds": 25,
+   "ratio": "9:16",
+   "author": {
+    "name": "bedrixbt",
+    "url": "https://x.com/bedrixbt"
+   },
+   "sourceUrl": "https://x.com/bedrixbt/status/2135301653725401540",
+   "needsReference": false,
+   "preview": "bana insanların evrene kıyasla ne kadar küçük ve önemsiz olduğunu anlattığın 25 saniyelik viral olma potansiyelli bir video hazırla.",
+   "complete": true,
+   "prompt": "bana insanların evrene kıyasla ne kadar küçük ve önemsiz olduğunu anlattığın 25 saniyelik viral olma potansiyelli bir video hazırla.",
+   "text": {
+    "en": {
+     "title": "25s Cosmic Scale & Human Insignificance Video",
+     "summary": "A concise 25s viral-style video prompt visualizing how tiny humanity is against the vastness of the universe.",
+     "tags": [
+      "25s",
+      "cosmos",
+      "explainer",
+      "viral"
+     ]
+    },
+    "zh": {
+     "title": "25秒宇宙尺度下人类渺小感科普短片",
+     "summary": "简洁直接的25秒传播向视频提示词，用震撼的宇宙尺度对比揭示人类在浩瀚星海中的微不足道。",
+     "tags": [
+      "25秒",
+      "宇宙尺度",
+      "科普动画",
+      "传播向"
+     ]
+    },
+    "zh-TW": {
+     "title": "25秒宇宙尺度下人類渺小感科普短片",
+     "summary": "簡潔直接的25秒傳播向影片提示詞，用震撼的宇宙尺度對比揭示人類在浩瀚星海中的微不足道。",
+     "tags": [
+      "25秒",
+      "宇宙尺度",
+      "科普動畫",
+      "傳播向"
+     ]
+    },
+    "ko": {
+     "title": "25초 우주 스케일과 인간의 미소함 영상",
+     "summary": "광활한 우주 앞에서 인간이 얼마나 작고 보잘것없는 존재인지 25초 만에 풀어내는 바이럴 모션 프롬프트.",
+     "tags": [
+      "25초",
+      "우주스케일",
+      "설명영상",
+      "바이럴"
+     ]
+    }
+   }
+  },
+  {
+   "id": "3d-blender-25",
+   "category": "3d-blender",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "3d-blender-25.mp4"
+    ],
+    "poster": "3d-blender-25.webp",
+    "width": 1280,
+    "height": 720
+   },
+   "seconds": 91,
+   "ratio": "16:9",
+   "author": {
+    "name": "cosmoscharf",
+    "url": "https://x.com/cosmoscharf"
+   },
+   "sourceUrl": "https://x.com/cosmoscharf/status/2135524166258524402",
+   "needsReference": false,
+   "preview": "make the most absurd photo realistic animated 3D rube goldberg machine imaginable. make it as insane and over the top as possible",
+   "complete": true,
+   "prompt": "make the most absurd photo realistic animated 3D rube goldberg machine imaginable. make it as insane and over the top as possible",
+   "text": {
+    "en": {
+     "title": "Absurd Photorealistic 3D Rube Goldberg Machine",
+     "summary": "An unrestrained prompt pushing photorealistic 3D animation to build an absurd, over-the-top Rube Goldberg contraption.",
+     "tags": [
+      "3d-blender",
+      "photorealistic",
+      "rube-goldberg",
+      "physics"
+     ]
+    },
+    "zh": {
+     "title": "极致写实荒诞3D鲁布·戈德堡连锁机关",
+     "summary": "极简强指令提示词，驱动写实3D动画打造天马行空、极度夸张的荒诞连锁机械装置。",
+     "tags": [
+      "3D动画",
+      "写实渲染",
+      "连锁机关",
+      "物理模拟"
+     ]
+    },
+    "zh-TW": {
+     "title": "極致寫實荒誕3D魯布·戈德堡連鎖機關",
+     "summary": "極簡強指令提示詞，驅動寫實3D動畫打造天馬行空、極度誇張的荒誕連鎖機械裝置。",
+     "tags": [
+      "3D動畫",
+      "寫實算圖",
+      "連鎖機關",
+      "物理模擬"
+     ]
+    },
+    "ko": {
+     "title": "극사실 3D 초현실 루브 골드버그 장치",
+     "summary": "상상을 초월할 만큼 과장되고 기발한 포토리얼 3D 연쇄 반응 기계를 구현하도록 이끄는 간결한 프롬프트.",
+     "tags": [
+      "3D애니",
+      "포토리얼",
+      "연쇄장치",
+      "물리엔진"
+     ]
+    }
+   }
+  },
+  {
+   "id": "motion-graphics-58",
+   "category": "motion-graphics",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "motion-graphics-58.mp4"
+    ],
+    "poster": "motion-graphics-58.webp",
+    "width": 1280,
+    "height": 860
+   },
+   "seconds": 27,
+   "ratio": "3:2",
+   "author": {
+    "name": "evachenbuilds",
+    "url": "https://x.com/evachenbuilds"
+   },
+   "sourceUrl": "https://x.com/evachenbuilds/status/2135385451339055571",
+   "needsReference": false,
+   "preview": "A paper airplane flying through a city at night. Take it as far as it can possibly go.",
+   "complete": true,
+   "prompt": "A paper airplane flying through a city at night. Take it as far as it can possibly go.",
+   "text": {
+    "en": {
+     "title": "Paper Airplane Night City Flight",
+     "summary": "An open-ended atmospheric prompt sending a paper airplane soaring through a nocturnal city pushed to visual limits.",
+     "tags": [
+      "night-city",
+      "flight",
+      "3d-motion",
+      "atmospheric"
+     ]
+    },
+    "zh": {
+     "title": "纸飞机夜城穿行极限视觉挑战",
+     "summary": "高上限意境提示词，让一架纸飞机在霓虹夜城间穿行飞翔，鼓励模型把视觉表现力推向极致。",
+     "tags": [
+      "夜城飞行",
+      "纸飞机",
+      "氛围感",
+      "视觉挑战"
+     ]
+    },
+    "zh-TW": {
+     "title": "紙飛機夜城穿行極限視覺挑戰",
+     "summary": "高上限意境提示詞，讓一架紙飛機在霓虹夜城間穿行飛翔，鼓勵模型把視覺表現力推向極致。",
+     "tags": [
+      "夜城飛行",
+      "紙飛機",
+      "氛圍感",
+      "視覺挑戰"
+     ]
+    },
+    "ko": {
+     "title": "밤 도시를 가르는 종이비행기 비행",
+     "summary": "네온 불빛 가득한 밤 도시 속을 끝없이 날아오르는 종이비행기를 통해 연출의 한계를 밀어붙이는 프롬프트.",
+     "tags": [
+      "야경비행",
+      "종이비행기",
+      "분위기",
+      "모션그래픽"
+     ]
+    }
+   }
   }
  ]
 }
